@@ -17,12 +17,11 @@ const primaryCtaHref = getLocalePath(primaryCta.href, locale);
 const secondaryCtaHref = getLocalePath(secondaryCta.href, locale);
 ---
 
-<!-- LCP fix: start fetching the hero the preload scanner would otherwise only
-     discover after body parsing begins. Two media-conditioned preloads mirror
-     the <picture> below so each device preloads exactly the file it will paint
+<!-- LCP fix: media-conditioned image preloads are rendered by each homepage
+     into Layout's <slot name="head"> (a <link> in <body> is invalid HTML and
+     the preload scanner ignores it there). Two media conditions mirror the
+     <picture> below so each device preloads exactly the file it will paint
      (portrait phones the 53KB crop, everything else the 85KB wide frame). -->
-<link rel="preload" as="image" href="/images/hero-static-mobile.webp" media="(max-width: 768px) and (orientation: portrait)" fetchpriority="high" />
-<link rel="preload" as="image" href="/images/hero-static-pc.webp" media="(min-width: 769px), (orientation: landscape)" fetchpriority="high" />
 
 <section class="hero hero-portrait" id="hero">
   <!-- Static hero art (video retired): full-quality photo; on portrait screens the

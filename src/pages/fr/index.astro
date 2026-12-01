@@ -52,8 +52,9 @@ const stats = [
 ---
 
 <Layout title="Motiva Hub — Discipline, habitudes et concentration" description="Essais pratiques, outils gratuits et un programme de 30 jours pour construire une discipline durable. Par Youssef Raihane, en français et en anglais.">
-  <!-- Phase 1 G4: hero image preloads removed — Hero.astro already emits
-       media-conditioned preloads for both files (see EN index note). -->
+  <!-- LCP: media-conditioned hero preloads live in <head> (see EN index). -->
+  <link slot="head" rel="preload" as="image" href="/images/hero-static-mobile.webp" media="(max-width: 768px) and (orientation: portrait)" fetchpriority="high" />
+  <link slot="head" rel="preload" as="image" href="/images/hero-static-pc.webp" media="(min-width: 769px), (orientation: landscape)" fetchpriority="high" />
   <script type="application/ld+json" set:html={JSON.stringify({
     "@context": "https://schema.org",
     "@graph": [

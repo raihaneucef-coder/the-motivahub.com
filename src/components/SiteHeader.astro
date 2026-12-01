@@ -118,30 +118,13 @@ const navItems = [
     document.removeEventListener("keydown", onMenuKey);
   };
 
-  const resetPageCurtain = () => {
-    document.querySelectorAll(".page-curtain").forEach((el) => el.remove());
-  };
-
-  window.addEventListener("astro:page-load", () => {
-    resetOverlay();
-    resetPageCurtain();
-  });
+  // ViewTransitions is not enabled: no astro:page-load / .page-curtain lifecycle.
+  // pagehide/pageshow still reset the overlay for bfcache restores.
   window.addEventListener("pagehide", () => {
-    resetPageCurtain();
     resetOverlay();
-    document.body.style.overflow = "";
   });
   window.addEventListener("pageshow", (event) => {
     resetOverlay();
-    resetPageCurtain();
-    document.body.style.overflow = "";
-    if (event.persisted) {
-      document.querySelectorAll(".page-curtain").forEach((el) => el.remove());
-      if (overlay) overlay.classList.remove("open");
-    }
+    if (event.persisted && overlay) overlay.classList.remove("open");
   });
-
-  setTimeout(() => {
-    document.querySelectorAll(".page-curtain").forEach((el) => el.remove());
-  }, 2000);
 </script>

@@ -13,6 +13,14 @@ import HabitTracker from "../../../components/HabitTracker.astro";
     </div>
   </section>
 
+  <section class="tracker-intro">
+    <div class="container tracker-intro-inner">
+      <p>La constance n’est pas un trait de caractère — c’est un registre que l’on tient. Ce suivi d’habitudes gratuit transforme chaque journée en marque visible : cochez les habitudes accomplies, regardez la série grandir et suivez votre taux de réussite sur la semaine. Tout fonctionne dans votre navigateur. Aucun compte, aucune inscription, aucun e-mail requis.</p>
+      <p>Commencez par trois à cinq habitudes que vous pouvez répéter même lors d’une mauvaise journee — lire dix pages, marcher vingt minutes, écrire un paragraphe. Ajoutez-les avec le bouton ci-dessus, choisissez une icône et cochez-les au fil de la journée. La vue hebdomadaire montre le schéma ; les statistiques montrent la tendance. Jour manqué ? La série en cours repart à zéro, mais la meilleure série reste comme preuve de ce que vous avez déjà accompli.</p>
+      <p>Utilisez le suivi comme compagnon des essais du Journal : choisissez une habitude fondée sur l’identité, tenez-la pendant trente jours, et laissez les chiffres — pas la motivation — décider si le système fonctionne. Quand une habitude tient, gardez-la. Quand elle n’est jamais cochée, remplacez-la par quelque chose de plus petit.</p>
+    </div>
+  </section>
+
   <section class="tracker-main">
     <div class="container">
       <HabitTracker />
@@ -29,6 +37,12 @@ import HabitTracker from "../../../components/HabitTracker.astro";
   }
   .tracker-hero-sub {
     max-width: 500px; margin: 0 auto; color: var(--muted); font-size: 1rem;
+  }
+  .tracker-intro { padding-bottom: 2rem; }
+  .tracker-intro-inner {
+    max-width: 680px; margin: 0 auto;
+    display: flex; flex-direction: column; gap: 1rem;
+    color: var(--muted); font-size: 1rem; line-height: 1.7;
   }
   .tracker-main { padding-bottom: 4rem; }
 </style>

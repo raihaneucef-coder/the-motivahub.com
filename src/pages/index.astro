@@ -45,9 +45,10 @@ const stats = [
 ---
 
 <Layout title="Motiva Hub: Discipline, Habits & Focus | Essays & Free Tools" description="Practical essays, free tools, and a 30-day program to build discipline that lasts. By Youssef Raihane, in English and French.">
-  <!-- Phase 1 G4: hero image preloads removed — Hero.astro (rendered below in
-       the same document) already emits media-conditioned preloads for both
-       files; duplicating them double-charged the preload scanner. -->
+  <!-- LCP: media-conditioned hero preloads live in <head> (Hero.astro emits
+       the matching <picture>; a <link> inside <body> is ignored by scanners). -->
+  <link slot="head" rel="preload" as="image" href="/images/hero-static-mobile.webp" media="(max-width: 768px) and (orientation: portrait)" fetchpriority="high" />
+  <link slot="head" rel="preload" as="image" href="/images/hero-static-pc.webp" media="(min-width: 769px), (orientation: landscape)" fetchpriority="high" />
   <script type="application/ld+json" set:html={JSON.stringify({
     "@context": "https://schema.org",
     "@graph": [

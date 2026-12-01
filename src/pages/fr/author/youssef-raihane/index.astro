@@ -19,8 +19,32 @@ const focus = [
   { word: "L’Ascension de Longue Haleine", desc: "Un progrès patient et composé — livres, outils et pratique quotidienne." },
 ];
 
-// The Person entity is declared on the canonical EN page; this FR twin
-// carries only its own breadcrumb so schema and visible content agree.
+// Localized Person entity for the FR page; same @id as the canonical EN
+// Person so search engines merge the two into one entity.
+const personSchema = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://the-motivahub.com/author/youssef-raihane/#person",
+  name: "Youssef Raihane",
+  alternateName: "يوسف ريحان",
+  jobTitle: "Fondateur & rédacteur en chef",
+  worksFor: { "@type": "Organization", name: "Motiva Hub", url: "https://the-motivahub.com" },
+  url: "https://the-motivahub.com/fr/author/youssef-raihane/",
+  image: "https://the-motivahub.com/images/youssef-raihane.jpg",
+  description: "Fondateur de Motiva Hub. Écrit sur les habitudes, la discipline, la concentration et la pratique stoïcienne — par l’expérience, pas par la théorie.",
+  knowsAbout: [
+    "Habitudes",
+    "Discipline",
+    "Stoïcisme",
+    "Travail profond",
+    "Productivité",
+    "Modèles mentaux",
+    "Concentration",
+    "Fixation d’objectifs",
+  ],
+  foundingDate: "2026",
+};
+
 const breadcrumb = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
@@ -32,6 +56,7 @@ const breadcrumb = {
 ---
 
 <Layout title="Youssef Raihane — Fondateur de Motiva Hub" description="Youssef Raihane a fondé Motiva Hub en 2026. Rédacteur du Journal, il construit un sanctuaire pour l’esprit discipliné — une idée à la fois." image="/images/youssef-raihane.jpg">
+  <script type="application/ld+json" set:html={JSON.stringify(personSchema)} />
   <script type="application/ld+json" set:html={JSON.stringify(breadcrumb)} />
 
   <!-- Hero -->
@@ -39,7 +64,7 @@ const breadcrumb = {
     <div class="au-hero-inner">
       <div class="au-hero-text">
         <p class="au-hero-eyebrow">Auteur</p>
-        <h1 class="au-hero-title">Youssef<br /><em>Raihane.</em></h1>
+        <h1 class="au-hero-title">Youssef <br /><em>Raihane.</em></h1>
         <p class="au-hero-sub">Fondateur &amp; rédacteur en chef de Motiva Hub</p>
         <p class="au-hero-desc">Motiva Hub est une publication éditoriale indépendante consacrée à la discipline, à la concentration, aux habitudes et au développement personnel.</p>
         <p class="au-hero-desc">Créé et rédigé par une seule personne, le projet privilégie une approche réfléchie et durable. Chaque article s’appuie sur l’expérience et sur des idées pratiques, explorées dans la vie réelle avant d’être partagées avec les lecteurs.</p>
