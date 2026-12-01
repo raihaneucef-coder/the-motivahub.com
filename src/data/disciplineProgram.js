@@ -171,7 +171,7 @@ export const DISCIPLINE_PROGRAM = {
 
     fr: {
       locale: 'fr',
-      metaTitle: '30 Jours de Discipline — Une expérience pratique | Motiva Hub',
+      metaTitle: '30 Jours de Discipline : expérience pratique',
       metaDescription: 'Un programme gratuit et adaptable pour repérer vos schémas, planifier une action répétable et évaluer ce qui aide. Sans horaire rigide ni promesse identitaire.',
       title: '30 Jours de Discipline',
       pdfTitle: '30 Jours de Discipline',
@@ -222,7 +222,7 @@ export const DISCIPLINE_PROGRAM = {
         error: 'Une erreur est survenue. Le téléchargement direct fonctionne toujours.',
       },
       pdf: {
-        metaTitle: '30 Jours de Discipline — PDF Gratuit de 34 Pages | Motiva Hub',
+        metaTitle: '30 Jours de Discipline : PDF gratuit 34 pages',
         metaDescription: 'Un PDF gratuit de 34 pages : 30 pratiques adaptables, des questions de réflexion, un bilan final et des sources scientifiques avec leurs limites.',
         kicker: 'PDF Gratuit · 34 Pages · Français',
         subtitle: 'Trente petites expériences d’attention, de répétition et de récupération — sans règles rigides ni promesse de transformation.',

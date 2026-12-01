@@ -33,7 +33,7 @@ const curated =
 const feedPosts = curated ? posts.filter((p) => !curated.has(p.id)) : posts;
 ---
 
-<Layout title={`${topic.title} — Motiva Hub`} description={topic.description}>
+<Layout title={`${topic.title}: Essays & Guides — Motiva Hub`} description={topic.description}>
   <script type="application/ld+json" set:html={JSON.stringify({
     "@context": "https://schema.org",
     "@type": "CollectionPage",

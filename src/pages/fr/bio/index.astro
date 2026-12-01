@@ -7,7 +7,7 @@ import { getCollection } from "astro:content";
 const indexablePosts = (await getCollection("blog")).filter((p) => !p.data.draft && !p.data.noindex).length;
 ---
 
-<Layout title="Motiva Hub — Lien en bio" description="Votre porte d'entrée vers la motivation, la discipline et la croissance — le lien en bio Motiva Hub, avec le journal, les guides, les outils et la newsletter.">
+<Layout title="Lien en bio : tous les accès Motiva Hub" description="Votre porte d'entrée vers la motivation, la discipline et la croissance — le lien en bio Motiva Hub, avec le journal, les guides, les outils et la newsletter.">
 
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
