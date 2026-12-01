@@ -8,7 +8,7 @@ descriptionFr: "La comparaison est le piège qui vole votre joie. Apprenez à vo
 pubDate: 2026-08-14
 updatedDate: 2026-10-26
 readTime: "6 MIN"
-image: "/images/blog/comparison-trap-2.jpg"
+image: "/images/blog/comparison-trap-2.webp"
 imageAlt: "A face distorted through a glass lens held above a laptop, warping self-perception"
 topic: "Mindset"
 keywords:

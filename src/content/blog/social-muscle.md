@@ -1,5 +1,6 @@
 ---
 title: "The Social Muscle — Why Connection Is a Discipline"
+seoTitle: "The Social Muscle: Connection Is Discipline"
 description: "A powerful social lesson is not about tactics — it is about showing up. Connection, like any muscle, grows only with reps."
 titleFr: "Muscle Social : Renforcer vos Relations avec Intention"
 seoTitleFr: "Muscle social : renforcer ses relations"
@@ -7,7 +8,7 @@ descriptionFr: "Le muscle social se construit avec intention. Découvrez comment
 pubDate: 2026-08-10
 updatedDate: 2026-10-26
 readTime: "7 MIN"
-image: "/images/blog/social-muscle-3.jpg"
+image: "/images/blog/social-muscle-3.webp"
 imageAlt: "Two climbing partners belaying each other at an indoor climbing wall"
 topic: "Personal Growth"
 keywords:

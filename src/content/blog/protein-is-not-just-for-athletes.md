@@ -9,7 +9,7 @@ pubDate: 2026-08-14
 updatedDate: 2026-11-06
 topic: "Nutrition"
 readTime: "4 MIN"
-image: "/images/blog/protein-is-not-just-for-athletes.jpg"
+image: "/images/blog/protein-is-not-just-for-athletes.webp"
 imageAlt: "Overhead of a blue bowl with zucchini noodles, salad leaves, cherry tomatoes, a soft-boiled egg and avocado, surrounded by watermelon radish slices and white blossoms on a rustic wooden table"
 imageAltFr: "Vue de dessus d'un bol bleu : nouilles de courgette, feuilles de salade, tomates cerises, œuf mollet et avocat, entouré de tranches de radis melon et de fleurs blanches sur une table en bois rustique"
 featured: false

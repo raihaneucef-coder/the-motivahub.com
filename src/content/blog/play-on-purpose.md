@@ -1,5 +1,6 @@
 ---
 title: "Play On Purpose"
+seoTitle: "Play On Purpose: Rest Is a Skill"
 description: "Leisure that leaves you emptier is not rest. Choose entertainment the way champions choose training — deliberately — and recovery becomes a weapon."
 titleFr: "Jouer délibérément"
 descriptionFr: "Le loisir qui te laisse plus vide n'est pas du repos. Choisis le divertissement comme les champions choisissent l'entraînement — délibérément."
@@ -7,7 +8,7 @@ pubDate: 2026-08-20
 updatedDate: 2026-10-26
 topic: "Entertainment"
 readTime: "5 MIN"
-image: "/images/blog/play-on-purpose-2.jpg"
+image: "/images/blog/play-on-purpose-2.webp"
 imageAlt: "Friends laughing around a table game in colorful light"
 featured: false
 draft: false

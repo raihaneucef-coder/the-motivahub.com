@@ -8,7 +8,7 @@ descriptionFr: "Une expérience : sept jours, une affirmation d'identité, une p
 pubDate: 2026-09-03
 updatedDate: 2026-09-21
 readTime: "14 MIN"
-image: "/images/blog/identity-challenge-7-days-1.jpg"
+image: "/images/blog/identity-challenge-7-days-1.webp"
 imageAlt: "Youssef Raihane - identity challenge 7 days concept"
 topic: "Habits"
 keywords:

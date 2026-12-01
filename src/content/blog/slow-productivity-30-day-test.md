@@ -7,7 +7,7 @@ descriptionFr: "La productivité lente est une approche différente. Testez-la p
 pubDate: 2026-09-03
 updatedDate: 2026-11-06
 readTime: "11 MIN"
-image: "/images/blog/slow-productivity-30-day-test-1.jpg"
+image: "/images/blog/slow-productivity-30-day-test-1.webp"
 imageAlt: "Bearded man in a white shirt standing by a window, checking his phone beside a plant"
 imageAltFr: "Homme barbu en chemise blanche debout près d’une fenêtre, consultant son téléphone à côté d’une plante"
 topic: "Productivity"

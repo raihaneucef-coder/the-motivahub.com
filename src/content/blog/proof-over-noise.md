@@ -9,7 +9,7 @@ pubDate: 2026-08-21
 updatedDate: 2026-10-26
 topic: "Stories"
 readTime: "5 MIN"
-image: "/images/blog/proof-over-noise-3.jpg"
+image: "/images/blog/proof-over-noise-3.webp"
 imageAlt: "Marathon runners crossing the finish line through the finish tape"
 featured: false
 draft: false

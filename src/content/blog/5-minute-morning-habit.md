@@ -8,7 +8,7 @@ descriptionFr: "Commencez la journée avec une habitude de 5 minutes qui change 
 pubDate: 2026-09-02
 updatedDate: 2026-11-06
 readTime: "8 MIN"
-image: "/images/blog/5-minute-morning-habit-3.jpg"
+image: "/images/blog/5-minute-morning-habit-3.webp"
 imageAlt: "Woman writing in her journal in bed with a cup of coffee and her phone beside her in soft morning light"
 topic: "Habits"
 keywords:

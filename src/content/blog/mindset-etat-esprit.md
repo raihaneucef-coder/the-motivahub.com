@@ -8,7 +8,7 @@ descriptionFr: "Découvre la puissance d'un état d'esprit gagnant. Apprends à 
 pubDate: 2026-08-24
 updatedDate: 2026-11-04
 readTime: "8 MIN"
-image: "/images/blog/mindset-etat-esprit-2.jpg"
+image: "/images/blog/mindset-etat-esprit-2.webp"
 imageAlt: "A silhouette raising both arms to the sunrise over the mountains"
 topic: "Mindset"
 keywords:

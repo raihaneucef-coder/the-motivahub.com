@@ -8,7 +8,7 @@ descriptionFr: "Un rituel Deep Work est essentiel pour entrer dans l'état de co
 pubDate: 2026-08-18
 updatedDate: 2026-11-06
 readTime: "8 MIN"
-image: "/images/blog/deep-work-ritual-1.jpg"
+image: "/images/blog/deep-work-ritual-1.webp"
 imageAlt: "Person working on a laptop inside a coral acoustic privacy pod, illustrating a dedicated deep-work environment"
 imageAltFr: "Personne travaillant sur un ordinateur portable dans une cabine acoustique corail, illustrant un environnement dédié au travail profond"
 topic: "Productivity"

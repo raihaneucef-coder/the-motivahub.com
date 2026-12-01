@@ -8,7 +8,7 @@ descriptionFr: "8 systèmes pour tenir sans compter sur la volonté : objectifs 
 pubDate: 2026-08-24
 updatedDate: 2026-10-26
 readTime: "9 MIN"
-image: "/images/blog/discipline-personnelle-guide.jpg"
+image: "/images/blog/discipline-personnelle-guide.webp"
 imageAlt: "Youssef Raihane - discipline personnelle guide concept"
 topic: "Discipline"
 keywords:

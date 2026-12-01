@@ -8,7 +8,7 @@ descriptionFr: "Un soi sécurisé est la base d'une vie épanouie. Apprenez à d
 pubDate: 2026-08-12
 updatedDate: 2026-10-26
 readTime: "7 MIN"
-image: "/images/blog/secure-self-2.jpg"
+image: "/images/blog/secure-self-2.webp"
 imageAlt: "A happy woman with glasses hugging a pillow on the couch"
 topic: "Personal Growth"
 keywords:

@@ -1,14 +1,14 @@
 ---
 title: "Sleep Is Your Unfair Advantage (My 60-Day Test)"
-seoTitle: "Sleep as an Unfair Advantage: 60 Days of Tracking"
+seoTitle: "Sleep as an Unfair Advantage"
 description: "Sleep isn't a luxury — it's a performance tool. 60 nights tracked: the data, the failures, and the cheapest tools that actually improved my sleep quality."
 titleFr: "Le Sommeil est votre Avantage Indéfendable (Ce qui s'est passé quand je l'ai suivi pendant 60 jours)"
-seoTitleFr: "Sommeil : votre avantage injuste (test 60 jours)"
+seoTitleFr: "Sommeil : votre avantage injuste (test 60"
 descriptionFr: "Le sommeil n'est pas un luxe — c'est un outil de performance. 60 nuits suivies : les données, les échecs et les outils les moins chers qui ont aidé."
 pubDate: 2026-09-07
 updatedDate: 2026-11-13
 readTime: "9 MIN"
-image: "/images/blog/sleep-is-unfair-advantage.jpg"
+image: "/images/blog/sleep-is-unfair-advantage.webp"
 imageAlt: "Youssef Raihane - sleep is unfair advantage concept"
 topic: "Wellness"
 keywords:

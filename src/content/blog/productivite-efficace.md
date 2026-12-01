@@ -1,5 +1,6 @@
 ---
 title: "How to Be More Productive — Work Smarter, Not Harder"
+seoTitle: "How to Be More Productive"
 description: "Boost your productivity with proven strategies. Learn to manage your time, eliminate distractions, and focus on what truly matters."
 titleFr: "Productivité Efficace : Travailler Moins pour Accomplir Plus"
 seoTitleFr: "Productivité efficace : moins pour mieux"
@@ -7,7 +8,7 @@ descriptionFr: "La productivité efficace ne veut pas dire travailler plus. Déc
 pubDate: 2026-08-24
 updatedDate: 2026-11-06
 readTime: "7 MIN"
-image: "/images/blog/productivite-efficace-3.jpg"
+image: "/images/blog/productivite-efficace-3.webp"
 imageAlt: "A man deeply focused on his work at a desk with a tablet and headphones"
 topic: "Productivity"
 keywords:

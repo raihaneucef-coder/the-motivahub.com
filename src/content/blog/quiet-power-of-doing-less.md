@@ -7,7 +7,7 @@ descriptionFr: "Faire moins n'est pas de la paresse — c'est une stratégie. D�
 pubDate: 2026-08-14
 updatedDate: 2026-11-06
 readTime: "7 MIN"
-image: "/images/blog/quiet-power-of-doing-less-2.jpg"
+image: "/images/blog/quiet-power-of-doing-less-2.webp"
 imageAlt: "Single chair in an empty white room - the quiet power of doing less"
 topic: "Productivity"
 keywords:

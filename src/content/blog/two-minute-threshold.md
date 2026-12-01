@@ -2,11 +2,11 @@
 title: "The Two-Minute Threshold"
 description: "A two-minute start can reduce friction, but it does not guarantee continuation. Use it as a practical experiment, then build the dose your goal actually needs."
 titleFr: "Le seuil des deux minutes"
-descriptionFr: "Un départ de deux minutes peut réduire la friction, mais il ne garantit pas la continuation. Testez-le, puis construisez la dose réellement nécessaire à votre objectif."
+descriptionFr: "Un départ de deux minutes réduit la friction sans garantir la continuation. Testez-le, puis construisez la dose nécessaire à votre objectif."
 pubDate: 2026-08-02
 updatedDate: 2026-11-29
 readTime: "4 MIN"
-image: "/images/blog/two-minute-threshold-2.jpg"
+image: "/images/blog/two-minute-threshold-2.webp"
 imageAlt: "A person standing at an open doorway with light pouring in"
 topic: "Habits"
 keywords:

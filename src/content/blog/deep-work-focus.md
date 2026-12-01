@@ -1,5 +1,6 @@
 ---
 title: "Deep Work: How to Focus Like a World-Class Performer"
+seoTitle: "Deep Work: Focus Like a World-Class Pro"
 description: "Deep work is the ability to focus without distraction on a cognitively demanding task. Learn how to develop this rare skill and multiply your output."
 titleFr: "Deep Work : Le Protocole de Concentration Profonde"
 seoTitleFr: "Travail en profondeur : le protocole"
@@ -7,7 +8,7 @@ descriptionFr: "Le travail en profondeur (Deep Work) de Cal Newport est le guide
 pubDate: 2026-08-24
 updatedDate: 2026-11-06
 readTime: "7 MIN"
-image: "/images/blog/deep-work-focus.jpg"
+image: "/images/blog/deep-work-focus.webp"
 imageAlt: "Wooden desk with a laptop, a coffee cup, an open notebook and a phone placed face-down, set up for distraction-free deep work"
 imageAltFr: "Bureau en bois avec un ordinateur portable, une tasse de café, un carnet ouvert et un téléphone posé face contre table, aménagé pour un travail profond sans distraction"
 topic: "Productivity"

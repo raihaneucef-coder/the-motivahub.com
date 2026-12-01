@@ -3,12 +3,12 @@ title: "The 21-Day Habit Myth: What the Evidence Actually Shows"
 seoTitle: "The 21-Day Habit Myth: What the Evidence Shows"
 description: "There is no universal 21-day habit deadline. Learn what the 66-day median means, why timelines vary, and how to run a useful 28-day experiment."
 titleFr: "Le mythe des 21 jours : ce que montrent réellement les recherches"
-seoTitleFr: "Le mythe des 21 jours : ce que montrent les études"
+seoTitleFr: "Le mythe des 21 jours"
 descriptionFr: "Aucune habitude ne se forme universellement en 21 jours. Ce que signifie la médiane de 66 jours, pourquoi les délais varient et comment tester pendant 28 jours."
 pubDate: 2026-08-24
 updatedDate: 2026-11-29
 readTime: "7 MIN"
-image: "/images/blog/regle-21-jours.jpg"
+image: "/images/blog/regle-21-jours.webp"
 imageAlt: "A calendar marked day 21 beside research notes about habit formation"
 topic: "Habits"
 keywords:

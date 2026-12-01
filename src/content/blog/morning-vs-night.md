@@ -7,7 +7,7 @@ descriptionFr: "La science du chronotype, pas la volonté, décide quelle routin
 pubDate: 2026-09-05
 updatedDate: 2026-09-21
 readTime: "9 MIN"
-image: "/images/blog/morning-vs-night-1.jpg"
+image: "/images/blog/morning-vs-night-1.webp"
 imageAlt: "Youssef Raihane - morning vs night concept"
 topic: "Habits"
 keywords:

@@ -6,7 +6,7 @@ descriptionFr: "Tu ne t'élèves pas au niveau de tes objectifs ; tu descends au
 pubDate: 2026-08-09
 updatedDate: 2026-11-04
 readTime: "6 MIN"
-image: "/images/blog/identity-precedes-outcome.jpg"
+image: "/images/blog/identity-precedes-outcome.webp"
 imageAlt: "Youssef Raihane - identity precedes outcome concept"
 topic: "Mindset"
 keywords:

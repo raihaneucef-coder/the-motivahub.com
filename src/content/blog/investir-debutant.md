@@ -1,5 +1,6 @@
 ---
 title: "Investing for Beginners: Start Building Wealth Today"
+seoTitle: "Investing for Beginners"
 description: "You do not need thousands to start investing. You need consistency. Learn the simplest way to start building wealth from scratch."
 titleFr: "Investir pour les débutants : commence à construire ta richesse aujourd'hui"
 seoTitleFr: "Investir pour les débutants : le guide simple"
@@ -7,7 +8,7 @@ descriptionFr: "Pas besoin de milliers d'euros pour commencer à investir : la r
 pubDate: 2026-08-24
 updatedDate: 2026-11-05
 readTime: "6 MIN"
-image: "/images/blog/investir-debutant.jpg"
+image: "/images/blog/investir-debutant.webp"
 imageAlt: "Youssef Raihane - investir debutant concept"
 topic: "Finance"
 keywords:

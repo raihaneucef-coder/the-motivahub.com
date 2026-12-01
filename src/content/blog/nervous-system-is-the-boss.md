@@ -7,7 +7,7 @@ pubDate: 2026-08-12
 updatedDate: 2026-10-26
 topic: "Wellness"
 readTime: "5 MIN"
-image: "/images/blog/nervous-system-is-the-boss.jpg"
+image: "/images/blog/nervous-system-is-the-boss.webp"
 imageAlt: "Youssef Raihane - nervous system is the boss concept"
 featured: false
 draft: false

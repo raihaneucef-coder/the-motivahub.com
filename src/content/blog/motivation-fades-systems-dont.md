@@ -7,7 +7,7 @@ pubDate: 2026-08-22
 updatedDate: 2026-10-26
 topic: "Mindset"
 readTime: "5 MIN"
-image: "/images/blog/motivation-fades-systems-dont-2.jpg"
+image: "/images/blog/motivation-fades-systems-dont-2.webp"
 imageAlt: "Close-up of interlocking clockwork gears turning together"
 featured: false
 draft: false

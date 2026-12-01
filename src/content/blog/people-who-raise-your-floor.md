@@ -7,7 +7,7 @@ pubDate: 2026-08-22
 updatedDate: 2026-10-26
 topic: "Relationships"
 readTime: "5 MIN"
-image: "/images/blog/people-who-raise-your-floor-3.jpg"
+image: "/images/blog/people-who-raise-your-floor-3.webp"
 imageAlt: "Two silhouettes at sunset, one person pulling another up over a ledge"
 featured: false
 draft: false

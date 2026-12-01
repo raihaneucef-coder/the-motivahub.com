@@ -1,5 +1,6 @@
 ---
 title: "Conflict Resolution: How to Fight Fair in Relationships"
+seoTitleFr: "Résolution de Conflits"
 seoTitle: "Conflict Resolution: How to Fight Fair"
 description: "Every relationship has conflict. The question is not whether you will fight — it is how. Learn to fight fairly and strengthen your bond."
 titleFr: "Résolution de Conflits : Communiquer avec Clarté"
@@ -7,7 +8,7 @@ descriptionFr: "La résolution de conflits demande de la clarté et de l'empathi
 pubDate: 2026-08-24
 updatedDate: 2026-10-26
 readTime: "6 MIN"
-image: "/images/blog/resolution-conflits-3.jpg"
+image: "/images/blog/resolution-conflits-3.webp"
 imageAlt: "Two people shaking hands to settle a disagreement, one in a suit and one in a checked shirt"
 topic: "Relationships"
 keywords:

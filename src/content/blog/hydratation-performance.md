@@ -1,6 +1,6 @@
 ---
 title: "Hydration and Performance: What Water Can—and Can't—Do"
-seoTitle: "Hydration and Performance: What the Research Shows"
+seoTitle: "Hydration and Performance"
 description: "Dehydration can make effort feel harder and affect heat tolerance. Endurance effects vary by task. Build a hydration plan without rigid rules."
 titleFr: "Hydratation et performance : ce que l'eau peut changer"
 seoTitleFr: "Hydratation et performance : les preuves"
@@ -8,7 +8,7 @@ descriptionFr: "La déshydratation peut compliquer l'effort et la tolérance à 
 pubDate: 2026-08-24
 updatedDate: 2026-11-29
 readTime: "6 MIN"
-image: "/images/blog/hydratation-performance-2.jpg"
+image: "/images/blog/hydratation-performance-2.webp"
 imageAlt: "A young athlete drinking from a clear water bottle, framed by gymnastic rings in a gym"
 imageAltFr: "Un jeune athlète boit dans une gourde transparente, encadré par des anneaux de gymnastique dans une salle"
 topic: "Nutrition"

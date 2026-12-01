@@ -7,7 +7,7 @@ pubDate: 2026-08-15
 updatedDate: 2026-10-26
 topic: "Relationships"
 readTime: "5 MIN"
-image: "/images/blog/how-to-argue-without-breaking-2.jpg"
+image: "/images/blog/how-to-argue-without-breaking-2.webp"
 imageAlt: "A couple in a heated but controlled discussion on the living room couch"
 featured: false
 draft: false

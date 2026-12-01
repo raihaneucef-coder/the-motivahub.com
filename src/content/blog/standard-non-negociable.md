@@ -3,12 +3,12 @@ title: "The Non-Negotiable Standard: How to Set Rules That Never Bend"
 seoTitle: "Non-Negotiable Standards That Never Bend"
 description: "A non-negotiable standard is a rule you follow regardless of mood. Learn how to set 3-5 personal rules that build discipline without willpower."
 titleFr: "Standard Non Négociable : Fixer des Règles de Discipline Qui Tiennent"
-seoTitleFr: "Standard Non Négociable : La Règle Sans Négocier"
+seoTitleFr: "Standard Non Négociable"
 descriptionFr: "Un standard non négociable est une règle que vous suivez quoi qu'il arrive. Découvrez comment en fixer 3 à 5 pour bâtir une discipline sans volonté."
 pubDate: 2026-08-24
 updatedDate: 2026-09-12
 readTime: "5 MIN"
-image: "/images/blog/standard-non-negociable-2.jpg"
+image: "/images/blog/standard-non-negociable-2.webp"
 imageAlt: "A loaded barbell with heavy blue plates resting in the rack"
 topic: "Discipline"
 keywords:

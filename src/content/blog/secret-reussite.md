@@ -8,7 +8,7 @@ descriptionFr: "Le secret de la réussite n'est pas un secret. Découvrez les ha
 pubDate: 2026-08-24
 updatedDate: 2026-10-26
 readTime: "6 MIN"
-image: "/images/blog/secret-reussite.jpg"
+image: "/images/blog/secret-reussite.webp"
 imageAlt: "Youssef Raihane - secret reussite concept"
 topic: "Mindset"
 keywords:

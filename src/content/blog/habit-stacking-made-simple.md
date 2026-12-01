@@ -1,6 +1,6 @@
 ---
 title: "Habit Stacking: Link a New Action to an Existing Cue"
-seoTitle: "Habit Stacking: Link a New Action to an Existing Cue"
+seoTitle: "Habit Stacking: Link Action to a Cue"
 description: "Learn habit stacking with clear examples, a reliable-cue checklist, and a seven-day test. What the evidence supports — and what it does not."
 titleFr: "L'empilement d'habitudes : relier une action à un signal existant"
 seoTitleFr: "Habit stacking : relier une action à un signal"
@@ -9,7 +9,7 @@ pubDate: 2026-08-22
 updatedDate: 2026-11-29
 topic: "Habits"
 readTime: "5 MIN"
-image: "/images/blog/habit-stacking-made-simple-3.jpg"
+image: "/images/blog/habit-stacking-made-simple-3.webp"
 imageAlt: "A tower of smooth pebbles balanced one on top of another"
 featured: false
 draft: false

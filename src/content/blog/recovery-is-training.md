@@ -1,6 +1,6 @@
 ---
 title: "Recovery Is Training Too"
-seoTitle: "Recovery Is Training Too: Why Rest Builds Strength"
+seoTitle: "Recovery Is Training Too"
 description: "You do not get stronger by lifting — you get stronger by recovering from lifting. Rest is not the absence of training, it is the part that makes it count."
 titleFr: "La Récupération est un Entraînement : L'Importance du Repos"
 seoTitleFr: "Récupération : le repos est un entraînement"
@@ -9,7 +9,7 @@ pubDate: 2026-08-17
 updatedDate: 2026-11-13
 topic: "Sport"
 readTime: "4 MIN"
-image: "/images/blog/recovery-is-training-3.jpg"
+image: "/images/blog/recovery-is-training-3.webp"
 imageAlt: "An exhausted athlete lying on the gym floor with a green foam roller under his shoulder, arms spread"
 imageAltFr: "Un athlète épuisé allongé sur le sol de la salle, rouleau de mousse vert sous l'épaule, bras écartés"
 featured: false

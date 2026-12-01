@@ -1,15 +1,15 @@
 ---
 title: "Water Before Willpower: What Hydration Can Do for Focus"
-seoTitle: "Water and Focus: What Hydration Can—and Can't—Do"
-description: "Dehydration can affect attention and mood, but it does not explain every foggy afternoon. What the research shows, and how to check your hydration without rigid rules."
+seoTitle: "Water and Focus: What Hydration Can Do"
+description: "Dehydration can affect attention and mood, but not every foggy afternoon. What research shows, and how to check hydration without rigid rules."
 titleFr: "L'eau avant la volonté : ce que l'hydratation peut changer"
-seoTitleFr: "Eau et concentration : ce que peut l'hydratation"
+seoTitleFr: "Eau et concentration"
 descriptionFr: "La déshydratation peut affecter l'attention et l'humeur, sans expliquer chaque brouillard. Ce que montrent les études et comment vérifier son hydratation."
 pubDate: 2026-08-15
 updatedDate: 2026-11-29
 topic: "Nutrition"
 readTime: "5 MIN"
-image: "/images/blog/water-before-willpower-3.jpg"
+image: "/images/blog/water-before-willpower-3.webp"
 imageAlt: "A hand holding a stemmed glass as water is poured into it, splashing, against a blurred city backdrop"
 imageAltFr: "Une main tient un verre à pied pendant qu'on y verse de l'eau, qui gicle, sur un fond de ville floue"
 featured: false

@@ -1,6 +1,6 @@
 ---
 title: "The Plate That Keeps You Steady"
-seoTitle: "The Plate That Keeps You Steady: The Simple Ratio"
+seoTitle: "The Plate That Keeps You Steady"
 description: "A steady plate makes a steady day. Learn the simple ratio that keeps energy even and cravings quiet — nutrition as discipline, not as deprivation."
 titleFr: "L'assiette qui vous garde stable"
 seoTitleFr: "L'assiette stable : le ratio simple"
@@ -9,7 +9,7 @@ pubDate: 2026-08-16
 updatedDate: 2026-11-06
 topic: "Nutrition"
 readTime: "4 MIN"
-image: "/images/blog/the-plate-that-keeps-you-steady.jpg"
+image: "/images/blog/the-plate-that-keeps-you-steady.webp"
 imageAlt: "Overhead of a plate of sliced apple, pear, banana, kiwi, orange and berries with dark chocolate on a blue-grey surface"
 imageAltFr: "Vue de dessus d'une assiette de pomme, poire, banane, kiwi, orange et fruits rouges en tranches, avec du chocolat noir, sur un fond bleu-gris"
 featured: false

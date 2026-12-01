@@ -8,7 +8,7 @@ descriptionFr: "Réduisez la friction du départ, puis augmentez la dose nécess
 pubDate: 2026-08-24
 updatedDate: 2026-11-29
 readTime: "6 MIN"
-image: "/images/blog/regle-deux-minutes-3.jpg"
+image: "/images/blog/regle-deux-minutes-3.webp"
 imageAlt: "Hands tying the laces of a running shoe before a workout"
 topic: "Habits"
 keywords:

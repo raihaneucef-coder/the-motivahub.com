@@ -1,12 +1,13 @@
 ---
 title: "How to Build Unshakable Self-Confidence in 30 Days"
+seoTitle: "How to Build Unshakable Self-Confidence"
 description: "Confidence is not something you are born with. It is something you build, one decision at a time. Here is your 30-day plan."
 titleFr: "Confiance Inébranlable : Comment Croire en Soi"
 descriptionFr: "La confiance en soi se construit, pas se trouve. Découvrez les pratiques quotidiennes pour développer une confiance inébranlable."
 pubDate: 2026-08-24
 updatedDate: 2026-10-26
 readTime: "6 MIN"
-image: "/images/blog/confiance-inbranlable.jpg"
+image: "/images/blog/confiance-inbranlable.webp"
 imageAlt: "Youssef Raihane - confiance inbranlable concept"
 topic: "Confidence"
 keywords:

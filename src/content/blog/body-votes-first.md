@@ -8,7 +8,7 @@ descriptionFr: "Votre corps connaît la vérité avant votre esprit. Apprenez à
 pubDate: 2026-08-17
 updatedDate: 2026-11-06
 readTime: "8 MIN"
-image: "/images/blog/body-votes-first.jpg"
+image: "/images/blog/body-votes-first.webp"
 imageAlt: "A man holding a push-up on red handles while a kneeling coach checks his form in a gym"
 imageAltFr: "Un homme en position de pompes sur des poignées rouges, encadré par une coach à genoux qui contrôle son geste"
 topic: "Sport"

@@ -1,6 +1,6 @@
 ---
 title: "How to Find Your Why: The Emotional Reason That Outlasts Motivation"
-seoTitle: "Find Your Why — The One Reason That Keeps You Going"
+seoTitle: "Find Your Why — The Reason You Keep Going"
 description: "Surface motivation fades within weeks. A deep personal 'why', found through one honest exercise, carries you through the hardest months. How to find it."
 titleFr: "Trouver ton pourquoi profond : la raison émotionnelle qui survit à la motivation"
 seoTitleFr: "Trouver ton pourquoi profond : la vraie raison"
@@ -8,7 +8,7 @@ descriptionFr: "La motivation de surface s'éteint en quelques semaines. Un « p
 pubDate: 2026-08-24
 updatedDate: 2026-10-26
 readTime: "5 MIN"
-image: "/images/blog/pourquoi-profond-objectifs-2.jpg"
+image: "/images/blog/pourquoi-profond-objectifs-2.webp"
 imageAlt: "A woman writing in her journal with a cup of coffee in warm morning light"
 topic: "Goals"
 keywords:

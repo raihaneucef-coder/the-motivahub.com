@@ -7,7 +7,7 @@ descriptionFr: "Dans un monde de distractions, l'attention est votre actif le pl
 pubDate: 2026-07-10
 updatedDate: 2026-11-17
 readTime: "10 MIN"
-image: "/images/blog/attention-as-asset.jpg"
+image: "/images/blog/attention-as-asset.webp"
 imageAlt: "A notebook full of marks"
 imageAltFr: "Un carnet plein de marques"
 topic: "Productivity"

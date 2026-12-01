@@ -1,6 +1,6 @@
 ---
 title: "The Goal Behind the Goal: What Keeps You Going"
-seoTitle: "The Goal Behind the Goal: Keep Going When Plans Fail"
+seoTitle: "The Goal Behind the Goal"
 description: "Every goal hides a deeper goal — a why beneath the why. Most people chase the surface. The few who arrive are the ones who dug past the first layer."
 titleFr: "L'objectif derrière l'objectif : la question cachée qui vous fait avancer quand le plan ne marche plus"
 seoTitleFr: "L'objectif derrière l'objectif : tenir bon"
@@ -9,7 +9,7 @@ pubDate: 2026-08-22
 updatedDate: 2026-10-26
 topic: "Goals"
 readTime: "4 MIN"
-image: "/images/blog/the-goal-behind-the-goal-2.jpg"
+image: "/images/blog/the-goal-behind-the-goal-2.webp"
 imageAlt: "A split-level view of a tropical island above the surface and the reef hidden below"
 featured: false
 draft: false

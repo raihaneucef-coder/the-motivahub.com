@@ -7,7 +7,7 @@ pubDate: 2026-08-22
 updatedDate: 2026-10-26
 topic: "Goals"
 readTime: "5 MIN"
-image: "/images/blog/goals-are-a-compass-not-a-cage-2.jpg"
+image: "/images/blog/goals-are-a-compass-not-a-cage-2.webp"
 imageAlt: "A seagull soaring free above a calm open ocean under a clear sky"
 featured: false
 draft: false

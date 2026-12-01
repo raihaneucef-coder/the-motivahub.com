@@ -7,7 +7,7 @@ pubDate: 2026-08-10
 updatedDate: 2026-10-26
 topic: "Relationships"
 readTime: "4 MIN"
-image: "/images/blog/love-is-a-practice-2.jpg"
+image: "/images/blog/love-is-a-practice-2.webp"
 imageAlt: "A couple laughing together over coffee while cooking in the kitchen"
 featured: false
 draft: false

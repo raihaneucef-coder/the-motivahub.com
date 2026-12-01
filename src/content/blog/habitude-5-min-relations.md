@@ -1,14 +1,14 @@
 ---
 title: "The 5-Minute Daily Habit That Strengthens Every Relationship"
-seoTitle: "The 5-Minute Habit That Strengthens Relationships"
+seoTitle: "The 5-Minute Habit That Strengthens Bonds"
 description: "Most relationships do not die from big betrayals. They die from small neglects. This five-minute habit prevents the slow drift — starting today."
 titleFr: "L'habitude quotidienne de 5 minutes qui renforce chaque relation"
-seoTitleFr: "L'habitude de 5 minutes qui renforce vos relations"
+seoTitleFr: "L'habitude de 5 minutes qui renforce les liens"
 descriptionFr: "La plupart des relations ne meurent pas par de grandes trahisons. Elles meurent par de petites négligences. Cette habitude de 5 minutes empêche ça."
 pubDate: 2026-08-24
 updatedDate: 2026-10-26
 readTime: "5 MIN"
-image: "/images/blog/habitude-5-min-relations-2.jpg"
+image: "/images/blog/habitude-5-min-relations-2.webp"
 imageAlt: "Two people holding hands warmly while sitting close together"
 topic: "Relationships"
 keywords:

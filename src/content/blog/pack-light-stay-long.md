@@ -7,7 +7,7 @@ pubDate: 2026-08-20
 updatedDate: 2026-10-26
 topic: "Travel"
 readTime: "4 MIN"
-image: "/images/blog/pack-light-stay-long.jpg"
+image: "/images/blog/pack-light-stay-long.webp"
 imageAlt: "Youssef Raihane - pack light stay long concept"
 featured: false
 draft: false

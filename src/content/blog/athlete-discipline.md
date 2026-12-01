@@ -8,7 +8,7 @@ descriptionFr: "Les athlètes de haut niveau maîtrisent la discipline. Découvr
 pubDate: 2026-08-21
 updatedDate: 2026-10-26
 readTime: "10 MIN"
-image: "/images/blog/athlete-discipline.jpg"
+image: "/images/blog/athlete-discipline.webp"
 imageAlt: "Youssef Raihane - athlete discipline concept"
 topic: "Discipline"
 keywords:

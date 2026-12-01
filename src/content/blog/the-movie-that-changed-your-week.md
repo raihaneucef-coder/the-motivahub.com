@@ -7,7 +7,7 @@ pubDate: 2026-08-09
 updatedDate: 2026-10-26
 topic: "Entertainment"
 readTime: "4 MIN"
-image: "/images/blog/the-movie-that-changed-your-week-2.jpg"
+image: "/images/blog/the-movie-that-changed-your-week-2.webp"
 imageAlt: "Empty red cinema seats facing the glowing projector screen"
 featured: false
 draft: false

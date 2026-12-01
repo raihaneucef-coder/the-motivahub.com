@@ -8,7 +8,7 @@ descriptionFr: "Maria n'avait ni argent, ni gloire, ni pouvoir. Elle avait quelq
 pubDate: 2026-08-24
 updatedDate: 2026-10-26
 readTime: "5 MIN"
-image: "/images/blog/histoire-professeur-2.jpg"
+image: "/images/blog/histoire-professeur-2.webp"
 imageAlt: "A teacher at the blackboard as students raise their hands in class"
 topic: "Stories"
 keywords:

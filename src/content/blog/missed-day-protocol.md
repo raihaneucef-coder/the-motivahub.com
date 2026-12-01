@@ -1,14 +1,14 @@
 ---
 title: "What to Do When You Miss a Day (Without Quitting Everything)"
-seoTitle: "Missed a Day? The 2-Minute Habit Recovery Protocol"
+seoTitle: "Missed a Day? The 2-Minute Recovery Plan"
 description: "Missed a habit day? Do the 2-minute version now — never miss twice. The exact day-after protocol and 3 rules to stop one miss becoming a relapse."
 titleFr: "Que faire quand tu manques un jour (sans tout abandonner)"
-seoTitleFr: "Jour manqué : le protocole pour ne pas tout lâcher"
+seoTitleFr: "Jour manqué : le protocole de récupération"
 descriptionFr: "Manquer un jour n'est pas la fin d'une habitude — c'est le test du système. Le protocole du lendemain et les trois règles contre la rechute."
 pubDate: 2026-09-05
 updatedDate: 2026-09-21
 readTime: "7 MIN"
-image: "/images/blog/missed-day-protocol-1.jpg"
+image: "/images/blog/missed-day-protocol-1.webp"
 imageAlt: "Youssef Raihane - missed day protocol concept"
 topic: "Habits"
 keywords:

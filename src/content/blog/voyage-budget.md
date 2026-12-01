@@ -1,6 +1,6 @@
 ---
 title: "Budget Travel: How to See the World Without Going Broke"
-seoTitle: "Budget Travel: See the World Without Going Broke"
+seoTitle: "Budget Travel: Travel Without Going Broke"
 description: "Travel does not have to be expensive. With the right strategies, you can see the world on a shoestring budget. Here is how."
 titleFr: "Voyager avec un petit budget : comment voir le monde sans se ruiner"
 seoTitleFr: "Voyager avec un petit budget sans se ruiner"
@@ -8,7 +8,7 @@ descriptionFr: "Voyager ne doit pas être cher. Avec les bonnes stratégies, vou
 pubDate: 2026-08-24
 updatedDate: 2026-11-06
 readTime: "6 MIN"
-image: "/images/blog/voyage-budget-3.jpg"
+image: "/images/blog/voyage-budget-3.webp"
 imageAlt: "A world map shaped from scattered coins on a white table"
 topic: "Travel"
 keywords:

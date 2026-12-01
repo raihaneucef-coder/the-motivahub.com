@@ -7,7 +7,7 @@ pubDate: 2026-08-22
 updatedDate: 2026-09-12
 topic: "Goals"
 readTime: "5 MIN"
-image: "/images/blog/one-target-at-a-time-3.jpg"
+image: "/images/blog/one-target-at-a-time-3.webp"
 imageAlt: "A yellow dart hitting the bullseye of a black and white dartboard"
 featured: false
 draft: false

@@ -1,14 +1,14 @@
 ---
 title: "Why You Can't Focus (And the 5-Minute Exercise That Helped)"
 seoTitle: "Why You Can't Focus (and a 5-Minute Fix)"
-description: "A body-first routine helped me focus when willpower failed. What research supports about stress and slow breathing, what remains uncertain, and a five-minute test."
+description: "A body-first routine helped me focus when willpower failed. What research says about stress and slow breathing, what stays uncertain, 5-min test."
 titleFr: "Pourquoi tu ne peux pas te concentrer (et l'exercice de 5 minutes qui m'a sauvé)"
 seoTitleFr: "Concentration : pourquoi ça bloque, le remède"
-descriptionFr: "Une routine centrée sur le corps peut aider à retrouver de l'attention. Ce que montrent les études sur le stress et la respiration lente, avec un test de cinq minutes."
+descriptionFr: "Une routine centrée sur le corps aide à retrouver l'attention. Études sur le stress et la respiration lente, avec un test de 5 minutes."
 pubDate: 2026-09-04
 updatedDate: 2026-11-29
 readTime: "10 MIN"
-image: "/images/blog/nervous-system-reset-focus-3.jpg"
+image: "/images/blog/nervous-system-reset-focus-3.webp"
 imageAlt: "A calm woman with eyes closed resting in warm golden light"
 topic: "Habits"
 keywords:

@@ -9,7 +9,7 @@ pubDate: 2026-08-22
 updatedDate: 2026-09-12
 topic: "Finance"
 readTime: "5 MIN"
-image: "/images/blog/earn-keep-grow.jpg"
+image: "/images/blog/earn-keep-grow.webp"
 imageAlt: "Youssef Raihane - earn keep grow concept"
 featured: false
 draft: false

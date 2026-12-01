@@ -7,7 +7,7 @@ pubDate: 2026-08-22
 updatedDate: 2026-10-26
 topic: "Success"
 readTime: "5 MIN"
-image: "/images/blog/the-cost-of-success-2.jpg"
+image: "/images/blog/the-cost-of-success-2.webp"
 imageAlt: "A lone figure working late at night in a dark office"
 featured: false
 draft: false

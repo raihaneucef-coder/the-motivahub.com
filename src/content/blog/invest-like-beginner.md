@@ -8,7 +8,7 @@ pubDate: 2026-08-13
 updatedDate: 2026-11-05
 topic: "Finance"
 readTime: "5 MIN"
-image: "/images/blog/invest-like-beginner-3.jpg"
+image: "/images/blog/invest-like-beginner-3.webp"
 imageAlt: "A black piggy bank surrounded by scattered coins"
 featured: false
 draft: false

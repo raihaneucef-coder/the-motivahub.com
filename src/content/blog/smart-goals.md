@@ -7,7 +7,7 @@ descriptionFr: "Les objectifs SMART sont spécifiques, mesurables, atteignables,
 pubDate: 2026-08-24
 updatedDate: 2026-10-26
 readTime: "6 MIN"
-image: "/images/blog/smart-goals-3.jpg"
+image: "/images/blog/smart-goals-3.webp"
 imageAlt: "A pink flat lay of a planner, notebooks and pens ready for goal setting"
 topic: "Goals"
 keywords:

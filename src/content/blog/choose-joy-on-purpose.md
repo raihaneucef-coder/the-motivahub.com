@@ -1,5 +1,6 @@
 ---
 title: "Choose Joy on Purpose"
+seoTitleFr: "Choisir la Joie avec Intention"
 description: "Joy does not find you — you choose it. Learn to schedule delight the way you schedule work, and watch your weeks stop feeling like nothing but duty."
 titleFr: "Choisir la Joie avec Intention : Cultiver le Bonheur"
 descriptionFr: "La joie n'est pas un hasard — c'est un choix. Apprenez à cultiver le bonheur intentionnellement dans votre vie quotidienne."
@@ -7,7 +8,7 @@ pubDate: 2026-08-10
 updatedDate: 2026-10-26
 topic: "Entertainment"
 readTime: "4 MIN"
-image: "/images/blog/choose-joy-on-purpose-2.jpg"
+image: "/images/blog/choose-joy-on-purpose-2.webp"
 imageAlt: "Two women laughing with arms spread wide on a sunny boardwalk"
 featured: false
 draft: false

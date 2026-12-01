@@ -1,6 +1,6 @@
 ---
 title: "Food and Focus: Eat for Steady Energy"
-seoTitle: "Food and Focus: What to Eat Before Demanding Work"
+seoTitle: "Food and Focus: What to Eat Before Deep Work"
 description: "Hunger, fatigue and stress can make self-control harder. Eat for steady focus without treating willpower as a fuel tank."
 titleFr: "Alimentation et concentration : manger pour tenir"
 seoTitleFr: "Alimentation et concentration : quoi manger"
@@ -9,7 +9,7 @@ pubDate: 2026-08-18
 updatedDate: 2026-11-29
 topic: "Nutrition"
 readTime: "5 MIN"
-image: "/images/blog/fuel-before-willpower-3.jpg"
+image: "/images/blog/fuel-before-willpower-3.webp"
 imageAlt: "Overhead of a bowl with cooked mushrooms, couscous, tomato, cucumber slices and a halved soft-boiled egg on a blue surface"
 imageAltFr: "Vue de dessus d'un bol de champignons cuits, couscous, tomate, rondelles de concombre et œuf mollet coupé en deux, sur un fond bleu"
 featured: false

@@ -7,7 +7,7 @@ descriptionFr: "La règle du 1% est simple mais puissante. Améliorer de 1% chaq
 pubDate: 2026-08-24
 updatedDate: 2026-10-26
 readTime: "5 MIN"
-image: "/images/blog/regle-1-pourcent-3.jpg"
+image: "/images/blog/regle-1-pourcent-3.webp"
 imageAlt: "A single water drop creating ripples across a dark surface"
 topic: "Personal Growth"
 keywords:

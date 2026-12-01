@@ -1,14 +1,14 @@
 ---
 title: "Meal Prep Sunday: How to Eat Healthy All Week in 2 Hours"
-seoTitle: "Meal Prep Sunday: Eat Healthy All Week in 2 Hours"
+seoTitle: "Meal Prep Sunday: Eat Healthy All Week"
 description: "Meal prepping saves time, money and willpower. The simple Sunday system — two hours of prep that makes healthy eating effortless all week."
 titleFr: "Meal Prep dimanche : comment manger sain toute la semaine en 2 heures"
-seoTitleFr: "Meal prep du dimanche : manger sain 2 h par semaine"
+seoTitleFr: "Meal prep du dimanche"
 descriptionFr: "Le meal-prep vous fait gagner du temps, de l'argent et de la volonté. Découvrez le système simple qui rend l'alimentation saine sans effort."
 pubDate: 2026-08-24
 updatedDate: 2026-11-06
 readTime: "6 MIN"
-image: "/images/blog/meal-prep-dimanche-1.jpg"
+image: "/images/blog/meal-prep-dimanche-1.webp"
 imageAlt: "Rows of stacked meal-prep containers filled with rice, stewed meat and vegetables on a worktop"
 imageAltFr: "Rangées de boîtes de meal-prep empilées, remplies de riz, viande mijotée et légumes, sur un plan de travail"
 topic: "Nutrition"

@@ -2,13 +2,13 @@
 title: "Success Leaves Traces"
 description: "Success is not a mystery — it leaves traces. Follow the traces, not the trophy. The repeatable patterns behind outcomes people admire from a distance."
 titleFr: "La Réussite laisse des Traces : Comprendre les Patterns"
-seoTitleFr: "La réussite laisse des traces : lire les patterns"
+seoTitleFr: "La réussite laisse des traces"
 descriptionFr: "La réussite laisse des traces. Analysez les patterns des gens qui réussissent pour reproduire leurs résultats dans votre propre vie quotidienne."
 pubDate: 2026-08-22
 updatedDate: 2026-10-26
 topic: "Success"
 readTime: "4 MIN"
-image: "/images/blog/success-leaves-traces-2.jpg"
+image: "/images/blog/success-leaves-traces-2.webp"
 imageAlt: "Footprints trailing across smooth sand"
 featured: false
 draft: false

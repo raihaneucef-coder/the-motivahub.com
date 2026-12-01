@@ -8,7 +8,7 @@ descriptionFr: "Chaque oui est un non à autre chose. Découvre pourquoi dire no
 pubDate: 2026-08-24
 updatedDate: 2026-10-26
 readTime: "5 MIN"
-image: "/images/blog/pouvoir-du-non-2.jpg"
+image: "/images/blog/pouvoir-du-non-2.webp"
 imageAlt: "A woman raising her open palm toward the camera in a firm no gesture"
 topic: "Discipline"
 keywords:

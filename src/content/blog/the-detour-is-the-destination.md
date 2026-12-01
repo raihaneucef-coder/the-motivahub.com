@@ -7,7 +7,7 @@ pubDate: 2026-08-12
 updatedDate: 2026-10-26
 topic: "Travel"
 readTime: "4 MIN"
-image: "/images/blog/the-detour-is-the-destination-2.jpg"
+image: "/images/blog/the-detour-is-the-destination-2.webp"
 imageAlt: "A winding river curving through a dense green forest from above"
 featured: false
 draft: false

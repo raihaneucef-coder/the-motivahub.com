@@ -1,15 +1,15 @@
 ---
 title: "Spaced Repetition for Adults: A Five-Review Schedule That Sticks"
-seoTitle: "Spaced Repetition for Adults: A Five-Review Schedule"
+seoTitle: "Spaced Repetition for Adults"
 description: "A practical guide to spaced repetition for adults: what the evidence says, how to run a five-review schedule without an app, and what spacing cannot fix."
 titleFr: "La répétition espacée pour adultes : un calendrier en cinq révisions qui tient"
-seoTitleFr: "Répétition espacée : un calendrier en cinq révisions"
+seoTitleFr: "Répétition espacée : cinq révisions utiles"
 descriptionFr: "Guide pratique de la répétition espacée : ce que disent les preuves, un calendrier en cinq révisions sans application, et les limites de l’espacement."
 pubDate: 2026-11-20
 updatedDate: 2026-11-20
 readTime: "11 MIN"
 wordCount: 1102
-image: "/images/blog/spaced-repetition-for-adults.jpg"
+image: "/images/blog/spaced-repetition-for-adults.webp"
 imageAlt: "Blank flashcards held together by a metal ring on a white surface"
 imageAltFr: "Fiches vierges reliées par un anneau métallique sur fond blanc"
 topic: "Productivity"

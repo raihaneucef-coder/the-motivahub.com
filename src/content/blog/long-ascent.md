@@ -8,7 +8,7 @@ descriptionFr: "Il y a deux types de grimpeurs — ceux qui sprintent et ceux qu
 pubDate: 2026-07-18
 updatedDate: 2026-10-26
 readTime: "9 MIN"
-image: "/images/blog/long-ascent-3.jpg"
+image: "/images/blog/long-ascent-3.webp"
 imageAlt: "A long trail climbing a green mountain ridge into the clouds"
 topic: "Personal Growth"
 keywords:

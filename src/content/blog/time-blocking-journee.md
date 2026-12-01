@@ -8,7 +8,7 @@ descriptionFr: "Le time blocking consiste à assigner chaque heure de votre jour
 pubDate: 2026-08-24
 updatedDate: 2026-10-26
 readTime: "5 MIN"
-image: "/images/blog/time-blocking-journee-3.jpg"
+image: "/images/blog/time-blocking-journee-3.webp"
 imageAlt: "A weekly planner with a May calendar, pen and ribbon laid out on a desk"
 topic: "Productivity"
 keywords:

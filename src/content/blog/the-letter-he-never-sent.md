@@ -9,7 +9,7 @@ pubDate: 2026-08-07
 updatedDate: 2026-10-26
 topic: "Stories"
 readTime: "5 MIN"
-image: "/images/blog/the-letter-he-never-sent-3.jpg"
+image: "/images/blog/the-letter-he-never-sent-3.webp"
 imageAlt: "A bundle of old letters tied with twine next to a handwritten letter and a vintage photo"
 featured: false
 draft: false

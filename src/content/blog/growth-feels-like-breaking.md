@@ -9,7 +9,7 @@ pubDate: 2026-08-22
 updatedDate: 2026-09-12
 topic: "Personal Growth"
 readTime: "5 MIN"
-image: "/images/blog/growth-feels-like-breaking-2.jpg"
+image: "/images/blog/growth-feels-like-breaking-2.webp"
 imageAlt: "A green sprout pushing up through cracked old wood"
 featured: false
 draft: false

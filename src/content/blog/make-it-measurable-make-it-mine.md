@@ -7,7 +7,7 @@ pubDate: 2026-08-22
 updatedDate: 2026-10-26
 topic: "Goals"
 readTime: "4 MIN"
-image: "/images/blog/make-it-measurable-make-it-mine.jpg"
+image: "/images/blog/make-it-measurable-make-it-mine.webp"
 imageAlt: "Youssef Raihane - make it measurable make it mine concept"
 featured: false
 draft: false

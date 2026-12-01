@@ -1,16 +1,16 @@
 ---
 title: "Strength Training and a Longer Life: No Bulk Required"
-seoTitle: "Why Strength Training Is Linked to a Longer Life"
+seoTitle: "Why Strength Training Means a Longer Life"
 description: "Strength training is linked to lower mortality, better glucose control, and more reserve in illness. Here is what the evidence does—and does not—show."
 titleFr: "Musculation et longévité : pas besoin de devenir massif"
-seoTitleFr: "Musculation et longévité : ce que disent les preuves"
+seoTitleFr: "Musculation et longévité"
 descriptionFr: "Musculation et longévité : mortalité plus faible, meilleur contrôle du glucose et réserve en réanimation. Voici ce que les études montrent."
 imageAltFr: "Image des CDC illustrant les recommandations d’activité physique pour les adultes"
 pubDate: 2026-11-24
 updatedDate: 2026-11-24
 topic: "Habits"
 readTime: "5 MIN"
-image: "/images/blog/cdc-what-counts-adults.jpg"
+image: "/images/blog/cdc-what-counts-adults.webp"
 imageAlt: "CDC image illustrating physical activity guidance for adults"
 featured: false
 draft: false

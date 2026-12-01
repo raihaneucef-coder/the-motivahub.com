@@ -3,12 +3,12 @@ title: "Podcasts as Education: How to Learn While You Do Everything Else"
 seoTitle: "Podcasts as Education: Learn While Doing Chores"
 description: "Podcasts turn dead time into learning time. Commuting, exercising, cooking — all become education. Here is how to use podcasts effectively."
 titleFr: "Les podcasts comme éducation : comment apprendre pendant que tu fais tout le reste"
-seoTitleFr: "Les podcasts comme éducation : apprendre en faisant"
+seoTitleFr: "Les podcasts comme éducation"
 descriptionFr: "Les podcasts transforment le temps mort en temps d'apprentissage. Trajet, sport, cuisine — tout devient éducation. Comment les utiliser efficacement."
 pubDate: 2026-08-24
 updatedDate: 2026-10-26
 readTime: "5 MIN"
-image: "/images/blog/podcasts-education-2.jpg"
+image: "/images/blog/podcasts-education-2.webp"
 imageAlt: "A woman in headphones walking through the city listening to a podcast"
 topic: "Entertainment"
 keywords:

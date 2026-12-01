@@ -1,6 +1,6 @@
 ---
 title: "Digital Detox: How Screen Time Is Destroying Your Health"
-seoTitle: "Digital Detox: How Screen Time Hurts Your Health"
+seoTitle: "Digital Detox: How Screen Time Hurts Health"
 description: "The average person spends 7 hours a day on screens. This is destroying your sleep, your focus, and your health. Learn how to take back control."
 titleFr: "Détox Numérique : Retrouver le Contrôle de Votre Attention"
 seoTitleFr: "Détox numérique : reprendre le contrôle"
@@ -8,7 +8,7 @@ descriptionFr: "Une détox numérique est essentielle dans notre monde connecté
 pubDate: 2026-08-24
 updatedDate: 2026-10-26
 readTime: "6 MIN"
-image: "/images/blog/detox-numerique-1.jpg"
+image: "/images/blog/detox-numerique-1.webp"
 imageAlt: "Youssef Raihane - detox numerique concept"
 topic: "Wellness"
 keywords:

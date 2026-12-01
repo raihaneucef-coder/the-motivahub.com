@@ -6,7 +6,7 @@ descriptionFr: "Une petite étude (Matthews, 2015) suggère qu'écrire ses objec
 pubDate: 2026-08-24
 updatedDate: 2026-10-26
 readTime: "5 MIN"
-image: "/images/blog/pouvoir-ecrire-objectifs.jpg"
+image: "/images/blog/pouvoir-ecrire-objectifs.webp"
 imageAlt: "Youssef Raihane - pouvoir ecrire objectifs concept"
 topic: "Goals"
 keywords:

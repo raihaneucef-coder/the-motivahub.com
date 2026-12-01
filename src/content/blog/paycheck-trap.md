@@ -1,5 +1,6 @@
 ---
 title: "The Paycheck Trap: Why Earning More Isn't Enough"
+seoTitle: "The Paycheck Trap: Why More Pay Isn't Enough"
 description: "A higher income feels like freedom until lifestyle rises with it. Learn how to keep the raise you just earned instead of spending it before you notice."
 titleFr: "Le piège du salaire : pourquoi gagner plus ne suffit pas"
 seoTitleFr: "Piège du salaire : gagner plus ne suffit pas"
@@ -8,7 +9,7 @@ pubDate: 2026-08-14
 updatedDate: 2026-10-26
 topic: "Finance"
 readTime: "4 MIN"
-image: "/images/blog/paycheck-trap-3.jpg"
+image: "/images/blog/paycheck-trap-3.webp"
 imageAlt: "Hands counting dollar bills across a desk covered with receipts and a wallet"
 featured: false
 draft: false

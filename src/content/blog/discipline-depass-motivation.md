@@ -3,12 +3,12 @@ title: "Discipline Over Motivation: Why One Shows Up"
 seoTitle: "Discipline Over Motivation: Why One Shows Up"
 description: "Motivation gets you started, discipline keeps you going. Why discipline beats motivation — built with the 2-minute rule, the 2-day rule and identity votes."
 titleFr: "La Discipline Dépass la Motivation : Construire des Systèmes"
-seoTitleFr: "Discipline vs motivation : construire des systèmes"
+seoTitleFr: "Discipline vs motivation"
 descriptionFr: "La motivation est volatile, la discipline est constante. Apprenez à construire des systèmes qui fonctionnent même quand la motivation faiblit."
 pubDate: 2026-08-24
 updatedDate: 2026-10-26
 readTime: "5 MIN"
-image: "/images/blog/discipline-depass-motivation-2.jpg"
+image: "/images/blog/discipline-depass-motivation-2.webp"
 imageAlt: "Hands lacing up a gray running shoe on asphalt before a training session"
 topic: "Success"
 keywords:

@@ -1,15 +1,15 @@
 ---
 title: "Strength Is a Skill, Not a Talent"
-seoTitle: "Strength Is a Skill, Not a Talent: How to Build It"
+seoTitle: "Strength Is a Skill, Not a Talent"
 description: "Strength is not given — it is practiced. Every rep is a lesson in patience and form. The skill you build when nobody is watching and nothing is easy."
 titleFr: "La force est une compétence, pas un don"
-seoTitleFr: "La force est une compétence : comment la construire"
+seoTitleFr: "La force est une compétence"
 descriptionFr: "La force ne se reçoit pas, elle se travaille. Chaque répétition est une leçon de patience et de technique, une compétence bâtie loin des regards."
 pubDate: 2026-08-19
 updatedDate: 2026-11-06
 topic: "Sport"
 readTime: "5 MIN"
-image: "/images/blog/strength-is-a-skill-3.jpg"
+image: "/images/blog/strength-is-a-skill-3.webp"
 imageAlt: "An athlete holding a push-up gripping the handles of two kettlebells in a gym"
 imageAltFr: "Un athlète en position de pompes, agrippé aux poignées de deux kettlebells dans une salle"
 featured: false

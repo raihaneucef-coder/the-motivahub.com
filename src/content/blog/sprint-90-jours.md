@@ -8,7 +8,7 @@ descriptionFr: "Un sprint de 90 jours est suffisant pour transformer votre vie. 
 pubDate: 2026-08-24
 updatedDate: 2026-09-12
 readTime: "5 MIN"
-image: "/images/blog/sprint-90-jours-3.jpg"
+image: "/images/blog/sprint-90-jours-3.webp"
 imageAlt: "A sprinter set in the starting blocks on an outdoor track"
 topic: "Goals"
 keywords:

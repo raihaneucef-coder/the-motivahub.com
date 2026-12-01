@@ -1,6 +1,6 @@
 ---
 title: "Habit Stacking: A Practical Guide to If-Then Plans"
-seoTitle: "Habit Stacking: A Practical Guide to If-Then Plans"
+seoTitle: "Habit Stacking: A Practical If-Then Guide"
 description: "Use habit stacking to link a new action to a reliable cue. Get the formula, examples, evidence limits, and a flexible 28-day experiment."
 titleFr: "L'empilement d'habitudes : un guide pratique des plans « si… alors »"
 seoTitleFr: "Habit stacking : les plans « si… alors »"
@@ -8,7 +8,7 @@ descriptionFr: "Utilisez l'empilement d'habitudes pour relier une nouvelle actio
 pubDate: 2026-08-24
 updatedDate: 2026-11-29
 readTime: "8 MIN"
-image: "/images/blog/habit-stacking-routine-2.jpg"
+image: "/images/blog/habit-stacking-routine-2.webp"
 imageAlt: "A hand ticking off a checklist in a notebook beside a green sticky note"
 topic: "Habits"
 keywords:

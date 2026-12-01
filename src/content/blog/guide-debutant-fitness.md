@@ -8,7 +8,7 @@ descriptionFr: "Comment commencer la salle et tenir : le guide débutant en 5 é
 pubDate: 2026-08-24
 updatedDate: 2026-11-13
 readTime: "5 MIN"
-image: "/images/blog/guide-debutant-fitness.jpg"
+image: "/images/blog/guide-debutant-fitness.webp"
 imageAlt: "A woman doing crunches on a mat in front of a bright window, hands behind her head"
 imageAltFr: "Une femme fait des abdominaux sur un tapis devant une fenêtre lumineuse, les mains derrière la tête"
 topic: "Sport"

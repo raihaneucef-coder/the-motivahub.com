@@ -7,7 +7,7 @@ descriptionFr: "La redevabilité augmente vos chances d'atteindre un objectif. D
 pubDate: 2026-08-24
 updatedDate: 2026-10-26
 readTime: "5 MIN"
-image: "/images/blog/rendez-compte-objectifs-2.jpg"
+image: "/images/blog/rendez-compte-objectifs-2.webp"
 imageAlt: "Two workout partners checking their fitness watches together after training"
 topic: "Goals"
 keywords:

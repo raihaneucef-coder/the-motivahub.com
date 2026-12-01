@@ -9,7 +9,7 @@ pubDate: 2026-08-11
 updatedDate: 2026-11-06
 topic: "Travel"
 readTime: "5 MIN"
-image: "/images/blog/solo-travel-stronger-self-2.jpg"
+image: "/images/blog/solo-travel-stronger-self-2.webp"
 imageAlt: "Lone hiker with a backpack trekking through the mountains - solo travel builds a stronger self"
 featured: false
 draft: false

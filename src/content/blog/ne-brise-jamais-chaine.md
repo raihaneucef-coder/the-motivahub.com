@@ -1,6 +1,6 @@
 ---
 title: "Never Break the Chain: The Simple Rule That Changes Everything"
-seoTitle: "Never Break the Chain: A Simple Consistency Rule"
+seoTitle: "Never Break the Chain"
 description: "Jerry Seinfeld's productivity secret: never break the chain. Why consistency beats intensity for lasting change — and how the 2-day rule makes it practical."
 titleFr: "Ne brise jamais la chaîne : la règle simple qui change tout"
 seoTitleFr: "Ne brise jamais la chaîne : la règle simple"
@@ -8,7 +8,7 @@ descriptionFr: "Le secret de productivité de Jerry Seinfeld : ne jamais briser 
 pubDate: 2026-08-24
 updatedDate: 2026-09-21
 readTime: "5 MIN"
-image: "/images/blog/ne-brise-jamais-chaine-2.jpg"
+image: "/images/blog/ne-brise-jamais-chaine-2.webp"
 imageAlt: "A heap of heavy weathered metal chains linked together"
 topic: "Habits"
 keywords:

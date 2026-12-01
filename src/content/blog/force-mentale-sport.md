@@ -1,6 +1,6 @@
 ---
 title: "Mental Toughness in Sport: How to Perform Under Pressure"
-seoTitle: "Mental Toughness in Sport: Perform Under Pressure"
+seoTitle: "Mental Toughness in Sport"
 description: "Talent gets you to the game. Mental toughness wins it. Learn the mental skills that separate good athletes from great ones."
 titleFr: "Force mentale dans le sport : comment performer sous pression"
 seoTitleFr: "Force mentale : performer sous pression"
@@ -8,7 +8,7 @@ descriptionFr: "Le talent vous fait entrer dans le jeu. La force mentale le gagn
 pubDate: 2026-08-24
 updatedDate: 2026-11-06
 readTime: "6 MIN"
-image: "/images/blog/force-mentale-sport-2.jpg"
+image: "/images/blog/force-mentale-sport-2.webp"
 imageAlt: "A young gymnast in a black leotard holding her landing pose on the arena floor, empty stands behind her"
 imageAltFr: "Une jeune gymnaste en justaucorps noir maintient sa réception sur le tapis de la salle, tribunes vides derrière elle"
 topic: "Sport"

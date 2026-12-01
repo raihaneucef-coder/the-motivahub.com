@@ -1,6 +1,6 @@
 ---
 title: "Reading as Entertainment: Why Books Are the Best Escape"
-seoTitle: "Reading as Entertainment: Books as the Best Escape"
+seoTitle: "Reading as Entertainment"
 description: "Reading is not work — it is entertainment. And unlike Netflix, it makes you smarter, more empathetic, and more creative. Here is why you should read more."
 titleFr: "La lecture comme divertissement : pourquoi les livres sont la meilleure évasion"
 seoTitleFr: "Lire pour se détendre : la meilleure évasion"
@@ -8,7 +8,7 @@ descriptionFr: "Lire n'est pas du travail — c'est du divertissement. Et contra
 pubDate: 2026-08-24
 updatedDate: 2026-09-12
 readTime: "5 MIN"
-image: "/images/blog/lire-divertissement-3.jpg"
+image: "/images/blog/lire-divertissement-3.webp"
 imageAlt: "A stack of worn books wrapped in a cozy brown blanket"
 topic: "Entertainment"
 keywords:

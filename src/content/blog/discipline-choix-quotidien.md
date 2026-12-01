@@ -1,5 +1,6 @@
 ---
 title: "Discipline Is a Choice You Make Every Single Day"
+seoTitle: "Discipline Is a Choice You Make Every Day"
 description: "Discipline is not a trait you are born with. It is a choice you make daily. Learn how to choose discipline over comfort, again and again."
 titleFr: "La Discipline est un Choix Quotidien : Vivre par Choix"
 seoTitleFr: "La discipline est un choix quotidien"
@@ -7,7 +8,7 @@ descriptionFr: "La discipline n'est pas une punition — c'est un choix quotidie
 pubDate: 2026-08-24
 updatedDate: 2026-09-21
 readTime: "6 MIN"
-image: "/images/blog/discipline-choix-quotidien-2.jpg"
+image: "/images/blog/discipline-choix-quotidien-2.webp"
 imageAlt: "Hand gripping an alarm clock at dawn - discipline is a daily choice"
 topic: "Discipline"
 keywords:

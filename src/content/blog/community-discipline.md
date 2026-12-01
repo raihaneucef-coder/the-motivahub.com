@@ -1,12 +1,14 @@
 ---
 title: "Community as Discipline — The Long Game of Belonging"
+seoTitleFr: "La Discipline en Communauté"
+seoTitle: "Community as Discipline"
 description: "From business to sport, the most resilient people are never alone. Why a timeless social lesson endures: you go faster alone, but you last longer together."
 titleFr: "La Discipline en Communauté : L'Avantage du Groupe"
 descriptionFr: "La discipline est plus facile en communauté. Découvrez comment le soutien social peut transformer votre discipline et vos habitudes."
 pubDate: 2026-08-11
 updatedDate: 2026-10-26
 readTime: "8 MIN"
-image: "/images/blog/community-discipline-1.jpg"
+image: "/images/blog/community-discipline-1.webp"
 imageAlt: "Youssef Raihane - community discipline concept"
 topic: "Confidence"
 keywords:

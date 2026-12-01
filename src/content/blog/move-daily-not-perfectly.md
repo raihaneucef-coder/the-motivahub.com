@@ -7,7 +7,7 @@ pubDate: 2026-08-21
 updatedDate: 2026-10-26
 topic: "Wellness"
 readTime: "4 MIN"
-image: "/images/blog/move-daily-not-perfectly.jpg"
+image: "/images/blog/move-daily-not-perfectly.webp"
 imageAlt: "Youssef Raihane - move daily not perfectly concept"
 featured: false
 draft: false

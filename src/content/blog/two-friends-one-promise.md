@@ -3,12 +3,12 @@ title: "Two Friends, One Promise: Why Community Is Kept, Not Found"
 seoTitle: "Two Friends, One Promise: Community Is Built"
 description: "They promised to walk every day for a year. The promise, not the walk, changed them — a story about accountability and the gap between habit and commitment."
 titleFr: "Deux amis, une promesse : pourquoi la communauté se construit, ne se trouve pas"
-seoTitleFr: "Deux amis, une promesse : la communauté se construit"
+seoTitleFr: "Deux amis, une promesse"
 descriptionFr: "Ils avaient promis de marcher chaque jour pendant un an. La promesse, pas la marche, les a changés — une histoire d'engagement et de responsabilité."
 pubDate: 2026-08-04
 updatedDate: 2026-10-26
 readTime: "4 MIN"
-image: "/images/blog/two-friends-one-promise-3.jpg"
+image: "/images/blog/two-friends-one-promise-3.webp"
 imageAlt: "Two hands locking in a pinky promise outdoors"
 topic: "Stories"
 keywords:

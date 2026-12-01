@@ -7,7 +7,7 @@ pubDate: 2026-08-17
 updatedDate: 2026-10-26
 topic: "Relationships"
 readTime: "4 MIN"
-image: "/images/blog/five-minute-friendship-habit-3.jpg"
+image: "/images/blog/five-minute-friendship-habit-3.webp"
 imageAlt: "Two friends laughing together over takeaway coffee on a city street"
 featured: false
 draft: false

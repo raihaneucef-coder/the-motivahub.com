@@ -1,6 +1,6 @@
 ---
 title: "Borrowed Negativity: How Mood and Social Norms Shape Your Outlook"
-seoTitle: "Borrowed Negativity: Audit the Tone You Inherited"
+seoTitle: "Borrowed Negativity: Audit Your Tone"
 description: "Your outlook is not formed in isolation. Mood contagion, perceived social norms, and repeated inputs shape what feels normal — here is how to audit them."
 titleFr: "Négativité empruntée : comment l’humeur et les normes sociales façonnent votre regard"
 seoTitleFr: "Négativité empruntée : auditer le ton hérité"
@@ -9,7 +9,7 @@ pubDate: 2026-11-24
 updatedDate: 2026-11-24
 topic: "Mindset"
 readTime: "5 MIN"
-image: "/images/blog/attention-as-asset.jpg"
+image: "/images/blog/attention-as-asset.webp"
 imageAlt: "A shaft of light cutting through smoke, illustrating how atmosphere shapes perception"
 imageAltFr: "Un faisceau de lumière traversant la fumée, illustrant l’influence de l’atmosphère sur la perception"
 featured: false

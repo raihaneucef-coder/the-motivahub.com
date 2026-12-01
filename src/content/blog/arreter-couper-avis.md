@@ -7,7 +7,7 @@ descriptionFr: "Dire non est une compétence essentielle pour protéger votre te
 pubDate: 2026-08-24
 updatedDate: 2026-10-26
 readTime: "8 MIN"
-image: "/images/blog/arreter-couper-avis-2.jpg"
+image: "/images/blog/arreter-couper-avis-2.webp"
 imageAlt: "Woman with eyes closed facing the breeze - cutting loose from other people's opinions"
 topic: "Confidence"
 keywords:

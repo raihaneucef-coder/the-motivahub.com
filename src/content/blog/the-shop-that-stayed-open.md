@@ -1,14 +1,14 @@
 ---
 title: "The Shop That Stayed Open: Why Endurance Beats Pivoting"
-seoTitle: "The Shop That Stayed Open: Endurance Beats Pivoting"
+seoTitle: "The Shop That Stayed Open"
 description: "Everyone else pivoted. He stayed. For 32 years the doors opened at 7 a.m., and the lessons inside are the ones most professionals never find."
 titleFr: "Le commerce qui est resté ouvert : pourquoi l'endurance bat le pivot"
-seoTitleFr: "Le commerce qui est resté ouvert : l'endurance gagne"
+seoTitleFr: "Le commerce qui est resté ouvert"
 descriptionFr: "Tout le monde a pivoté, lui est resté. 32 ans, portes ouvertes à 7h — les leçons apprises dedans sont celles que peu de pros trouvent jamais."
 pubDate: 2026-08-05
 updatedDate: 2026-10-26
 readTime: "4 MIN"
-image: "/images/blog/the-shop-that-stayed-open-3.jpg"
+image: "/images/blog/the-shop-that-stayed-open-3.webp"
 imageAlt: "A small grocery store glowing at night with its window lights on"
 topic: "Stories"
 keywords:

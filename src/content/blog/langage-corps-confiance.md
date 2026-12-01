@@ -1,14 +1,14 @@
 ---
 title: "Body Language: Project Confidence Without Words"
-seoTitle: "Body Language: How to Project Confidence Silently"
+seoTitle: "Body Language: How to Project Confidence"
 description: "Your body speaks before your mouth opens. Learn the body language techniques that project confidence, authority, and presence."
 titleFr: "Les secrets du langage corporel : comment projeter la confiance sans dire un mot"
-seoTitleFr: "Langage corporel : inspirer confiance sans parler"
+seoTitleFr: "Langage corporel : inspirer la confiance"
 descriptionFr: "Votre corps parle avant que votre bouche ne s'ouvre. Découvrez les techniques de langage corporel qui projettent confiance, autorité et présence."
 pubDate: 2026-08-24
 updatedDate: 2026-10-26
 readTime: "5 MIN"
-image: "/images/blog/langage-corps-confiance-1.jpg"
+image: "/images/blog/langage-corps-confiance-1.webp"
 imageAlt: "Youssef Raihane - langage corps confiance concept"
 topic: "Confidence"
 keywords:

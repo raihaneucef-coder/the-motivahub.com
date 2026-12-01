@@ -3,12 +3,12 @@ title: "Atomic Habits Review (2026): 4 Reads, 18 Months Later"
 seoTitle: "Atomic Habits Book Review: 4 Reads, 18 Months"
 description: "An honest Atomic Habits review: what four reads over 18 months changed in writing, running and identity — with real numbers and who should skip it."
 titleFr: "Revue Atomic Habits : Rapport de Terrain en 4 Lectures"
-seoTitleFr: "Atomic Habits : rapport de terrain en 4 lectures"
+seoTitleFr: "Atomic Habits : rapport de terrain"
 descriptionFr: "Analyse complète du livre Atomic Habits de James Clear. Les 4 lois, la science, le protocole de 30 jours — et ce que la plupart des critiques laissent de côté."
 pubDate: 2026-08-13
 updatedDate: 2026-11-06
 readTime: "12 MIN"
-image: "/images/blog/atomic-habits-review-2.jpg"
+image: "/images/blog/atomic-habits-review-2.webp"
 imageAlt: "Open books fanned out with pink sticky tabs marking key pages"
 topic: "Habits"
 keywords:

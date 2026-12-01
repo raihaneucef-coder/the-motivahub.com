@@ -7,7 +7,7 @@ descriptionFr: "La motivation est imprévisible, les systèmes sont fiables. Pou
 pubDate: 2026-08-24
 updatedDate: 2026-10-26
 readTime: "6 MIN"
-image: "/images/blog/systemes-battent-motivation-2.jpg"
+image: "/images/blog/systemes-battent-motivation-2.webp"
 imageAlt: "A hand drawing a system flowchart on a whiteboard"
 topic: "Goals"
 keywords:

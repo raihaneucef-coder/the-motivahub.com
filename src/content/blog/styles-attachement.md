@@ -7,7 +7,7 @@ descriptionFr: "Les styles d'attachement influencent vos relations. Découvrez l
 pubDate: 2026-08-24
 updatedDate: 2026-10-26
 readTime: "6 MIN"
-image: "/images/blog/styles-attachement-3.jpg"
+image: "/images/blog/styles-attachement-3.webp"
 imageAlt: "A couple holding each other close, hands resting on shoulders"
 topic: "Relationships"
 keywords:

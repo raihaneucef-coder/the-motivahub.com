@@ -1,14 +1,14 @@
 ---
 title: "David Goggins Rules: The 5 Codes Behind His Unbreakable Mind"
-seoTitle: "David Goggins Rules: 5 Codes of an Unbreakable Mind"
+seoTitle: "David Goggins Rules: 5 Codes of a Strong Mind"
 description: "David Goggins rules, explained: the 40% Rule, Take Souls, Cookie Jar, Accountability Mirror and Callous Mind — with a how-to and a 7-day starter protocol."
 titleFr: "Règles de David Goggins : Les 5 Codes derrière son Esprit Inébranlable"
 seoTitleFr: "Règles de David Goggins : les 5 codes"
-descriptionFr: "Les règles de David Goggins expliquées : Règle des 40 %, Take Souls, Boîte à Cookies, Miroir de Responsabilité, Callosifier l'Esprit — avec un protocole de 7 jours."
+descriptionFr: "Règles de David Goggins : Règle des 40 %, Take Souls, Boîte à Cookies, Miroir de Responsabilité, Callosifier l'Esprit — protocole 7 jours."
 pubDate: 2026-08-24
 updatedDate: 2026-09-25
 readTime: "7 MIN"
-image: "/images/blog/regles-goggins-mental.jpg"
+image: "/images/blog/regles-goggins-mental.webp"
 imageAlt: "David Goggins' five mental rules - the callousing protocol illustrated"
 topic: "Discipline"
 keywords:

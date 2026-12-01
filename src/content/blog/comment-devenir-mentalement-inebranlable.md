@@ -8,7 +8,7 @@ descriptionFr: "Devenir mentalement inébranlable demande de la pratique. Décou
 pubDate: 2026-08-22
 updatedDate: 2026-09-12
 readTime: "7 MIN"
-image: "/images/blog/comment-devenir-mentalement-inebranlable.jpg"
+image: "/images/blog/comment-devenir-mentalement-inebranlable.webp"
 imageAlt: "Youssef Raihane - comment devenir mentalement inebranlable concept"
 topic: "Discipline"
 keywords:

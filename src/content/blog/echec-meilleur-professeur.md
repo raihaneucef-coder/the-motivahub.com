@@ -8,7 +8,7 @@ descriptionFr: "L'échec est ton meilleur professeur — si tu extrais la leçon
 pubDate: 2026-08-24
 updatedDate: 2026-09-25
 readTime: "6 MIN"
-image: "/images/blog/echec-meilleur-professeur-3.jpg"
+image: "/images/blog/echec-meilleur-professeur-3.webp"
 imageAlt: "A fallen king chess piece on a dark board beside a red piece, a lesson learned in defeat"
 topic: "Mindset"
 keywords:

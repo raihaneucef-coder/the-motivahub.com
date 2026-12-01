@@ -3,12 +3,12 @@ title: "Identity-Based Habits: The 90-Day Test That Made Them Stick"
 seoTitle: "Identity-Based Habits: What Made Them Stick"
 description: "Goal-based habits fail because the goal is external. Identity-based habits stick because you become someone. I tested this for 90 days — here's the evidence."
 titleFr: "Habitudes identitaires : le test de 90 jours qui a fait tenir mes habitudes"
-seoTitleFr: "Habitudes identitaires : le test qui les fait tenir"
+seoTitleFr: "Habitudes identitaires"
 descriptionFr: "Les habitudes d'objectifs échouent, les habitudes identitaires tiennent. Mon test de 90 jours : la différence, les preuves, et comment l'appliquer."
 pubDate: 2026-09-05
 updatedDate: 2026-11-06
 readTime: "9 MIN"
-image: "/images/blog/identity-based-habits-90-day-test-2.jpg"
+image: "/images/blog/identity-based-habits-90-day-test-2.webp"
 imageAlt: "Calendar with a circled date and a check habits note - the ninety day identity test"
 topic: "Habits"
 keywords:

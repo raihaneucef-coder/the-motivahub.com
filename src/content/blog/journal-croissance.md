@@ -1,13 +1,13 @@
 ---
 title: "Journaling for Growth: How Writing Transforms Your Self-Awareness"
-seoTitle: "Journaling for Growth: Writing for Self-Awareness"
+seoTitle: "Journaling for Growth"
 description: "Journaling is the cheapest therapy you will ever find. How 10 minutes of daily writing transforms self-awareness, emotional processing and decisions."
 titleFr: "Le journal pour grandir : comment l'écriture transforme ta conscience de toi"
-seoTitleFr: "Tenir un journal : développer sa conscience de soi"
+seoTitleFr: "Tenir un journal : conscience de soi"
 descriptionFr: "Le journal est la thérapie la moins chère que tu trouveras. 10 minutes d'écriture quotidienne transforment la conscience de soi et les décisions."
 pubDate: 2026-08-24
 updatedDate: 2026-10-26
-image: "/images/blog/journal-croissance-3.jpg"
+image: "/images/blog/journal-croissance-3.webp"
 imageAlt: "An open journal and pen on a wooden desk next to a laptop"
 topic: "Personal Growth"
 keywords:

@@ -8,7 +8,7 @@ descriptionFr: "La règle de 2 minutes pour la productivité est simple : commen
 pubDate: 2026-08-24
 updatedDate: 2026-10-18
 readTime: "6 MIN"
-image: "/images/blog/regle-2-min-productivite-3.jpg"
+image: "/images/blog/regle-2-min-productivite-3.webp"
 imageAlt: "A blue kitchen timer sitting on a table in soft light"
 topic: "Productivity"
 keywords:

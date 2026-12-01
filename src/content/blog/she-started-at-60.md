@@ -1,5 +1,6 @@
 ---
 title: "She Started at 60"
+seoTitleFr: "Elle a Commencé à 60 Ans"
 description: "Everyone told her she was too late. She started anyway, and the late start became her advantage — a story about timing, courage and beginning again."
 titleFr: "Elle a Commencé à 60 Ans : Il n'est Jamais Trop Tard"
 descriptionFr: "Elle a commencé à 60 ans et a réussi. Une histoire inspirante qui prouve qu'il n'est jamais trop tard pour poursuivre vos rêves."
@@ -7,7 +8,7 @@ pubDate: 2026-08-06
 updatedDate: 2026-10-26
 topic: "Stories"
 readTime: "4 MIN"
-image: "/images/blog/she-started-at-60-3.jpg"
+image: "/images/blog/she-started-at-60-3.webp"
 imageAlt: "A woman in her sixties training with a resistance band in a park"
 featured: false
 draft: false

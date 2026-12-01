@@ -3,12 +3,12 @@ title: "The 2-Minute Rule: 7-Day Protocol + Full Guide"
 seoTitle: "The 2-Minute Rule: 7-Day Protocol + Guide"
 description: "A practical, evidence-aware guide to James Clear's 2-minute rule: use a tiny start to reduce friction, test it for seven days, and keep what helps."
 titleFr: "La règle des 2 minutes : protocole de 7 jours + guide complet"
-seoTitleFr: "La règle des 2 minutes : protocole 7 jours + guide"
+seoTitleFr: "La règle des 2 minutes : guide 7 jours"
 descriptionFr: "Un guide pratique et nuancé de la règle des 2 minutes de James Clear : réduire la friction, tester un petit départ pendant sept jours et garder ce qui aide."
 pubDate: 2026-09-03
 updatedDate: 2026-11-29
 readTime: "12 MIN"
-image: "/images/blog/two-minute-rule-guide-1.jpg"
+image: "/images/blog/two-minute-rule-guide-1.webp"
 imageAlt: "Youssef Raihane - two minute rule guide concept"
 topic: "Habits"
 keywords:

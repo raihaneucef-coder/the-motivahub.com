@@ -8,7 +8,7 @@ descriptionFr: "La réussite ne signifie pas la même chose pour tout le monde. 
 pubDate: 2026-08-24
 updatedDate: 2026-10-26
 readTime: "6 MIN"
-image: "/images/blog/definition-reussite-2.jpg"
+image: "/images/blog/definition-reussite-2.webp"
 imageAlt: "Three hikers taking their own path through a mountain landscape beside a trail signpost"
 topic: "Success"
 keywords:

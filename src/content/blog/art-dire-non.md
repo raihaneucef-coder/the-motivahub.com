@@ -1,5 +1,6 @@
 ---
 title: "The Art of Saying No: How to Set Boundaries Without Guilt"
+seoTitleFr: "L'Art de Dire Non : fixer ses limites"
 seoTitle: "The Art of Saying No: Boundaries Without Guilt"
 description: "Every time you say yes to something you do not want, you say no to something you do. Learn the art of setting boundaries."
 titleFr: "L'Art de Dire Non : Guide pour Fixer des Limites"
@@ -7,7 +8,7 @@ descriptionFr: "Découvrez comment dire non sans culpabilité. Un guide complet 
 pubDate: 2026-08-24
 updatedDate: 2026-10-26
 readTime: "5 MIN"
-image: "/images/blog/art-dire-non-1.jpg"
+image: "/images/blog/art-dire-non-1.webp"
 imageAlt: "Youssef Raihane - art dire non concept"
 topic: "Confidence"
 keywords:

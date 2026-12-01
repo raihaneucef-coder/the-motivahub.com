@@ -1,5 +1,6 @@
 ---
 title: "Growth Mindset: How to Rewire Your Brain for Success"
+seoTitle: "Growth Mindset: How to Rewire Your Brain"
 description: "Learn how a growth mindset transforms failures into opportunities. Practical strategies to shift from fixed thinking to limitless potential."
 titleFr: "État d'esprit de croissance : comment reprogrammer ton cerveau pour réussir"
 seoTitleFr: "État d'esprit de croissance : le guide"
@@ -7,7 +8,7 @@ descriptionFr: "Comment un état d'esprit de croissance transforme les échecs e
 pubDate: 2026-08-24
 updatedDate: 2026-11-04
 readTime: "7 MIN"
-image: "/images/blog/growth-mindset-rewire-2.jpg"
+image: "/images/blog/growth-mindset-rewire-2.webp"
 imageAlt: "Two hands fitting large white puzzle pieces together"
 topic: "Mindset"
 keywords:

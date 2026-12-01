@@ -8,7 +8,7 @@ descriptionFr: "Le batching est une technique de productivité qui consiste à r
 pubDate: 2026-08-24
 updatedDate: 2026-10-26
 readTime: "9 MIN"
-image: "/images/blog/batching-productivite.jpg"
+image: "/images/blog/batching-productivite.webp"
 imageAlt: "Youssef Raihane's batching schedule - four productivity blocks for deep work"
 topic: "Productivity"
 keywords:

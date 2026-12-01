@@ -8,7 +8,7 @@ descriptionFr: "Tout le monde veut le succès du jour au lendemain. C'est un myt
 pubDate: 2026-08-24
 updatedDate: 2026-10-26
 readTime: "5 MIN"
-image: "/images/blog/mythe-reussite-instantanee-2.jpg"
+image: "/images/blog/mythe-reussite-instantanee-2.webp"
 imageAlt: "Tall bamboo grove - slow invisible growth before sudden success"
 topic: "Success"
 keywords:

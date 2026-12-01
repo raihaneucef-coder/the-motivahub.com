@@ -1,6 +1,6 @@
 ---
 title: "How to Maintain Focus in a World Designed to Distract You"
-seoTitle: "How to Focus in a World Designed to Distract You"
+seoTitle: "How to Focus in a Distracting World"
 description: "Your attention is the most valuable asset you own. Learn how to protect it, sharpen it, and use it to achieve what matters most."
 titleFr: "Comment rester concentré dans un monde fait pour te distraire"
 seoTitleFr: "Rester concentré dans un monde de distractions"
@@ -8,7 +8,7 @@ descriptionFr: "Ton attention est l'actif le plus précieux que tu possèdes. Ap
 pubDate: 2026-08-24
 updatedDate: 2026-10-26
 readTime: "7 MIN"
-image: "/images/blog/focus-monde-distractions-2.jpg"
+image: "/images/blog/focus-monde-distractions-2.webp"
 imageAlt: "A woman in headphones working with deep focus on her laptop by a window"
 topic: "Mindset"
 keywords:

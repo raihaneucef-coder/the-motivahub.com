@@ -8,7 +8,7 @@ descriptionFr: "Le jeûne intermittent est le mode alimentaire le plus populaire
 pubDate: 2026-08-24
 updatedDate: 2026-11-06
 readTime: "6 MIN"
-image: "/images/blog/jeune-intermittent.jpg"
+image: "/images/blog/jeune-intermittent.webp"
 imageAlt: "Overhead of a bowl with baked tofu, edamame, corn, cucumber, red cabbage, tomato and two peeled eggs - the meal that breaks a fast"
 imageAltFr: "Vue de dessus d'un bol de tofu grillé, edamame, maïs, concombre, chou rouge, tomate et deux œufs pelés : le repas qui rompt le jeûne"
 topic: "Nutrition"

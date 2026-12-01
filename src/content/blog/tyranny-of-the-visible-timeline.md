@@ -9,7 +9,7 @@ pubDate: 2026-08-20
 updatedDate: 2026-10-26
 topic: "Mindset"
 readTime: "4 MIN"
-image: "/images/blog/tyranny-of-the-visible-timeline.jpg"
+image: "/images/blog/tyranny-of-the-visible-timeline.webp"
 imageAlt: "Youssef Raihane - tyranny of the visible timeline concept"
 featured: false
 draft: false

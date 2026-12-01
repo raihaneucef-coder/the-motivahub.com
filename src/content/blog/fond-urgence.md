@@ -1,12 +1,14 @@
 ---
 title: "Emergency Fund: Why It Is Your Financial Foundation"
+seoTitleFr: "Fonds d'urgence : ta base financière"
+seoTitle: "Emergency Fund: Your Financial Foundation"
 description: "An emergency fund is not optional — it is essential. Without one, a single unexpected expense can derail your entire financial life."
 titleFr: "Fonds d'urgence : pourquoi c'est ta base financière"
 descriptionFr: "Un fonds d'urgence n'est pas optionnel — il est essentiel. Sans lui, une seule dépense imprévue peut faire dérailer toute ta vie financière."
 pubDate: 2026-08-24
 updatedDate: 2026-11-05
 readTime: "5 MIN"
-image: "/images/blog/fond-urgence.jpg"
+image: "/images/blog/fond-urgence.webp"
 imageAlt: "Youssef Raihane - fond urgence concept"
 topic: "Finance"
 keywords:

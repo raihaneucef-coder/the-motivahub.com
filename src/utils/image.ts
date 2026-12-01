@@ -29,12 +29,29 @@ export async function getImageDimensions(imagePath: string): Promise<{ width: nu
   }
 }
 
+function variantExists(candidate: string): boolean {
+  return fs.existsSync(path.join(IMAGE_DIR, candidate));
+}
+
+// Swap the extension for a sibling variant, preferring .webp when both exist.
+function withVariantExt(imagePath: string, suffix: string): string | null {
+  const match = imagePath.match(/^(.*?)(-sm)?\.(jpe?g|png|webp)$/i);
+  if (!match) return null;
+  const [, stem, sm = '',] = match;
+  const base = `${stem}${sm}${suffix}`;
+  for (const ext of ['.webp', '.jpg', '.jpeg', '.png']) {
+    const candidate = `${base}${ext}`;
+    if (candidate !== imagePath && variantExists(candidate)) return candidate;
+  }
+  return null;
+}
+
 export function thumbSrc(imagePath: string): string {
-  if (!imagePath.startsWith("/") || imagePath.includes("-sm.jpg")) return imagePath;
-  const smPath = imagePath.replace(/\.jpg$/, "-sm.jpg");
+  if (!imagePath.startsWith('/') || imagePath.includes('-sm.')) return imagePath;
+  const sm = withVariantExt(imagePath, '-sm');
   // Fall back to the original when no pre-generated thumbnail exists, so a
   // missing -sm variant never renders a broken image on the card.
-  return fs.existsSync(path.join(IMAGE_DIR, smPath)) ? smPath : imagePath;
+  return sm ?? imagePath;
 }
 
 // Article-cover srcset built from the pre-generated -sm/-md variants. Each
@@ -44,8 +61,15 @@ export function coverSrcset(imagePath: string, width: number): string {
   const candidates: string[] = [];
   const sm = thumbSrc(imagePath);
   if (sm !== imagePath) candidates.push(`${sm} 640w`);
-  const md = sm.replace(/-sm\.jpg$/, "-md.jpg");
-  if (md !== sm && fs.existsSync(path.join(IMAGE_DIR, md))) candidates.push(`${md} 800w`);
+  const md = withVariantExt(sm, '-md');
+  if (md && md !== sm) candidates.push(`${md} 800w`);
   candidates.push(`${imagePath} ${width}w`);
   return candidates.join(', ');
+}
+
+// MIME type for RSS enclosures / og:image consumers.
+export function imageMimeType(imagePath: string): string {
+  if (/\.webp$/i.test(imagePath)) return 'image/webp';
+  if (/\.png$/i.test(imagePath)) return 'image/png';
+  return 'image/jpeg';
 }

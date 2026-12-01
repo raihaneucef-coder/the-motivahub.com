@@ -1,12 +1,13 @@
 ---
 title: "Mental Resilience: How to Bounce Back from Anything"
+seoTitle: "Mental Resilience: How to Bounce Back"
 description: "Build unshakeable mental resilience. Science-backed strategies to recover from setbacks and come back stronger — the parasympathetic system is trainable."
 titleFr: "Résilience Mentale : Comment Devenir Plus Fort"
 descriptionFr: "La résilience mentale se construit. Découvrez les exercices et les mindset shifts pour développer une résilience à toute épreuve."
 pubDate: 2026-08-24
 updatedDate: 2026-09-21
 readTime: "7 MIN"
-image: "/images/blog/resilience-mentale-2.jpg"
+image: "/images/blog/resilience-mentale-2.webp"
 imageAlt: "Worn boxing gloves hanging - mental resilience"
 topic: "Mindset"
 keywords:

@@ -1,14 +1,14 @@
 ---
 title: "How to Build Habits That Last: A Practical System"
-seoTitle: "How to Build Habits That Last: A Practical System"
-description: "Build a habit you can keep: define the target, choose a cue, reduce friction, plan for misses, and review what works. Evidence, limits, and a seven-day starter plan."
+seoTitle: "How to Build Habits That Last"
+description: "Build a habit you can keep: define the target, choose a cue, reduce friction, plan for misses, review what works. Evidence, limits, 7-day plan."
 titleFr: "Comment construire des habitudes durables : un système pratique"
 seoTitleFr: "Construire des habitudes durables : la méthode"
 descriptionFr: "Définissez une cible, choisissez un signal, réduisez la friction et prévoyez les reprises. Une méthode pratique, ses preuves et ses limites."
 pubDate: 2026-08-24
 updatedDate: 2026-11-29
 readTime: "9 MIN"
-image: "/images/blog/comment-creer-des-habitudes.jpg"
+image: "/images/blog/comment-creer-des-habitudes.webp"
 imageAlt: "Youssef Raihane - comment creer des habitudes concept"
 topic: "Habits"
 keywords:

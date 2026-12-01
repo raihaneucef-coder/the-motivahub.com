@@ -8,7 +8,7 @@ descriptionFr: "Un système souple pour définir la vraie cible, réduire la pre
 pubDate: 2026-09-05
 updatedDate: 2026-11-29
 readTime: "12 MIN"
-image: "/images/blog/2-minute-rule-system-2.jpg"
+image: "/images/blog/2-minute-rule-system-2.webp"
 imageAlt: "Running shoes taking the first step on a track - the two minute rule system"
 topic: "Habits"
 keywords:

@@ -1,5 +1,6 @@
 ---
 title: "Atomic Habits by James Clear — The Complete Breakdown"
+seoTitleFr: "Revue Complète Atomic Habits"
 seoTitle: "Atomic Habits: The Complete Breakdown"
 description: "A deep dive into Atomic Habits: the 1% better every day philosophy, the four laws of behavior change, and how to build habits that actually stick."
 titleFr: "Revue Complète Atomic Habits : Analyse Approfondie"
@@ -7,7 +8,7 @@ descriptionFr: "Une revue détaillée du livre Atomic Habits. Découvrez les 4 l
 pubDate: 2026-08-24
 updatedDate: 2026-11-06
 readTime: "14 MIN"
-image: "/images/blog/atomic-habits-revue-complete-3.jpg"
+image: "/images/blog/atomic-habits-revue-complete-3.webp"
 imageAlt: "A hand flicking a row of white dominoes mid-fall, one small action triggering a chain reaction"
 topic: "Habits"
 keywords:

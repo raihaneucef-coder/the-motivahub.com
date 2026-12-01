@@ -1,5 +1,6 @@
 ---
 title: "Discipline vs Punishment: The Difference That Changes Everything"
+seoTitleFr: "Discipline vs Punition"
 seoTitle: "Discipline vs Punishment: The Key Difference"
 description: "Discipline builds the person. Punishment breaks them. The psychological difference, the moment people cross over, and three tests to tell them apart."
 titleFr: "Discipline vs Punition : Comprendre la Différence"
@@ -7,7 +8,7 @@ descriptionFr: "La discipline et la punition sont souvent confondues. Découvrez
 pubDate: 2026-09-05
 updatedDate: 2026-09-21
 readTime: "8 MIN"
-image: "/images/blog/discipline-vs-punishment-1.jpg"
+image: "/images/blog/discipline-vs-punishment-1.webp"
 imageAlt: "Youssef Raihane writing at his desk in Casablanca - discipline vs punishment concept"
 topic: "Discipline"
 keywords:

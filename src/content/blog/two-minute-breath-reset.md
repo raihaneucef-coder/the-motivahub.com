@@ -7,7 +7,7 @@ pubDate: 2026-08-19
 updatedDate: 2026-10-26
 topic: "Wellness"
 readTime: "3 MIN"
-image: "/images/blog/two-minute-breath-reset-3.jpg"
+image: "/images/blog/two-minute-breath-reset-3.webp"
 imageAlt: "A woman meditating cross-legged in a dark studio with soft window light"
 featured: false
 draft: false

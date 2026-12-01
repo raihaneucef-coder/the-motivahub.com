@@ -8,7 +8,7 @@ descriptionFr: "Fixer des limites n'est pas égoïste — c'est un acte d'amour.
 pubDate: 2026-08-18
 updatedDate: 2026-09-21
 readTime: "9 MIN"
-image: "/images/blog/boundaries-are-love-2.jpg"
+image: "/images/blog/boundaries-are-love-2.webp"
 imageAlt: "A white picket fence standing before blooming flowers in the sun"
 topic: "Relationships"
 keywords:

@@ -1,6 +1,6 @@
 ---
 title: "Comfort Zone vs Growth Zone: Why Discomfort Is Your Friend"
-seoTitle: "Comfort Zone vs Growth Zone: Why Discomfort Helps"
+seoTitle: "Comfort Zone vs Growth Zone"
 description: "Your comfort zone is a beautiful place, but nothing grows there. Learn why stepping into discomfort is the only path to growth."
 titleFr: "Zone de confort vs zone de croissance : pourquoi l'inconfort est votre ami"
 seoTitleFr: "Zone de confort vs zone de croissance"
@@ -8,7 +8,7 @@ descriptionFr: "Votre zone de confort est un endroit magnifique, mais rien n'y p
 pubDate: 2026-08-24
 updatedDate: 2026-10-26
 readTime: "6 MIN"
-image: "/images/blog/zone-confort-croissance-3.jpg"
+image: "/images/blog/zone-confort-croissance-3.webp"
 imageAlt: "A person leaping into open water at golden sunset, leaving the boat behind"
 topic: "Personal Growth"
 keywords:

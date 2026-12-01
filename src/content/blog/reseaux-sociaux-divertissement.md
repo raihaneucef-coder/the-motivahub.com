@@ -8,7 +8,7 @@ descriptionFr: "Les réseaux sociaux peuvent être un divertissement addictif. A
 pubDate: 2026-08-24
 updatedDate: 2026-10-26
 readTime: "5 MIN"
-image: "/images/blog/reseaux-sociaux-divertissement-3.jpg"
+image: "/images/blog/reseaux-sociaux-divertissement-3.webp"
 imageAlt: "A woman relaxing on a couch scrolling her phone in a bright living room"
 topic: "Entertainment"
 keywords:

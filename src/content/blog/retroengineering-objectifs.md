@@ -1,13 +1,14 @@
 ---
 title: "Reverse Engineering: How to Work Backward from Your Goal"
-seoTitle: "Reverse Engineering: Work Backward from Your Goal"
+seoTitleFr: "Rétro-ingénierie des Objectifs"
+seoTitle: "Reverse Engineering: Work Backward from Goals"
 description: "The most effective way to achieve any goal is to start at the end and work backward. Learn the reverse engineering method for goal achievement."
 titleFr: "Rétro-ingénierie des Objectifs : Partir de la Fin"
 descriptionFr: "La rétro-ingénierie des objectifs est une approche puissante. Commencez par la fin et travaillez en arrière pour créer un plan clair."
 pubDate: 2026-08-24
 updatedDate: 2026-10-26
 readTime: "5 MIN"
-image: "/images/blog/retroengineering-objectifs-2.jpg"
+image: "/images/blog/retroengineering-objectifs-2.webp"
 imageAlt: "A hand sketching a business plan timeline and growth curve in a notebook"
 topic: "Goals"
 keywords:

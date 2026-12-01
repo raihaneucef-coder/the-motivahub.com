@@ -1,6 +1,6 @@
 ---
 title: "The Pomodoro Technique: Work Smarter, Not Harder"
-seoTitle: "The Pomodoro Technique: Work Smarter, Not Harder"
+seoTitle: "The Pomodoro Technique"
 description: "The Pomodoro Technique is the simplest productivity system in the world. Work for 25 minutes, break for 5, repeat. Here is why it works."
 titleFr: "La technique Pomodoro : travaillez plus intelligemment, pas plus dur"
 seoTitleFr: "Technique Pomodoro : travailler plus malin"
@@ -8,7 +8,7 @@ descriptionFr: "La technique Pomodoro est le système de productivité le plus s
 pubDate: 2026-08-24
 updatedDate: 2026-10-26
 readTime: "5 MIN"
-image: "/images/blog/technique-pomodoro-3.jpg"
+image: "/images/blog/technique-pomodoro-3.webp"
 imageAlt: "A red vintage timer standing on a windowsill"
 topic: "Productivity"
 keywords:

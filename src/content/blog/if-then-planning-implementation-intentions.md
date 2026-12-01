@@ -9,7 +9,7 @@ pubDate: 2026-11-20
 updatedDate: 2026-11-20
 readTime: "10 MIN"
 wordCount: 1365
-image: "/images/blog/if-then-planning-implementation-intentions.jpg"
+image: "/images/blog/if-then-planning-implementation-intentions.webp"
 imageAlt: "Hand writing a task on a sticky note beside a paper to-do list"
 imageAltFr: "Main écrivant une tâche sur une note autocollante à côté d’une liste papier"
 topic: "Goals"

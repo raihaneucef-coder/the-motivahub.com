@@ -3,12 +3,12 @@ title: "Read 30 Books a Year: My 90-Day Test of a 20-Minute Habit"
 seoTitle: "How to Read 30 Books a Year (90-Day Test)"
 description: "I built a daily reading habit over 90 days. What worked, what failed, and the 20-minute system that finished 7 books in 3 months."
 titleFr: "Comment lire 30 livres par an (mon test de 90 jours sur l'habitude de 20 minutes)"
-seoTitleFr: "Comment lire 30 livres par an (test de 90 jours)"
+seoTitleFr: "Comment lire 30 livres par an (test 90 j)"
 descriptionFr: "J'ai construit une habitude de lecture en 90 jours. Ce qui a marché, ce qui a échoué, et le système de 20 minutes qui m'a fait finir 7 livres en 3 mois."
 pubDate: 2026-09-01
 updatedDate: 2026-10-26
 readTime: "10 MIN"
-image: "/images/blog/how-to-read-30-books-a-year-3.jpg"
+image: "/images/blog/how-to-read-30-books-a-year-3.webp"
 imageAlt: "A tall stack of books with a red hardcover on top in front of a bookshelf"
 topic: "Habits"
 keywords:

@@ -8,7 +8,7 @@ descriptionFr: "5 étapes pour devenir qui tu veux être : lance la boucle ident
 pubDate: 2026-08-24
 updatedDate: 2026-11-04
 readTime: "6 MIN"
-image: "/images/blog/identite-precde-resultat-2.jpg"
+image: "/images/blog/identite-precde-resultat-2.webp"
 imageAlt: "A small figure in a number seven jersey beside a golden trophy"
 topic: "Habits"
 keywords:

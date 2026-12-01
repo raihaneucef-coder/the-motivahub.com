@@ -9,7 +9,7 @@ pubDate: 2026-08-18
 updatedDate: 2026-09-12
 topic: "Wellness"
 readTime: "4 MIN"
-image: "/images/blog/rest-is-a-decision-not-a-collapse.jpg"
+image: "/images/blog/rest-is-a-decision-not-a-collapse.webp"
 imageAlt: "Youssef Raihane - rest is a decision not a collapse concept"
 featured: false
 draft: false

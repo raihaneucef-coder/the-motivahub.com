@@ -8,7 +8,7 @@ pubDate: 2026-08-22
 updatedDate: 2026-10-18
 topic: "Habits"
 readTime: "7 MIN"
-image: "/images/blog/small-wins-big-life-2.jpg"
+image: "/images/blog/small-wins-big-life-2.webp"
 imageAlt: "Hands stacking coins into small growing towers"
 featured: false
 draft: false

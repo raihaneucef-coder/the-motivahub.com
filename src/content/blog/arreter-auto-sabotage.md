@@ -6,7 +6,7 @@ descriptionFr: "L'auto-sabotage vous empêche d'atteindre vos objectifs. Découv
 pubDate: 2026-08-24
 updatedDate: 2026-10-26
 readTime: "10 MIN"
-image: "/images/blog/arreter-auto-sabotage-2.jpg"
+image: "/images/blog/arreter-auto-sabotage-2.webp"
 imageAlt: "Hands cutting loose threads on a weaving loom with scissors"
 topic: "Mindset"
 keywords:

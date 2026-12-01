@@ -1,14 +1,14 @@
 ---
 title: "The Viral Mindset Shift — How One Idea Changes Everything"
-seoTitle: "The Viral Mindset Shift: One Idea Changes Everything"
+seoTitle: "The Viral Mindset Shift"
 description: "A powerful mindset clip, 27 seconds long: identity precedes outcome. Here is the full story behind a transformative idea on motivation."
 titleFr: "Le changement de mindset viral — comment une idée change tout"
-seoTitleFr: "Le changement de mindset : une idée qui change tout"
+seoTitleFr: "Le changement de mindset"
 descriptionFr: "Une courte vidéo de mindset, 27 secondes : l'identité précède le résultat. Voici l'histoire complète derrière une idée transformative sur la motivation."
 pubDate: 2026-08-19
 updatedDate: 2026-10-26
 readTime: "6 MIN"
-image: "/images/blog/viral-mindset-shift.jpg"
+image: "/images/blog/viral-mindset-shift.webp"
 imageAlt: "Youssef Raihane - viral mindset shift concept"
 topic: "Mindset"
 keywords:

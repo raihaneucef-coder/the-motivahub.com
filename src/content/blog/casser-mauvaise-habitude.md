@@ -1,13 +1,14 @@
 ---
 title: "How to Break a Bad Habit — The Reverse Four Laws"
+seoTitle: "How to Break a Bad Habit"
 description: "Want to quit smoking, stop procrastinating, or eliminate junk food? Use the reverse four laws to break any bad habit permanently."
 titleFr: "Comment Casser une Mauvaise Habitude : Guide Pratique"
-seoTitleFr: "Casser une mauvaise habitude : le guide pratique"
+seoTitleFr: "Casser une mauvaise habitude"
 descriptionFr: "Casser une mauvaise habitude demande plus que de la volonté. Découvrez les stratégies basées sur la science pour remplacer les habitudes nocives."
 pubDate: 2026-08-24
 updatedDate: 2026-10-26
 readTime: "9 MIN"
-image: "/images/blog/casser-mauvaise-habitude-2.jpg"
+image: "/images/blog/casser-mauvaise-habitude-2.webp"
 imageAlt: "A woman holding a pink frosted donut in one hand and a green apple in the other, choosing between them"
 topic: "Habits"
 keywords:

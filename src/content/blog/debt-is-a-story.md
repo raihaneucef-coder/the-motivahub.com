@@ -9,7 +9,7 @@ pubDate: 2026-08-16
 updatedDate: 2026-10-26
 topic: "Finance"
 readTime: "4 MIN"
-image: "/images/blog/debt-is-a-story.jpg"
+image: "/images/blog/debt-is-a-story.webp"
 imageAlt: "Youssef Raihane - debt is a story concept"
 featured: false
 draft: false

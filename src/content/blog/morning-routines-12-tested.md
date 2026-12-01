@@ -8,7 +8,7 @@ descriptionFr: "Quatorze jours, douze routines, quatre archétypes. Les routines
 pubDate: 2026-09-03
 updatedDate: 2026-11-06
 readTime: "16 MIN"
-image: "/images/blog/morning-routines-12-tested-1.jpg"
+image: "/images/blog/morning-routines-12-tested-1.webp"
 imageAlt: "Youssef Raihane - morning routines 12 tested concept"
 topic: "Habits"
 keywords:

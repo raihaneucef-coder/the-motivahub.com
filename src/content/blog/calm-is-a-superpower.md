@@ -1,5 +1,6 @@
 ---
 title: "Calm Is a Superpower: How Composure Quietly Outperforms Talent"
+seoTitleFr: "Le Calme est un Super-Pouvoir"
 seoTitle: "Calm Is a Superpower: Composure Over Talent"
 description: "The room quiets when calm walks in. In a world of noise, staying centered is the rarest skill — here is how to build it without years of meditation."
 titleFr: "Le Calme est un Super-Pouvoir : Cultiver la Sérenité"
@@ -7,7 +8,7 @@ descriptionFr: "Dans un monde bruyant, le calme est votre super-pouvoir. Apprene
 pubDate: 2026-08-11
 updatedDate: 2026-10-26
 readTime: "8 MIN"
-image: "/images/blog/calm-is-a-superpower.jpg"
+image: "/images/blog/calm-is-a-superpower.webp"
 imageAlt: "Youssef Raihane practicing calm before a difficult client meeting - one slow breath"
 topic: "Wellness"
 keywords:

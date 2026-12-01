@@ -6,9 +6,10 @@ titleFr: "Mémoire de travail : pourquoi vous vous sentez surchargé mentalement
 seoTitleFr: "Mémoire de travail : pourquoi la surcharge"
 descriptionFr: "Votre mémoire de travail est limitée, pas faible. Surcharge cognitive, entraînement, sommeil, mouvement : ce que dit la recherche et une expérience de 7 jours."
 pubDate: 2026-11-20
+updatedDate: 2026-12-01
 readTime: "11 MIN"
 wordCount: 2584
-image: "/images/blog/working-memory-not-a-muscle.jpg"
+image: "/images/blog/working-memory-not-a-muscle.webp"
 imageAlt: "Top view of a messy desk with crumpled paper, sticky notes, laptop, books, and a calculator"
 imageAltFr: "Vue de dessus d’un bureau encombré de papiers froissés, notes autocollantes, ordinateur portable, livres et calculatrice"
 topic: "Mindset"

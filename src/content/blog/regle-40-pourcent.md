@@ -1,6 +1,6 @@
 ---
 title: "The 40% Rule: I Tested Goggins' Protocol for 30 Days"
-seoTitle: "David Goggins' 40% Rule: I Tested It for 30 Days"
+seoTitle: "David Goggins' 40% Rule"
 description: "I tested Goggins' 40% rule for 30 days and tracked 47 mental walls: 77% of pushes paid off, 10% backfired. The protocol, the science, and when the wall is real."
 titleFr: "La Règle des 40 % : Testée Pendant 30 Jours — Résultats Réels"
 seoTitleFr: "Règle des 40 % : Testée 30 Jours"
@@ -8,7 +8,7 @@ descriptionFr: "J'ai testé la règle des 40 % de Goggins 30 jours : 77 % des po
 pubDate: 2026-09-01
 updatedDate: 2026-10-26
 readTime: "8 MIN"
-image: "/images/blog/regle-40-pourcent-3.jpg"
+image: "/images/blog/regle-40-pourcent-3.webp"
 imageAlt: "A runner pushing hard through a sprint on an outdoor track"
 topic: "Discipline"
 keywords:

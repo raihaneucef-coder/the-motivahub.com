@@ -3,13 +3,13 @@ title: "Run Your Own Race: The Discipline of Pacing"
 seoTitle: "Run Your Own Race: The Discipline of Pacing"
 description: "The fastest way to lose a race is to run someone else's. Learn to hold your own pace when everyone around you sprints — and why comparison is a trap."
 titleFr: "Courez Votre Propre Course : Ne Comparez pas votre Chapitre 1 au Chapitre 20"
-seoTitleFr: "Courir sa propre course : arrêter de se comparer"
+seoTitleFr: "Courir sa propre course"
 descriptionFr: "Courez votre propre course. La comparaison est le voleur de la joie. Apprenez à tenir votre rythme quand tout le monde sprinte autour de vous."
 pubDate: 2026-08-18
 updatedDate: 2026-11-06
 topic: "Sport"
 readTime: "6 MIN"
-image: "/images/blog/run-your-own-race-2.jpg"
+image: "/images/blog/run-your-own-race-2.webp"
 imageAlt: "A lone runner crossing the grass infield of an outdoor athletics track, empty lanes in the foreground"
 imageAltFr: "Un coureur seul traverse le terrain en herbe d'une piste d'athlétisme, lignes vides au premier plan"
 featured: false

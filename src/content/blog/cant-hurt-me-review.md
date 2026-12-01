@@ -8,7 +8,7 @@ descriptionFr: "J'ai lu Can't Hurt Me 3 fois en 2 ans. Cette critique sépare le
 pubDate: 2026-09-01
 updatedDate: 2026-10-26
 readTime: "11 MIN"
-image: "/images/blog/cant-hurt-me-review.jpg"
+image: "/images/blog/cant-hurt-me-review.webp"
 imageAlt: "Youssef Raihane's accountability mirror sticky notes from Can't Hurt Me - 90 day experiment"
 topic: "Discipline"
 keywords:
