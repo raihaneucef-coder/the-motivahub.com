@@ -78,4 +78,4 @@ Once your paragraph exists, compare it to reality every three months. Three ques
 
 <div data-i18n-html="article_definition-reussite_p14"><blockquote><em>Success is not the key to happiness. Happiness is the key to success. — Albert Schweitzer</em></blockquote></div>
 
-<div data-i18n-html="article_definition-reussite_p16"><strong>Define your success today.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> helps you discover what matters most. Track your progress with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_definition-reussite_p16"><strong>Define success in your own words.</strong> Choose one observable action that would make the definition real this week. Use our <a href="/tracker/">Habit Tracker</a> to record the attempt, not to grade your worth.</div>

@@ -9,7 +9,7 @@ const title = "Best Stoicism Books 2026 — Motiva Hub";
 const description = "The best books on Stoic philosophy — from Marcus Aurelius to modern teachers. Timeless ideas for a resilient inner life.";
 ---
 
-<Layout title={title} description={description}>
+<Layout title={title} description={description} ogType="article" articleSection="Books">
   <script type="application/ld+json" set:html={JSON.stringify({
     "@context": "https://schema.org",
     "@graph": [
@@ -22,8 +22,8 @@ const description = "The best books on Stoic philosophy — from Marcus Aurelius
         "datePublished": "2026-09-01", // first commit of these EN pages (7507ed4); approximate, not a verified publish date
         "dateModified": "2026-10-17", // last real content change (be0fc25); build-date churn made Google distrust it
         "inLanguage": "en",
-        "author": { "@type": "Person", name: "Youssef Raihane", url: "https://the-motivahub.com/about/" },
-        "publisher": { "@type": "Organization", name: "Motiva Hub", logo: { "@type": "ImageObject", url: "https://the-motivahub.com/logo.jpg" } },
+        "author": { "@id": "https://the-motivahub.com/author/youssef-raihane/#person" },
+        "publisher": { "@id": "https://the-motivahub.com/#organization" },
         "mainEntityOfPage": { "@type": "WebPage", "@id": "https://the-motivahub.com/best/stoicism-books/" }
       },
       {

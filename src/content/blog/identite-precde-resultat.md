@@ -121,6 +121,6 @@ relatedArticles:
 
 <div data-i18n-html="article_identite-precde-resultat_p32"><blockquote><em>You do not have to be great to start, but you have to start to be great. The first step is deciding who you want to become. The second step is proving it with your actions.</em></blockquote></div>
 
-<div data-i18n-html="article_identite-precde-resultat_p34"><strong>Build your new identity.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> gives you 30 days of evidence for your new self. Track your votes with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_identite-precde-resultat_p34"><strong>Choose one action that reflects the person you want to become.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> can help you repeat and review it without turning identity into a test. Track the action, not your worth, with our <a href="/tracker/">Habit Tracker</a>.</div>
 
 <div data-i18n-html="article_identite-precde-resultat_p35"><strong>Why this works — the deeper idea:</strong> for the philosophical case that identity comes before goals, read the companion essay <a href="/journal/identity-precedes-outcome/">Identity Precedes Outcome</a>.</div>

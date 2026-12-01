@@ -88,4 +88,4 @@ Before saying yes, ask: "If this were not already on my calendar, would I choose
 
 <div data-i18n-html="article_pouvoir-du-non_p18"><blockquote><em>The difference between successful people and very successful people is that very successful people say no to almost everything.</em></blockquote></div>
 
-<div data-i18n-html="article_pouvoir-du-non_p20"><strong>Protect your priorities.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> teaches you to say no to what does not serve you. Track your discipline with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_pouvoir-du-non_p20"><strong>Prepare one no and one alternative.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> can help you test the boundary, notice the reaction and adjust the wording. Track when it protects your priorities with our <a href="/tracker/">Habit Tracker</a>.</div>

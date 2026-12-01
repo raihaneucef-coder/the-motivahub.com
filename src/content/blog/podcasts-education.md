@@ -82,4 +82,4 @@ Whatever you are working through — a specific illness, a career pivot, a niche
 <div data-i18n-html="article_podcasts-education_p16">A use-it system beats a longer list: one episode per week that earns its hours. Before pressing play, write the question you want it to answer. Listen at normal speed while walking, not while scrolling. Pause twice to say out loud the one thing worth keeping. And within twenty-four hours, act on it or send the exact moment to the person it fits. Three episodes done that way beat thirty half-remembered.</div>
 
 
-<div data-i18n-html="article_podcasts-education_p15"><strong>Start learning today.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> gives you the structure to learn daily. Track your progress with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_podcasts-education_p15"><strong>Choose one episode and one applied action.</strong> Listen with a question in mind, then note what you will use. Our <a href="/tracker/">Habit Tracker</a> can keep the learning action visible.</div>

@@ -86,4 +86,4 @@ Do not just remove screen time — replace it. Read, walk, exercise, or spend ti
 
 <div data-i18n-html="article_detox-numerique_p16"><blockquote><em>Almost everything will work again if you unplug it for a few minutes — including you. — Anne Lamott</em></blockquote></div>
 
-<div data-i18n-html="article_detox-numerique_p18"><strong>Start your digital detox today.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> helps you build screen-free habits. Track your progress with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_detox-numerique_p18"><strong>Test one screen boundary.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> can help you pair it with a replacement activity and review what is sustainable. Track your screen time with our <a href="/tracker/">Habit Tracker</a>.</div>

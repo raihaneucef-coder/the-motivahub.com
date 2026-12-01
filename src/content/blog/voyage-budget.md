@@ -94,4 +94,4 @@ Each city-to-city transfer costs money (transport) and time (logistics). Staying
 
 <div data-i18n-html="article_voyage-budget_p15"><blockquote><em>The world is a book and those who do not travel read only one page. — often attributed to Saint Augustine</em></blockquote></div>
 
-<div data-i18n-html="article_voyage-budget_p17"><strong>Travel on a budget today.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> gives you the discipline to save for travel. Track your progress with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_voyage-budget_p17"><strong>Set one travel budget category and track the actuals.</strong> Use the real numbers to adjust the plan rather than treating discipline as a guarantee. Our <a href="/tracker/">Habit Tracker</a> can organise the review; this is not financial advice.</div>

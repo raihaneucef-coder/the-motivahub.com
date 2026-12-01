@@ -83,4 +83,4 @@ A single long-haul round-trip can emit roughly 1.6 tonnes CO₂ per passenger, w
 
 <div data-i18n-html="article_voyage-lent_p15"><blockquote><em>Travel is the only thing you buy that makes you richer. — Unknown</em></blockquote></div>
 
-<div data-i18n-html="article_voyage-lent_p17"><strong>Travel slowly today.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> gives you the habits to travel with purpose. Track your adventures with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_voyage-lent_p17"><strong>Choose one slower itinerary decision.</strong> Leave room for one place, one conversation or one unplanned hour, then note what the extra space changed. Use our <a href="/tracker/">Habit Tracker</a> to plan and reflect.</div>

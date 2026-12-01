@@ -166,24 +166,11 @@ body:has(.journal-hero-banner,.guides-hero-banner,.tools-hero-banner,.bk-hero,.p
 }
 
 /* ==========================================================================
-   design/header-hero - Phase 4 (Oct-27, scoped task): homepage hero = image
-   only. Hides the text overlaid on the main hero (eyebrow, title, subtitle,
-   CTA, stats line). The hero <img>, its scrim and the scroll parallax are
-   untouched; the markup stays in the DOM (display:none only), so no i18n key,
-   SEO tag, translation or JS hook is removed anywhere. Inner pages keep
-   their full header (this is scoped by body:has(.hero-portrait)); the
-   MegaMenu behind the Menu button still carries every section link.
-   --------------------------------------------------------------------------
-   Oct-27 correction: the header reduction went one step too far. The five
-   section links in .header-nav (Journal / Guides / Tools / Books / Podcast,
-   i.e. LE JOURNAL, GUIDES, OUTILS, LIVRES, PODCAST on /fr/) are part of the
-   navigation the owner wants ON TOP of the hero image, so they are no longer
-   hidden here — only the search chip stays out. The header over the hero is
-   now: Motiva Hub wordmark (24px, option C) + the 5 section links + EN/FR +
-   Menu. Below 1000px the inline nav already collapses to the Menu button by
-   the pre-existing rules (L10 and the F-02 audit fix), which is unchanged.
+   design/header-hero - Phase 4: homepage hero copy restored
+   The eyebrow, title, subtitle, primary CTA and proof line remain over the
+   static portrait. The five section links stay visible in the top header;
+   only the search chip remains hidden in this composition.
    ========================================================================== */
-.hero-portrait .hero-content { display: none; }
 body:has(.hero-portrait) .site-header .header-search { display: none; }
 
 /* ==========================================================================
@@ -630,8 +617,7 @@ h1 { font-size: clamp(2rem, 3.2vw + 0.5rem, 3rem); font-weight: 400; }
 h2 { font-size: clamp(1.5rem, 2vw + 0.5rem, 2rem); font-weight: 500; }
 h3 { font-size: clamp(1.2rem, 1vw + 0.6rem, 1.45rem); font-weight: 500; }
 
-/* Hero (currently image-only on the homepages — kept consistent in case it
-   is re-enabled): no shadow stack, no gradient fill on the accent word. */
+/* Hero: no shadow stack, no gradient fill on the accent word. */
 .hero-title { font-size: clamp(2rem, 3.2vw + 0.5rem, 3rem); font-weight: 400; letter-spacing: -0.015em; line-height: 1.1; text-shadow: none; }
 .hero-title em {
   background: none;
@@ -720,15 +706,12 @@ h3 { font-size: clamp(1.2rem, 1vw + 0.6rem, 1.45rem); font-weight: 500; }
   object-position: center top !important;
   z-index: 0 !important;
 }
-/* Oct-27 (photo-clarity pass): the hero carries no text any more (Phase 4 hid
-   .hero-content), so the scrim's only remaining jobs are (a) a shade behind the
-   transparent header's cream wordmark/pills at the very top and (b) a seamless
-   blend into the ink .trust-strip below. The old 0.40-0.85 mid-band was eating
-   the photograph, so the middle is now almost clear and the darkening is pushed
-   to the two edges. */
+/* The scrim protects the hero copy and the transparent header while keeping
+   the middle of the photograph clear. Darkening increases toward the bottom
+   edge, where the editorial content sits. */
 .hero-portrait-overlay {
   z-index: 1 !important;
-  background: linear-gradient(180deg, rgba(10,10,10,0.34) 0%, rgba(10,10,10,0.1) 16%, rgba(10,10,10,0.04) 42%, rgba(10,10,10,0.28) 70%, rgba(10,10,10,0.78) 88%, rgba(10,10,10,0.98) 100%) !important;
+  background: linear-gradient(180deg, rgba(10,10,10,0.52) 0%, rgba(10,10,10,0.38) 18%, rgba(10,10,10,0.68) 40%, rgba(10,10,10,0.84) 60%, rgba(10,10,10,0.94) 80%, rgba(10,10,10,0.98) 100%) !important;
 }
 /* Mobile: text overlays video, positioned lower */
 @media (max-width: 768px) {
@@ -751,7 +734,7 @@ h3 { font-size: clamp(1.2rem, 1vw + 0.6rem, 1.45rem); font-weight: 500; }
     object-position: center 20% !important;
   }
   .hero-portrait-overlay {
-    background: linear-gradient(180deg, rgba(10,10,10,0) 0%, rgba(10,10,10,0.2) 40%, rgba(10,10,10,0.7) 65%, rgba(10,10,10,0.92) 100%) !important;
+    background: linear-gradient(180deg, rgba(10,10,10,0.5) 0%, rgba(10,10,10,0.4) 20%, rgba(10,10,10,0.76) 38%, rgba(10,10,10,0.88) 55%, rgba(10,10,10,0.95) 75%, rgba(10,10,10,0.98) 100%) !important;
   }
   .hero-portrait .hero-title {
     font-size: clamp(1.6rem, 6.5vw, 2.2rem) !important;
@@ -805,20 +788,20 @@ h3 { font-size: clamp(1.2rem, 1vw + 0.6rem, 1.45rem); font-weight: 500; }
     display: inline-flex !important;
   }
 }
-/* Same scale as the section-4 level-1 rule (the element is currently hidden on
-   the image-only homepages, but the legacy 4rem/6vw size was out of step with
-   every other H1 on the site — if the hero copy is ever re-enabled it now lands
-   on the same 48px maximum). */
+/* Keep the restored hero title on the same scale as the other page H1s. */
 .hero-portrait .hero-title {
   font-size: clamp(2rem, 3.2vw + 0.5rem, 3rem);
   text-align: left !important;
   margin-left: 0 !important;
   max-width: none !important;
+  text-shadow: 0 2px 14px rgba(0,0,0,0.65);
 }
 .hero-portrait .hero-subtitle {
   text-align: left !important;
   margin-left: 0 !important;
   max-width: 50ch !important;
+  color: rgba(242,242,242,0.94);
+  text-shadow: 0 1px 8px rgba(0,0,0,0.75);
 }
 .hero-content { text-align: left !important; padding-left: clamp(20px, 4vw, 56px) !important; padding-bottom: 40px !important; }
 .hero-eyebrow { margin: 20px 0 0 !important; }
@@ -942,6 +925,9 @@ h3 { font-size: clamp(1.2rem, 1vw + 0.6rem, 1.45rem); font-weight: 500; }
   .hero-content { padding-left: 20px !important; text-align: left !important; }
   .hero-portrait .hero-title { text-align: left !important; }
   .hero-portrait .hero-subtitle { text-align: left !important; }
+  .hero-line { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 20px !important; justify-content: start !important; }
+  .hero-line-sep { display: none; }
+  .hero-line-quiz { grid-column: 1 / -1; margin-top: 4px; }
   .hero-btns { justify-content: flex-start !important; }
   .hero-meta { text-align: left !important; margin: 0 !important; max-width: none !important; justify-items: start !important; }
   .hero-meta-item { align-items: flex-start !important; }
@@ -2104,6 +2090,18 @@ h3 { font-size: clamp(1.2rem, 1vw + 0.6rem, 1.45rem); font-weight: 500; }
   font-family: var(--sans); font-size: 0.8125rem; color: var(--text-2); margin-bottom: 0;
 }
 .d30-day-action strong { color: var(--text-1); }
+.d30-day-adaptation {
+  margin: 2px 0 0; padding-left: 12px; border-left: 2px solid var(--line);
+  font-family: var(--sans); font-size: 0.8125rem; line-height: 1.6; color: var(--text-3);
+}
+.d30-day-adaptation strong, .d30-day-reflection strong {
+  display: block; margin-bottom: 2px; color: var(--text-2); font-size: 0.6875rem;
+  text-transform: uppercase; letter-spacing: 0.08em;
+}
+.d30-day-reflection {
+  margin: 4px 0 0; font-family: var(--sans); font-size: 0.8125rem;
+  line-height: 1.6; color: var(--text-3);
+}
 @media (max-width: 560px) {
   .d30-day-card { grid-template-columns: 1fr; gap: 8px; }
   .d30-day-num { font-size: 1.25rem; }
@@ -2866,7 +2864,7 @@ h3 { font-size: clamp(1.2rem, 1vw + 0.6rem, 1.45rem); font-weight: 500; }
 }
 .au-story-inner .journal-section-title { margin: 0 0 28px; }
 .au-story-inner p:not(.au-section-kicker) {
-  font-family: var(--sans); font-size: 1rem; line-height: 1.75; color: var(--text-3); margin: 0 0 18px;
+  font-family: var(--serif); font-size: 1.0625rem; line-height: 1.7; color: var(--text-3); margin: 0 0 18px;
 }
 .au-pullquote {
   font-family: var(--serif); font-style: italic; font-size: clamp(1.3rem, 2.6vw, 1.75rem);
@@ -2882,8 +2880,8 @@ h3 { font-size: clamp(1.2rem, 1vw + 0.6rem, 1.45rem); font-weight: 500; }
   font-family: var(--serif); font-size: clamp(1.15rem, 2vw, 1.375rem);
   line-height: 1.55; color: var(--text-2); margin: 0 0 22px;
 }
-.au-promise-inner p:not(.au-section-kicker):not(.au-promise-lead) {
-  font-family: var(--sans); font-size: 1rem; line-height: 1.75; color: var(--text-3); margin: 0 0 18px;
+.au-promise-inner p:not(.au-section-kicker):not(.au-promise-lead):not(.au-promise-links) {
+  font-family: var(--serif); font-size: 1.0625rem; line-height: 1.7; color: var(--text-3); margin: 0 0 18px;
 }
 .au-promise-links a { color: var(--text-1); text-decoration: none; }
 .au-promise-links a:hover { text-decoration: underline; }
@@ -3095,10 +3093,9 @@ body.menu-open #cookie-consent {
 @media (max-width: 768px) {
   /* Portrait asset keeps the subject in frame; overrides the old 20%/top rules */
   .hero-video { object-position: center 22% !important; }
-  /* Same edge-only treatment as the desktop scrim (text is gone, so the mid
-     band no longer needs shade); slightly deeper up top because the portrait
-     crop puts bright sky right under the header. */
-  .hero-portrait-overlay { background: linear-gradient(180deg, rgba(10,10,10,0.42) 0%, rgba(10,10,10,0.14) 18%, rgba(10,10,10,0.05) 45%, rgba(10,10,10,0.3) 72%, rgba(10,10,10,0.82) 90%, rgba(10,10,10,1) 100%) !important; }
+  /* Edge-only treatment keeps the portrait clear while protecting the
+     restored copy and the header at the top and bottom of the screen. */
+  .hero-portrait-overlay { background: linear-gradient(180deg, rgba(10,10,10,0.5) 0%, rgba(10,10,10,0.3) 24%, rgba(10,10,10,0.64) 48%, rgba(10,10,10,0.84) 68%, rgba(10,10,10,0.96) 100%) !important; }
 }
 
 /* ============================================================
@@ -3220,6 +3217,7 @@ body.menu-open #cookie-consent {
 .hero-line { display: flex; align-items: baseline; flex-wrap: wrap; gap: 10px 14px; margin-top: 30px; font-family: var(--mono); font-size: 0.6875rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--cream); }
 .hero-line-item b { font-family: var(--serif); font-size: 1.45rem; letter-spacing: 0; color: var(--cream); font-weight: 400; margin-right: 6px; }
 .hero-line-sep { opacity: 0.35; }
+.hero-line-group { display: inline-flex; align-items: baseline; gap: 14px; white-space: nowrap; }
 .hero-textlink { color: var(--or-light); border-bottom: 1px solid rgba(255,255,255,0.45); transition: color 0.2s ease; }
 .hero-textlink:hover { color: var(--accent-soft); }
 .feed-grid .card-featured { grid-column: 1 / -1; display: grid; grid-template-columns: 1.15fr 1fr; gap: 36px; align-items: center; }

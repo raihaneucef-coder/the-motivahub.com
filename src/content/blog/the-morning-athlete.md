@@ -6,7 +6,7 @@ titleFr: "L'athlète du matin : pourquoi 5h gagne toujours (et comment y arriver
 seoTitleFr: "L'athlète du matin : pourquoi 5 h du matin gagne"
 descriptionFr: "J'ai testé l'entraînement matinal pendant 5 ans — athlète, coach, personne ordinaire. Ce qui marche, ce qui échoue, et pourquoi 5h gagne toujours."
 pubDate: 2026-09-06
-updatedDate: 2026-11-13
+updatedDate: 2026-11-29
 readTime: "10 MIN"
 image: "/images/blog/the-morning-athlete-3.jpg"
 imageAlt: "A runner in a beanie crossing a sunlit field beside a low sports building, in early morning light"
@@ -29,7 +29,7 @@ tags:
   - "guide"
   - "self-improvement"
   - "fitness"
-wordCount: 2196
+wordCount: 2353
 faq:
   - q: "Is 5 AM really the best time to work out?"
     a: "A 2020 review of exercise timing (Schumacher et al., <em>Exercise and Sport Sciences Reviews</em>, <a href=\"https://pubmed.ncbi.nlm.nih.gov/32658039/\">PubMed 32658039</a>) explores the hypothesis that keeping a consistent exercise time — usually morning — supports adherence in adults with overweight or obesity, and it states plainly that the evidence is still limited. The practical reason isn't magic — it's structural. Morning workouts can't be canceled by meetings, family obligations, or 'I had a long day.' They're protected by time itself."
@@ -145,7 +145,7 @@ relatedArticles:
 
 <div data-i18n-html="article_the-morning-athlete_p34">Wrong. Morning workouts help with all of those. But they're not a substitute. I needed to also fix sleep, work, and food.</div>
 
-<div data-i18n-html="article_the-morning-athlete_p35">The fix: Workout is one tool. Sleep, food, recovery matter more. Don't expect the workout to carry everything. Water belongs on that short list too: you wake up dry, and starting flat makes the first ten minutes feel like twenty (<a href="/journal/water-before-willpower/">water before willpower</a>).</div>
+<div data-i18n-html="article_the-morning-athlete_p35">The fix: Workout is one tool. Sleep, food and recovery matter too. Don't expect the workout to carry everything. Water belongs on that list, but you do not wake up with a fixed fluid deficit: overnight losses vary. Drink with breakfast or when thirsty, especially before a hot or long session (<a href="/journal/water-before-willpower/">water before willpower</a>).</div>
 
 <div data-i18n-html="article_the-morning-athlete_p36"><h3>Failure 5: "Comparing to Instagram athletes."</h3></div>
 

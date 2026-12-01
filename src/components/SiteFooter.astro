@@ -74,6 +74,7 @@ const lang = getLangFromUrl(Astro.url);
       <div class="footer-bottom-links">
         <a href={lang === 'fr' ? '/' : '/fr/'} hreflang={lang === 'fr' ? 'en' : 'fr'}>{lang === 'fr' ? 'English' : 'Fran\u00e7ais'}</a>
         <Link href="/about/" data-i18n="footerAbout">About</Link>
+        <Link href="/bio/">{lang === "fr" ? "Lien en bio" : "Link in bio"}</Link>
         <Link href="/contact/" data-i18n="footerContact">Contact</Link>
         <Link href="/privacy/" data-i18n="footerPrivacy">Privacy</Link>
         <Link href="/terms/" data-i18n="footerTerms">Terms</Link>

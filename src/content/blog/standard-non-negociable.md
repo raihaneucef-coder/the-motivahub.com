@@ -113,7 +113,7 @@ The power of a non-negotiable standard is that it never changes. Rain or shine. 
 
 <div data-i18n-html="article_standard-non-negociable_p23"><blockquote><em>The standard you set for yourself is the standard you will become. Set it high. Never lower it. Watch what happens.</em></blockquote></div>
 
-<div data-i18n-html="article_standard-non-negociable_p25"><strong>Set your non-negotiable standard.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> gives you 30 standards to practice. Track your consistency with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_standard-non-negociable_p25"><strong>Test one standard as an experiment.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> can help you define the cue, try a small version and review what fits. Use our <a href="/tracker/">Habit Tracker</a> to note consistency and adjust the rule when circumstances change.</div>
 
 <div data-i18n-html="article_standard-non-negociable_p31"><h2>FAQ</h2></div>
 

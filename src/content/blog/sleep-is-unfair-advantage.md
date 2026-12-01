@@ -326,7 +326,7 @@ Morning sunlight ($0): biggest energy boost.</div>
 <p><strong>The cheapest sleep upgrades that work</strong></p>
 <p><a href="https://www.amazon.fr/s?k=blackout+curtains&tag=motivahub-21" target="_blank" rel="nofollow sponsored noopener" style="font-weight:bold;">Blackout Curtains</a> — best single sleep upgrade (€20-40)</p>
 <p><a href="https://www.amazon.fr/s?k=sleep+mask+comfortable&tag=motivahub-21" target="_blank" rel="nofollow sponsored noopener" style="font-weight:bold;">Sleep Mask</a> — for travel or light leak (€10-20)</p>
-<p><a href="https://www.amazon.fr/dp/0735211290?tag=motivahub-21" target="_blank" rel="nofollow sponsored noopener" style="font-weight:bold;">Why We Sleep by Matthew Walker</a> — the science</p>
+<p><a href="https://www.amazon.fr/dp/1501144324?tag=motivahub-21" target="_blank" rel="nofollow sponsored noopener" style="font-weight:bold;">Why We Sleep by Matthew Walker</a> — the science</p>
 <p style="font-size:0.85em;color:#666;margin-top:0.5rem;">As an Amazon Associate we earn from qualifying purchases. Price unchanged.</p>
 </div></div>
 

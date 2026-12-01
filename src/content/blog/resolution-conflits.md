@@ -83,4 +83,4 @@ A repair attempt is any gesture — a joke, an admission, a soft tone, a touch �
 
 <div data-i18n-html="article_resolution-conflits_p15"><blockquote><em>In the end, the quality of your relationships determines the quality of your life. — Esther Perel</em></blockquote></div>
 
-<div data-i18n-html="article_resolution-conflits_p17"><strong>Fight fair today.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> helps you build the self-control that prevents destructive conflict. Track your progress with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_resolution-conflits_p17"><strong>Try one repair phrase in a calm moment.</strong> Describe the issue, name your need and listen before responding. Use our <a href="/tracker/">Habit Tracker</a> to prepare the conversation; seek qualified relationship support when needed.</div>

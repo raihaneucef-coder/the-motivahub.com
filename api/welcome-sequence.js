@@ -15,7 +15,7 @@
  * We also accept ?key=${CRON_SECRET} for manual testing.
  */
 import { Resend } from 'resend';
-import { TEMPLATES, SEQUENCE_STEPS, fill } from '../src/data/welcomeEmails.js';
+import { PDF_CATALOG, fill, getSequenceSteps, getTemplate } from '../src/data/welcomeEmails.js';
 
 const DAY_MS = 24 * 60 * 60 * 1000;
 
@@ -68,24 +68,30 @@ export default async function handler(req, res) {
       summary.checked++;
       if (c.unsubscribed) { summary.skipped++; continue; }
 
+      const source = String(c.metadata?.source || 'habit-stack-kit');
+      const sequenceSteps = getSequenceSteps(source);
+      if (!sequenceSteps.length) { summary.skipped++; continue; }
+
       const created = parseCreated(c.created_at);
       if (!created) { summary.skipped++; continue; }
       const daysSince = (now - created) / DAY_MS;
 
       // Only steps whose single-day window we are currently inside.
-      const due = SEQUENCE_STEPS.filter((s) => daysSince >= s.afterDays && daysSince < s.afterDays + 1);
+      const due = sequenceSteps.filter((s) => daysSince >= s.afterDays && daysSince < s.afterDays + 1);
       if (!due.length) { summary.skipped++; continue; }
 
       const firstName = c.first_name || '';
+      const pdf = PDF_CATALOG[source] || {};
       for (const step of due) {
-        const tpl = TEMPLATES[step.key];
+        const tpl = getTemplate(source, step.key);
+        if (!tpl) continue;
         try {
           const r = await resend.emails.send({
             from: FROM,
             to: c.email,
-            subject: tpl.subject({}),
-            html: fill(tpl.html(), { firstName }),
-            headers: { 'X-Entity-Ref-ID': `${step.key}-${c.id}` },
+            subject: tpl.subject(pdf),
+            html: fill(tpl.html(), { firstName, pdf }),
+            headers: { 'X-Entity-Ref-ID': `${source}-${step.key}-${c.id}` },
           });
           if (r.error) throw new Error(r.error.message);
           summary.sent.push({ email: c.email, step: step.key });

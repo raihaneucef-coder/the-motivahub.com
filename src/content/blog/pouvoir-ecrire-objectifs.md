@@ -84,4 +84,4 @@ The same study reported a further advantage for people who wrote goals AND share
 
 <div data-i18n-html="article_pouvoir-ecrire-objectifs_p17"><blockquote><em>Write it on your heart that every day is the best day in the year. — Ralph Waldo Emerson</em></blockquote></div>
 
-<div data-i18n-html="article_pouvoir-ecrire-objectifs_p19"><strong>Write your goal today.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> gives you 30 goals to write and achieve. Track your progress with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_pouvoir-ecrire-objectifs_p19"><strong>Write one goal and one next action.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> can help you turn the action into a repeatable experiment and review it. Track the step with our <a href="/tracker/">Habit Tracker</a>; you do not need 30 goals.</div>

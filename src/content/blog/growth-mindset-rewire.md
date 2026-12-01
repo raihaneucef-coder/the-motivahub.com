@@ -129,6 +129,6 @@ relatedArticles:
 
 <div data-i18n-html="article_growth-mindset-rewire_p37"><blockquote><em>You are not what you are today. You are what you decide to become tomorrow — and every day after that.</em></blockquote></div>
 
-<div data-i18n-html="article_growth-mindset-rewire_p39"><strong>Ready to build your growth mindset?</strong> Start with our <a href="/30-days-discipline/">30 Days of Discipline</a> — a daily challenge that rewires your thinking through action. Track your progress with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_growth-mindset-rewire_p39"><strong>Test one learning behaviour, not a brain rewrite.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> can help you choose a small action, collect evidence and review what changes. Track the attempt with our <a href="/tracker/">Habit Tracker</a>.</div>
 
 <div data-i18n-html="article_growth-mindset-rewire_p41"><strong>Related reads on Motiva Hub:</strong> <a href="/journal/mindset-etat-esprit/">Mindset, état d'esprit</a> · <a href="/journal/identity-based-habits-90-day-test/">Identity-Based Habits: The 90-Day Test That Made Them Stick</a> · <a href="/journal/two-minute-rule-guide/">2-Minute Rule guide</a></div>

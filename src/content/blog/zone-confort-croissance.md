@@ -85,4 +85,4 @@ You cannot know whether you enjoy teaching, negotiating, or leading a project fr
 
 <div data-i18n-html="article_zone-confort-croissance_p15"><blockquote><em>Life begins at the end of your comfort zone. — Neale Donald Walsch</em></blockquote></div>
 
-<div data-i18n-html="article_zone-confort-croissance_p17"><strong>Step outside your comfort zone.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> gives you daily challenges. Track your courage with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_zone-confort-croissance_p17"><strong>Try one safe stretch.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> can help you plan a small challenge, adapt it to your capacity and review what you learn. Record the attempt with our <a href="/tracker/">Habit Tracker</a>.</div>

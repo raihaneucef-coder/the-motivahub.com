@@ -1,9 +1,9 @@
 ---
 // F-12: first-party cookie banner with Google CMP coordination.
 // The certified Google CMP (Funding Choices) does not load for most visitors
-// (0 fundingchoices requests observed), so Consent Mode v2 stays all-denied
-// forever and GA4 stopped collecting (nothing since 2026-10-27). This banner
-// collects an EXPLICIT analytics decision locally and coordinates with the CMP:
+// (0 fundingchoices requests observed). This banner therefore collects an
+// EXPLICIT analytics decision locally and coordinates with the CMP. GA4 stays
+// unloaded until that decision grants analytics_storage:
 //  - the banner's Accept grants analytics_storage ONLY — personalized ads are
 //    never enabled from localStorage alone (requires a valid certified-CMP/TCF
 //    signal, which we do not fabricate);
@@ -26,7 +26,6 @@
 <script is:inline>
   (function () {
     var KEY = "mh-consent";
-    var GRACE_MS = 3500;
     var LANG = document.documentElement.lang || "en";
     var TXT_EN = { t: "We use cookies to measure traffic and improve the site. Analytics stay off until you accept. Ads stay limited or non-personalized.", a: "Accept", r: "Reject" };
     var TXT = {
@@ -68,6 +67,8 @@
       if (persist) { try { localStorage.setItem(KEY, JSON.stringify(Object.assign({ v: 2 }, v))); } catch (e) {} }
       var banner = document.getElementById("mh-consent-banner");
       if (banner) banner.hidden = true;
+      // Layout ne charge GA4 qu'après un consentement analytics explicite.
+      try { window.dispatchEvent(new CustomEvent("mh-consent-change", { detail: v })); } catch (e) {}
     }
 
     function show() {
@@ -101,16 +102,14 @@
 
     var banner = document.getElementById("mh-consent-banner");
     var decision = stored(false);
-    // GA's idle-loaded config waits (max ~1.2s) for this flag so the consent
-    // verdict below is in the queue before the first page_view is sent.
+    // Drapeau conservé pour les intégrations externes : la décision initiale
+    // est appliquée avant la fin du document, mais GA4 n'est pas encore chargé.
     window.__mhConsentSettled = true;
     if (decision) {
       apply(decision, false);
-      // gtag.js is idle-loaded and may process the denied default (and even
-      // fire the page_view) before this end-of-body script runs, so the
-      // stored update can lose that race. Re-assert the stored decision at
-      // safe points: the last consent entry always wins. Skipped when a
-      // same-load user decision exists (it is authoritative).
+      // Réaffirmer le choix enregistré après le chargement et à deux reprises.
+      // Le dernier signal Consent Mode l'emporte ; une décision utilisateur
+      // faite pendant cette visite reste prioritaire.
       var reassert = function () {
         if (window.__mhUserDecidedThisLoad) return;
         var d = stored(true);
@@ -122,8 +121,21 @@
     } else {
       window.__mhConsentSettled = false;
       apply(ALL_DENIED, false);
-      var grace = setTimeout(show, GRACE_MS);
-      window.addEventListener("mh-consent-reopen", function () { clearTimeout(grace); show(); });
+      // Le bandeau reste hors du rendu initial pour ne pas devenir le LCP.
+      // Le consentement demeure refusé jusqu'à une interaction ou à l'ouverture
+      // explicite depuis « Gérer le consentement ».
+      var interactionEvents = ["pointerdown", "keydown", "touchstart", "scroll"];
+      var onFirstInteraction = function () {
+        interactionEvents.forEach(function (name) {
+          window.removeEventListener(name, onFirstInteraction);
+        });
+        // Attendre la fin du clic évite que le bandeau ne recouvre la cible
+        // entre pointerdown et pointerup, ce qui ferait perdre le premier tap.
+        setTimeout(show, 0);
+      };
+      interactionEvents.forEach(function (name) {
+        window.addEventListener(name, onFirstInteraction, { passive: true });
+      });
     }
 
     // Registered unconditionally so "Manage consent" always works, even when a

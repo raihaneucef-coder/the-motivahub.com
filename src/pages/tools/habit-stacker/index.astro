@@ -2,8 +2,8 @@
 import Layout from "../../../layouts/Layout.astro";
 import NewsletterSection from "../../../components/NewsletterSection.astro";
 
-const title = "Habit Stack Generator — Build Your Atomic Habits Chain";
-const description = "Free 2-minute tool. Combine any new habit with an existing one. Get a personalized 30-day implementation plan based on James Clear's habit stacking formula.";
+const title = "Habit Stack Generator — Build an If-Then Plan";
+const description = "Free habit stacking tool. Pair a new action with a reliable cue and get a flexible 28-day experiment you can review and adjust.";
 
 const currentHabits = [
   "Brush my teeth", "Pour my morning coffee", "Sit at my desk", "Take off my shoes",
@@ -39,18 +39,27 @@ const newHabits = [
     "name": title,
     "description": description,
     "url": "https://the-motivahub.com/tools/habit-stacker/",
-    "applicationCategory": "HealthApplication",
+    "applicationCategory": "LifestyleApplication",
     "operatingSystem": "Any",
     "browserRequirements": "Requires JavaScript",
     "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
     "author": { "@type": "Person", "@id": "https://the-motivahub.com/author/youssef-raihane/#person", "name": "Youssef Raihane" }
   })} />
+  <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "What is habit stacking?", "acceptedAnswer": { "@type": "Answer", "text": "Habit stacking links a new action to an existing cue using an if-then plan. The cue must be reliable and the action must fit the context. It can make the next step easier to notice, but it does not remove motivation, ability, or obstacles." } },
+      { "@type": "Question", "name": "How long does a habit stack take?", "acceptedAnswer": { "@type": "Answer", "text": "There is no fixed timeline. A 28-day plan is a useful review period, not proof that a habit has formed. Habit formation varies by behavior, context, and person." } },
+      { "@type": "Question", "name": "Can I stack several new habits on one cue?", "acceptedAnswer": { "@type": "Answer", "text": "You can test more than one, but each action adds time and another link that must work. Start with one, observe what happens, and add another only if the first remains useful and manageable." } }
+    ]
+  })} />
 
   <section class="hs-head">
     <div class="container">
       <p class="kicker" data-i18n="hsKicker">Free Tool · 2-Minute Setup</p>
-      <h1 data-i18n-html="hsTitle">Build a <em>Habit Stack</em> That Actually Sticks</h1>
-      <p data-i18n="hsSubtitle">James Clear's method: pair a new habit with one you already do automatically. Get a personalized 30-day plan.</p>
+      <h1 data-i18n-html="hsTitle">Build a <em>Habit Stack</em> You Can Test</h1>
+      <p data-i18n="hsSubtitle">Pair a new action with a cue that already happens. Get a flexible 28-day experiment, not a promise of automaticity.</p>
       <p class="page-head-tagline">Small tools. Daily use. Real change.</p>
     </div>
   </section>
@@ -60,29 +69,29 @@ const newHabits = [
       <div class="hs-shell">
         <div class="hs-step hs-step-1" data-step="1">
           <p class="hs-step-num" data-i18n="hsStep1Num">STEP 1</p>
-          <h2 data-i18n="hsStep1Title">Pick a habit you already do</h2>
-          <p class="hs-step-hint" data-i18n="hsStep1Hint">Choose something you do every day without thinking.</p>
+          <h2 data-i18n="hsStep1Title">Pick a cue that already happens</h2>
+          <p class="hs-step-hint" data-i18n="hsStep1Hint">Choose something observable and reasonably reliable in your day.</p>
           <div class="hs-options">
             {currentHabits.map((h) => (
               <button class="hs-option" data-current>{h}</button>
             ))}
           </div>
           <div class="hs-custom">
-            <input type="text" placeholder="Or write your own..." aria-label="Custom current habit" data-custom-current data-i18n-placeholder="hsCustomPlaceholder" />
+            <input type="text" placeholder="Or write your own cue..." aria-label="Custom current habit" data-custom-current data-i18n-placeholder="hsCustomPlaceholder" />
           </div>
         </div>
 
         <div class="hs-step hs-step-2" data-step="2" hidden>
           <p class="hs-step-num" data-i18n="hsStep2Num">STEP 2</p>
-          <h2 data-i18n="hsStep2Title">Choose a new habit to stack on</h2>
-          <p class="hs-step-hint" data-i18n="hsStep2Hint">Pick the smallest possible version. 2 minutes max.</p>
+          <h2 data-i18n="hsStep2Title">Choose one small action</h2>
+          <p class="hs-step-hint" data-i18n="hsStep2Hint">Make it specific and easy to start. Two minutes is an option, not a scientific threshold.</p>
           <div class="hs-options">
             {newHabits.map((h) => (
               <button class="hs-option hs-option-new" data-new>{h}</button>
             ))}
           </div>
           <div class="hs-custom">
-            <input type="text" placeholder="Or write your own..." aria-label="Custom new habit" data-custom-new data-i18n-placeholder="hsCustomPlaceholderNew" />
+            <input type="text" placeholder="Or write your own action..." aria-label="Custom new habit" data-custom-new data-i18n-placeholder="hsCustomPlaceholderNew" />
           </div>
         </div>
 
@@ -96,30 +105,30 @@ const newHabits = [
           </div>
 
           <div class="hs-result-plan">
-            <h3 data-i18n="hsPlanTitle">Your 30-Day Protocol</h3>
+            <h3 data-i18n="hsPlanTitle">Your 28-Day Experiment</h3>
             <div class="hs-plan-grid">
               <div class="hs-plan-card">
-                <p class="hs-plan-day" data-i18n="hsPlanDays1">Days 1-7</p>
-                <p class="hs-plan-text" data-i18n="hsPlanText1">Do the stack once daily. Same time. Same place. No exceptions.</p>
+                <p class="hs-plan-day" data-i18n="hsPlanDays1">Week 1</p>
+                <p class="hs-plan-text" data-i18n="hsPlanText1">Try the smallest version when the cue appears. Note whether the cue happened.</p>
               </div>
               <div class="hs-plan-card">
-                <p class="hs-plan-day" data-i18n="hsPlanDays2">Days 8-14</p>
-                <p class="hs-plan-text" data-i18n="hsPlanText2">Track on a paper calendar. Each day = an X. Don't break the chain.</p>
+                <p class="hs-plan-day" data-i18n="hsPlanDays2">Week 2</p>
+                <p class="hs-plan-text" data-i18n="hsPlanText2">Review what helped or blocked the action. Change one part of the plan.</p>
               </div>
               <div class="hs-plan-card">
-                <p class="hs-plan-day" data-i18n="hsPlanDays3">Days 15-21</p>
-                <p class="hs-plan-text" data-i18n="hsPlanText3">Notice if it's feeling automatic. If yes, expand duration slightly.</p>
+                <p class="hs-plan-day" data-i18n="hsPlanDays3">Week 3</p>
+                <p class="hs-plan-text" data-i18n="hsPlanText3">Keep, shrink, or adjust the action. Add another stack only if this one stays manageable.</p>
               </div>
               <div class="hs-plan-card">
-                <p class="hs-plan-day" data-i18n="hsPlanDays4">Days 22-30</p>
-                <p class="hs-plan-text" data-i18n="hsPlanText4">You have a habit. Add a second stack only after this one feels natural.</p>
+                <p class="hs-plan-day" data-i18n="hsPlanDays4">Week 4</p>
+                <p class="hs-plan-text" data-i18n="hsPlanText4">Review the month. Continue, revise, or stop. Twenty-eight days do not prove automaticity.</p>
               </div>
             </div>
           </div>
 
           <div class="hs-result-cta">
             <button class="btn-pill btn-pill-cream" id="hs-restart" data-i18n="hsRestart">Build Another Stack</button>
-            <a class="btn-pill btn-pill-secondary" href="/guides/atomic-habits-ultimate-guide/" data-i18n="hsReadGuide">Read the Full Atomic Habits Guide →</a>
+            <a class="btn-pill btn-pill-secondary" href="/guides/atomic-habits-ultimate-guide/" data-i18n="hsReadGuide">Read the Atomic Habits Guide →</a>
           </div>
         </div>
       </div>
@@ -128,14 +137,29 @@ const newHabits = [
 
   <section class="hs-faq">
     <div class="container">
-      <h2 data-i18n="hsFaqTitle">Why habit stacking works</h2>
-      <p data-i18n="hsFaqP1">Most people try to build new habits from nothing. They rely on willpower and motivation — both temporary. Habit stacking works because it the an already-cemented neural pathway. Your brain has thousands of automatic behaviors. By chaining your new habit onto an existing one, you get free momentum.</p>
-      <p data-i18n-html="hsFaqP2">The formula: <em>"After [CURRENT], I will [NEW]."</em> Specific, immediate, no thinking required. This is the same principle every athlete, surgeon, and CEO uses — they don't invent new cues, they reuse existing ones.</p>
-      <p data-i18n="hsFaqP3">You can start using this method right now. The tool above gives you the structure. The discipline is in showing up for 30 days.</p>
+      <h2 data-i18n="hsFaqTitle">What habit stacking can—and cannot—do</h2>
+      <p data-i18n="hsFaqP1">Habit stacking links a new action to an existing cue. It can make the next step easier to notice, but it does not remove motivation, ability, or obstacles.</p>
+      <p data-i18n-html="hsFaqP2">The formula: <em>"After [CUE], I will [ACTION]."</em> The cue must be reliable and the action must fit the context.</p>
+      <p data-i18n="hsFaqP3">Research on implementation intentions supports clear if-then plans on average, with smaller effects after publication-bias correction. Use this 28-day plan as an experiment, not a deadline.</p>
+      <p data-i18n-html="hsFaqP4">Read the <a href="/journal/habit-stacking-routine/">evidence, limits, and examples</a> before you start.</p>
+      <div class="hs-faq-details">
+        <details>
+          <summary>What is habit stacking?</summary>
+          <p>Habit stacking links a new action to an existing cue using an if-then plan. The cue must be reliable and the action must fit the context. It can make the next step easier to notice, but it does not remove motivation, ability, or obstacles.</p>
+        </details>
+        <details>
+          <summary>How long does a habit stack take?</summary>
+          <p>There is no fixed timeline. A 28-day plan is a useful review period, not proof that a habit has formed. Habit formation varies by behavior, context, and person.</p>
+        </details>
+        <details>
+          <summary>Can I stack several new habits on one cue?</summary>
+          <p>You can test more than one, but each action adds time and another link that must work. Start with one, observe what happens, and add another only if the first remains useful and manageable.</p>
+        </details>
+      </div>
     </div>
   </section>
 
-  <NewsletterSection variant="default" showLeadMagnet={true} title="Get your stack tracked daily in your inbox." buttonText="Send My Plan" />
+  <NewsletterSection variant="default" showLeadMagnet={true} title="Get practical habit ideas in your inbox." buttonText="Send Me the Ideas" />
   <script type="application/ld+json" set:html={JSON.stringify({
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -211,6 +235,9 @@ const newHabits = [
     state.current = '';
     state.new = '';
     document.querySelectorAll('.hs-option').forEach((b) => b.classList.remove('selected'));
+    document.querySelectorAll('[data-custom-current], [data-custom-new]').forEach((input) => { input.value = ''; });
+    document.querySelector('[data-result-current]').textContent = '';
+    document.querySelector('[data-result-new]').textContent = '';
     goTo(1);
   });
 })();
@@ -309,6 +336,10 @@ const newHabits = [
   .btn-pill-secondary { background: transparent; color: var(--ink); border: 1px solid var(--line); }
 
   .hs-faq { padding: 64px 0; background: var(--cream); text-align: center; }
+  .hs-faq-details { max-width: 720px; margin: 32px auto 0; text-align: left; }
+  .hs-faq-details details { border-bottom: 1px solid rgba(0,0,0,0.1); padding: 14px 0; }
+  .hs-faq-details summary { font-family: var(--serif); font-size: 18px; cursor: pointer; color: var(--ink); }
+  .hs-faq-details details p { margin: 12px 0 0; }
   .hs-faq h2 { font-family: var(--serif); font-size: 28px; margin: 0 0 24px; color: var(--ink); }
   .hs-faq p { max-width: 720px; margin: 0 auto 16px; line-height: 1.7; color: var(--ink); font-size: 16px; }
 </style>

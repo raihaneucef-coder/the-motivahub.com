@@ -158,7 +158,7 @@ relatedArticles:
 
 <hr />
 
-<div data-i18n-html="article_resilience-mentale_p43"><strong>Build your resilience.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> trains your mind to bounce back through daily challenges. Track your recovery with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_resilience-mentale_p43"><strong>Choose one recovery practice after a setback.</strong> Rest, reach out to someone or take one small action when appropriate. Our <a href="/tracker/">Habit Tracker</a> can record what helped; it is not a substitute for mental health care.</div>
 
 <hr />
 

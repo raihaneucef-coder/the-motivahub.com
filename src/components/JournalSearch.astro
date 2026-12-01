@@ -1,0 +1,350 @@
+---
+interface Props {
+  locale?: "en" | "fr";
+}
+
+const { locale = "en" } = Astro.props;
+const fr = locale === "fr";
+---
+
+<section class="journal-search-section" data-journal-search data-locale={locale} aria-label={fr ? "Recherche dans le journal" : "Search the journal"}>
+  <div class="container">
+    <div class="journal-search-panel">
+      <label class="journal-search-label" for="journal-search">{fr ? "Rechercher dans le journal" : "Search the journal"}</label>
+      <input
+        id="journal-search"
+        type="search"
+        class="journal-search-input"
+        placeholder={fr ? "Titre, sujet ou mots-clés…" : "Title, topic or keywords…"}
+        aria-label={fr ? "Rechercher des articles" : "Search articles"}
+        aria-controls="journal-browse journal-search-results"
+        aria-describedby="journal-search-status"
+        autocomplete="off"
+        data-i18n-placeholder="searchPlaceholder"
+      />
+      <p id="journal-search-status" class="journal-search-status" role="status" aria-live="polite"></p>
+    </div>
+
+    <div id="journal-browse" class="journal-browse">
+      <slot />
+    </div>
+
+    <div id="journal-search-results" class="grid journal-search-results" aria-label={fr ? "Résultats de recherche" : "Search results"} hidden></div>
+    <p id="no-results" class="journal-no-results" hidden data-i18n="noResults">
+      {fr ? "Aucun résultat. Essayez une autre formulation." : "No results found. Try another phrase."}
+    </p>
+    <p id="journal-search-error" class="journal-search-error" role="alert" hidden>
+      {fr ? "La recherche est momentanément indisponible. Réessayez dans un instant." : "Search is temporarily unavailable. Please try again."}
+    </p>
+  </div>
+</section>
+
+<script>
+  type SearchArticle = {
+    title: string;
+    titleFr?: string;
+    description: string;
+    descriptionFr?: string;
+    topic: string;
+    topicFr?: string;
+    keywords?: string[];
+    tags?: string[];
+    datePublished?: string;
+    url: string;
+    urlFr?: string;
+  };
+
+  const root = document.querySelector<HTMLElement>("[data-journal-search]");
+  if (root) {
+    const locale = root.dataset.locale === "fr" ? "fr" : "en";
+    const fr = locale === "fr";
+    const input = root.querySelector<HTMLInputElement>("#journal-search")!;
+    const browse = root.querySelector<HTMLElement>("#journal-browse")!;
+    const results = root.querySelector<HTMLElement>("#journal-search-results")!;
+    const status = root.querySelector<HTMLElement>("#journal-search-status")!;
+    const noResults = root.querySelector<HTMLElement>("#no-results")!;
+    const error = root.querySelector<HTMLElement>("#journal-search-error")!;
+    const limit = 24;
+    let indexPromise: Promise<SearchArticle[]> | null = null;
+    let debounceTimer: number | undefined;
+    let requestId = 0;
+
+    const normalize = (value: string) => value
+      .toLocaleLowerCase(locale)
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .replace(/[^\p{L}\p{N}]+/gu, " ")
+      .trim();
+
+    function loadIndex(): Promise<SearchArticle[]> {
+      if (!indexPromise) {
+        indexPromise = fetch("/mcp-index.json")
+          .then((response) => {
+            if (!response.ok) throw new Error("Index unavailable");
+            return response.json();
+          })
+          .then((data) => Array.isArray(data.articles) ? data.articles : [])
+          .catch((cause) => {
+            indexPromise = null;
+            throw cause;
+          });
+      }
+      return indexPromise;
+    }
+
+    function articleFields(article: SearchArticle) {
+      const title = fr ? article.titleFr || article.title : article.title;
+      const description = fr ? article.descriptionFr || article.description : article.description;
+      const topic = fr ? article.topicFr || article.topic : article.topic;
+      return [
+        { value: normalize(title), weight: 8 },
+        { value: normalize([...(article.keywords || []), ...(article.tags || [])].join(" ")), weight: 5 },
+        { value: normalize(topic), weight: 3 },
+        { value: normalize(description), weight: 2 },
+        { value: normalize(article.title), weight: 1 },
+        { value: normalize(article.titleFr || ""), weight: 1 },
+      ];
+    }
+
+    function searchArticles(articles: SearchArticle[], query: string) {
+      const phrase = normalize(query);
+      const tokens = phrase.split(/\s+/).filter(Boolean);
+      if (!tokens.length) return [];
+
+      return articles
+        .map((article) => {
+          const fields = articleFields(article);
+          let score = 0;
+          for (const token of tokens) {
+            let found = false;
+            for (const field of fields) {
+              if (field.value.includes(token)) {
+                score += field.weight;
+                found = true;
+              }
+            }
+            if (!found) return { article, score: 0 };
+          }
+          if (fields[0].value.includes(phrase)) score += 12;
+          else if (fields[3].value.includes(phrase)) score += 5;
+          return { article, score };
+        })
+        .filter((entry) => entry.score > 0)
+        .sort((a, b) => b.score - a.score || (b.article.datePublished || "").localeCompare(a.article.datePublished || ""))
+        .map((entry) => entry.article);
+    }
+
+    function articleUrl(article: SearchArticle): string {
+      const canonical = fr ? article.urlFr || article.url : article.url;
+      try {
+        return new URL(canonical, window.location.origin).pathname;
+      } catch {
+        return fr ? "/fr/journal/" : "/journal/";
+      }
+    }
+
+    function formatDate(value?: string): string {
+      if (!value) return "";
+      const date = new Date(`${value}T00:00:00`);
+      if (Number.isNaN(date.getTime())) return "";
+      return new Intl.DateTimeFormat(fr ? "fr-FR" : "en-US", {
+        month: "short",
+        day: "numeric",
+        year: "numeric",
+      }).format(date);
+    }
+
+    function renderResults(matches: SearchArticle[]) {
+      const fragment = document.createDocumentFragment();
+      for (const article of matches.slice(0, limit)) {
+        const card = document.createElement("article");
+        card.className = "journal-search-result";
+
+        const meta = document.createElement("p");
+        meta.className = "journal-search-result-meta";
+        const topic = fr ? article.topicFr || article.topic : article.topic;
+        const date = formatDate(article.datePublished);
+        meta.textContent = [topic, date].filter(Boolean).join(" · ");
+
+        const heading = document.createElement("h3");
+        const link = document.createElement("a");
+        link.href = articleUrl(article);
+        link.textContent = fr ? article.titleFr || article.title : article.title;
+        heading.append(link);
+
+        const excerpt = document.createElement("p");
+        excerpt.className = "journal-search-result-excerpt";
+        excerpt.textContent = fr ? article.descriptionFr || article.description : article.description;
+
+        card.append(meta, heading, excerpt);
+        fragment.append(card);
+      }
+      results.replaceChildren(fragment);
+    }
+
+    function updateUrl(query: string) {
+      const url = new URL(window.location.href);
+      if (query) url.searchParams.set("q", query);
+      else url.searchParams.delete("q");
+      window.history.replaceState({}, "", `${url.pathname}${url.search}${url.hash}`);
+    }
+
+    function showBrowse() {
+      browse.hidden = false;
+      results.hidden = true;
+      results.replaceChildren();
+      noResults.hidden = true;
+      error.hidden = true;
+      status.textContent = "";
+      root.setAttribute("aria-busy", "false");
+    }
+
+    async function applyQuery(rawQuery: string, updateLocation = true) {
+      const query = rawQuery.trim();
+      const currentRequest = ++requestId;
+      if (!query) {
+        showBrowse();
+        if (updateLocation) updateUrl("");
+        return;
+      }
+
+      browse.hidden = true;
+      results.hidden = true;
+      results.replaceChildren();
+      noResults.hidden = true;
+      error.hidden = true;
+      status.textContent = fr ? "Recherche en cours…" : "Searching…";
+      root.setAttribute("aria-busy", "true");
+      if (updateLocation) updateUrl(query);
+
+      try {
+        const articles = await loadIndex();
+        if (currentRequest !== requestId) return;
+        const matches = searchArticles(articles, query);
+        const shown = Math.min(matches.length, limit);
+        const noun = fr
+          ? shown === 1 ? "résultat" : "résultats"
+          : shown === 1 ? "result" : "results";
+        status.textContent = fr
+          ? `${shown} ${noun} pour « ${query} »`
+          : `${shown} ${noun} for “${query}”`;
+        noResults.hidden = matches.length > 0;
+        if (matches.length > 0) {
+          renderResults(matches);
+          results.hidden = false;
+        }
+      } catch {
+        if (currentRequest !== requestId) return;
+        status.textContent = "";
+        error.hidden = false;
+      } finally {
+        if (currentRequest === requestId) root.setAttribute("aria-busy", "false");
+      }
+    }
+
+    input.addEventListener("input", () => {
+      window.clearTimeout(debounceTimer);
+      debounceTimer = window.setTimeout(() => applyQuery(input.value), 120);
+    });
+    input.addEventListener("search", () => {
+      window.clearTimeout(debounceTimer);
+      debounceTimer = window.setTimeout(() => applyQuery(input.value), 120);
+    });
+    window.addEventListener("popstate", () => {
+      const query = new URLSearchParams(window.location.search).get("q") || "";
+      input.value = query;
+      void applyQuery(query, false);
+    });
+
+    const initialQuery = new URLSearchParams(window.location.search).get("q") || "";
+    input.value = initialQuery;
+    if (initialQuery) void applyQuery(initialQuery, false);
+  }
+</script>
+
+<style>
+  .journal-search-section [hidden] {
+    display: none !important;
+  }
+
+  .journal-search-panel {
+    margin: -8px 0 32px;
+  }
+
+  .journal-search-label {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--text-2);
+    font-family: var(--sans);
+    font-size: 0.8125rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+
+  .journal-search-status,
+  .journal-search-error {
+    min-height: 1.5em;
+    margin: 10px 0 0;
+    color: var(--text-3);
+    font-family: var(--sans);
+    font-size: 0.875rem;
+  }
+
+  .journal-search-error {
+    color: #a33a2b;
+  }
+
+  .journal-search-results {
+    padding: 8px 0 56px;
+  }
+
+  .journal-search-result {
+    padding: 24px 0;
+    border-top: 1px solid var(--rule);
+  }
+
+  .journal-search-result-meta {
+    margin: 0 0 8px;
+    color: var(--text-3);
+    font-family: var(--mono);
+    font-size: 0.6875rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .journal-search-result h3 {
+    margin: 0 0 10px;
+    color: var(--text-1);
+    font-family: var(--serif);
+    font-size: clamp(1.25rem, 2.4vw, 1.65rem);
+    font-weight: 500;
+    line-height: 1.25;
+  }
+
+  .journal-search-result h3 a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .journal-search-result h3 a:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+
+  .journal-search-result-excerpt {
+    max-width: 70ch;
+    margin: 0;
+    color: var(--text-3);
+    font-family: var(--sans);
+    font-size: 0.9375rem;
+    line-height: 1.65;
+  }
+
+  .journal-no-results {
+    padding: 32px 0 56px;
+    color: var(--text-3);
+    font-family: var(--sans);
+    text-align: center;
+  }
+</style>

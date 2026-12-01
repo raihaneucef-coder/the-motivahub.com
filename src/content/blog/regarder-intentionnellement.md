@@ -81,7 +81,7 @@ Every story that moves you points at a value you are underfeeding. Take one conc
 
 <div data-i18n-html="article_regarder-intentionnellement_p13"><blockquote><em>We are what we repeatedly do. Excellence, then, is not an act, but a habit. — Will Durant, paraphrasing Aristotle</em></blockquote></div>
 
-<div data-i18n-html="article_regarder-intentionnellement_p15"><strong>Watch with intention today.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> teaches you to consume mindfully. Track your habits with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_regarder-intentionnellement_p15"><strong>Choose one viewing intention before you press play.</strong> Decide what you want to learn, feel or finish, then note whether the content served it. Use our <a href="/tracker/">Habit Tracker</a> to record the choice.</div>
 
 <div data-i18n-html="article_regarder-intentionnellement_p17"><h2>FAQ</h2></div>
 

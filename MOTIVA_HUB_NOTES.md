@@ -96,10 +96,10 @@ Motiva Hub = premium FR/EN motivation publication. موقع ديال التحف�
   11-15. (5 money pages: `/best/books/`, `/best/focus-books/`, etc)
 
 ### Day 4
-- [ ] **Real PDF** لـ `/pdf/30-days-discipline`
-  - Canva or Google Docs
-  - 32 pages ديال discipline daily practice
-  - Upload → replace current draft
+- [x] **Real PDF** لـ `/pdf/30-days-discipline`
+  - Source unique : `src/data/disciplineProgram.js`
+  - 34 pages EN + FR، 30 pratiques adaptables، trois bilans hebdomadaires et un bilan final
+  - Téléchargement direct et formulaires `/api/pdf-subscribe` validés localement
 
 ### Day 5
 - [ ] **Email provider** (Resend free tier)

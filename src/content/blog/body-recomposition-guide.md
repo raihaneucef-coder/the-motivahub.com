@@ -4,7 +4,7 @@ description: "Fix your body composition with exact numbers: protein, calories, t
 seoTitle: "How to Fix Body Composition: Lose Fat, Gain Muscle"
 titleFr: "Perdre du gras et prendre du muscle en même temps : le système de recomposition corporelle"
 descriptionFr: "Recomposition corporelle : protéines, calories, entraînement et sommeil pour perdre du gras et gagner du muscle en même temps."
-seoTitleFr: "Recomposition corporelle : perdre du gras, gagner du muscle"
+seoTitleFr: "Recomposition corporelle : perdre du gras, muscler"
 pubDate: 2026-10-10
 updatedDate: 2026-11-06
 topic: "Sport"

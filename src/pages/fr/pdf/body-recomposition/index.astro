@@ -1,31 +1,31 @@
 ---
 import Layout from "../../../../layouts/Layout.astro";
 
-const title = "Recomposition Corporelle — PDF Gratuit Scientifique | Motiva Hub";
-const description = "Guide gratuit et scientifique pour perdre du gras et prendre du muscle en même temps : entraînement, protéines, énergie, et un système de 30 jours.";
+const title = "Recomposition corporelle — PDF gratuit | Motiva Hub";
+const description = "Un guide gratuit pour perdre du gras tout en préservant ou développant le muscle : musculation, protéines, énergie, récupération et bilan souple sur 12 à 16 semaines.";
 const canonical = "https://the-motivahub.com/fr/pdf/body-recomposition/";
 const pdfUrl = "/body-recomposition-fr.pdf";
 
 const benefits = [
-  { icon: "🧪", title: "Fondé sur la science", text: "Bâti sur Barakat (2017), Morton (2018), Schoenfeld (2017) et Helms (2014) — pas de bro-science d'Instagram." },
-  { icon: "🍗", title: "Protéines d'abord", text: "La seule règle alimentaire qui compte (1,6–2,2 g/kg), rendue simple et répétable — sans aliments interdits." },
-  { icon: "🧱", title: "Piloté par les habitudes", text: "Aucune motivation requise. Fixez des réflexes, ne ratez jamais deux fois, laissez le système travailler." },
-  { icon: "📈", title: "Mesurable", text: "Suivez les signaux qui changent vraiment — charges, tour de taille et photos — pas seulement une balance trompeuse." },
+  { icon: "🧪", title: "Des preuves avec leurs limites", text: "Une revue narrative de 2026, des synthèses sur les protéines et l'entraînement, et une étude primaire sur le sommeil — sans masquer leurs limites." },
+  { icon: "🍗", title: "Des protéines sans dogme", text: "Une fourchette pratique de 1,6–2,4 g/kg/jour, ajustée selon l'entraînement, l'énergie et le contexte de santé." },
+  { icon: "🧱", title: "Une semaine répétable", text: "Des repères souples pour l'entraînement et les repas, à adapter à votre emploi du temps, à votre appétit et à votre récupération." },
+  { icon: "📈", title: "Un suivi utile", text: "Lisez ensemble tendance du poids, tour de taille, photos et performances — sans prendre un signal isolé pour une preuve." },
 ];
 
 const levers = [
-  { n: "1", title: "Entraînement", focus: "Surcharge progressive, 3–4×/sem, polyarticulaires" },
-  { n: "2", title: "Protéines", focus: "1,6–2,2 g/kg, réparties sur 3–4 repas" },
-  { n: "3", title: "Énergie", focus: "Près de la maintenance ou léger déficit — jamais s'affamer" },
-  { n: "★", title: "Sommeil", focus: "7–9h — le levier silencieux qui décide gras vs muscle" },
+  { n: "1", title: "Entraînement", focus: "Deux à quatre séances pour commencer ; progressez quand vous récupérez" },
+  { n: "2", title: "Protéines", focus: "1,6–2,4 g/kg/jour ; le total quotidien avant le timing des repas" },
+  { n: "3", title: "Énergie", focus: "Autour de la maintenance ou en léger déficit ; ajustez selon la tendance" },
+  { n: "★", title: "Récupération", focus: "Sommeil, activité aérobie et repos selon vos besoins" },
 ];
 
 const faq = [
-  { q: "Peut-on vraiment perdre du gras et prendre du muscle en même temps ?", a: "Oui — surtout si vous êtes débutant en musculation, que vous avez un gras corporel élevé, ou que vous reprenez après une pause. Votre corps peut utiliser le gras stocké pour alimenter la croissance musculaire quand vous vous entraînez dur et mangez assez de protéines. C'est plus lent pour les personnes déjà sèches et avancées." },
-  { q: "Faut-il compter les calories ?", a: "Pas pour toujours. Estimez votre maintenance une fois, gardez vos protéines fixes, puis utilisez les pas quotidiens et la façon dont vos vêtements tombent. Le comptage formel de calories est optionnel." },
-  { q: "Combien de temps avant de voir des résultats ?", a: "Comptez 8 à 16 semaines pour un changement visible. Le poids stagne souvent pendant une recomposition, donc suivez les photos, le tour de taille et la hausse des charges — c'est ça la vraie histoire." },
-  { q: "Que dois-je manger ?", a: "Ancrez chaque repas sur les protéines (environ une à deux paumes), remplissez la moitié de l'assiette de légumes, ajoutez des féculents autour de l'entraînement, et usez de bonnes graisses avec modération. Visez de manger près de votre maintenance ou en léger déficit." },
-  { q: "Le cardio est-il obligatoire ?", a: "Non. Commencez par les pas quotidiens (8–10k). Ajoutez une ou deux sessions faciles pour la santé si vous le souhaitez, mais ne laissez pas un cardio excessif nuire à votre récupération de la musculation." },
+  { q: "Peut-on vraiment perdre du gras et prendre du muscle en même temps ?", a: "Oui. La recomposition est généralement plus probable chez les débutants, les personnes avec une adiposité plus élevée et celles qui reprennent après une pause. Les changements sont souvent plus modestes chez les personnes déjà entraînées et minces. L'équilibre énergétique compte toujours : l'entraînement et les protéines n'annulent pas un surplus." },
+  { q: "Faut-il compter les calories ?", a: "Non. Un journal alimentaire pendant quelques semaines peut améliorer votre estimation de la maintenance. Ensuite, les tendances du poids, l'appétit et les performances peuvent guider les ajustements." },
+  { q: "Combien de temps avant de voir des résultats ?", a: "Aucun délai n'est garanti. De nombreuses études durent 12 à 16 semaines : utilisez cette fenêtre pour évaluer, pas pour promettre. Vérifiez votre routine toutes les trois à quatre semaines et gardez des conditions de mesure cohérentes." },
+  { q: "Que dois-je manger ?", a: "Construisez les repas autour d'une source de protéines, puis ajoutez légumes, fruits, féculents et matières grasses selon vos besoins énergétiques. Le total quotidien de protéines compte davantage qu'un horaire rigide ou une liste d'aliments interdits." },
+  { q: "Le cardio est-il obligatoire ?", a: "Il n'est pas nécessaire pour stimuler la croissance musculaire, mais l'activité aérobie soutient la santé. Partez de votre niveau actuel et progressez vers les recommandations de santé publique. Aucun objectif obligatoire de 8 000 à 10 000 pas n'existe pour la recomposition." },
 ];
 ---
 
@@ -51,9 +51,9 @@ const faq = [
 
   <section class="pdf-head">
     <div class="container">
-      <p class="kicker">PDF Gratuit · 10 Pages · Scientifique</p>
+      <p class="kicker">PDF Gratuit · 10 Pages · Fondé sur la Recherche</p>
       <h1>Recomposition <em>Corporelle</em></h1>
-      <p class="pdf-subtitle"><em>Perdre du gras et construire du muscle en même temps — le système honnête et scientifique. Sans régime crash, sans confusion sèche/prise de masse.</em></p>
+      <p class="pdf-subtitle"><em>Perdre du gras tout en préservant ou développant le muscle — sans régime crash, règles rigides ni échéance « avant / après » fixe.</em></p>
     </div>
   </section>
 
@@ -62,7 +62,7 @@ const faq = [
       <div class="coming-soon-box">
         <p class="coming-soon-label">📥 Téléchargement Gratuit</p>
         <h2 class="coming-soon-title">Recevez le guide PDF gratuit</h2>
-        <p class="coming-soon-text">Entrez votre email pour débloquer le guide de 10 pages — les 3 leviers, le système quotidien et un démarrage de 30 jours en pilote automatique. Gratuit à vie, pas de spam.</p>
+        <p class="coming-soon-text">Recevez le guide de 10 pages sur l'entraînement, les protéines, l'énergie et la récupération, avec un démarrage de quatre semaines pour tester votre routine. Téléchargement gratuit ; le lien direct reste disponible si vous préférez ne pas vous abonner.</p>
         <form class="notify-form" id="gate-form" novalidate>
           <input type="email" name="email" placeholder="votre@email.com" required aria-label="Adresse email">
           <button type="submit" class="btn-pill btn-pill-cream" id="gate-btn">Envoyez-moi le PDF</button>
@@ -78,9 +78,9 @@ const faq = [
     <div class="container">
       <div class="pdf-info">
         <h2>Ce qu'il y a dedans</h2>
-        <p>Ce n'est ni un plan « juste sèche » ni « juste prise de masse ». C'est la méthode validée par la recherche pour <strong>changer votre composition corporelle</strong> — perdre du gras tout en gagnant du muscle — plus le système d'habitudes qui vous garde régulier assez longtemps pour que ça marche.</p>
+        <p>Ce n'est pas une promesse de transformation en 30 jours. C'est un guide pratique pour <strong>changer votre composition corporelle</strong> — perdre du gras tout en préservant ou gagnant de la masse sans graisse — et pour décider quand une phase consacrée à la perte de gras ou au gain musculaire vous conviendrait mieux.</p>
 
-        <h2>4 raisons que ça marche</h2>
+        <h2>Ce que le guide vous aide à faire</h2>
         <div class="benefits-grid">
           {benefits.map((b) => (
             <div class="benefit-card">
@@ -91,11 +91,11 @@ const faq = [
           ))}
         </div>
 
-        <h2>Les 3 leviers (+ 1 silencieux)</h2>
+        <h2>Quatre fondations liées</h2>
         <div class="weeks-grid">
           {levers.map((l) => (
             <div class="week-card">
-              <p class="week-label">Levier {l.n}</p>
+              <p class="week-label">Fondation {l.n}</p>
               <h3 class="week-title">{l.title}</h3>
               <p class="week-focus">{l.focus}</p>
             </div>
@@ -106,25 +106,34 @@ const faq = [
         <div class="day-sample">
           <p class="day-title">Vos réflexes hebdomadaires</p>
           <ol>
-            <li><strong>Entraînez-vous</strong> 3–4×/sem en surcharge progressive — notez chaque série, ajoutez un peu.</li>
-            <li><strong>Mangez des protéines</strong> à chaque repas (~0,4 g/kg chacun), légumes sur la moitié de l'assiette.</li>
-            <li><strong>Bougez</strong> 8–10k pas par jour et <strong>dormez</strong> 7–9h avec un réveil fixe.</li>
-            <li><strong>Suivez</strong> la moyenne de poids hebdo, photos, tour de taille et charges — pas la balance seule.</li>
-            <li><strong>Récupérez</strong> un jour de repos par semaine. Ne ratez jamais deux fois.</li>
+            <li><strong>Entraînez-vous</strong> deux à quatre fois par semaine pour commencer. Notez charge, répétitions et effort ; progressez seulement quand vous récupérez.</li>
+            <li><strong>Mangez des protéines</strong> sur trois à cinq repas, puis ajoutez légumes, fruits, féculents et matières grasses selon vos besoins.</li>
+            <li><strong>Bougez</strong> à partir de votre niveau actuel vers les repères aérobies de santé et <strong>protégez votre sommeil</strong>, généralement 7–9 heures chez les adultes.</li>
+            <li><strong>Suivez</strong> la tendance de poids, les photos, le tour de taille et les performances — aucune mesure ne mesure précisément le muscle à elle seule.</li>
+            <li><strong>Récupérez</strong> selon la fatigue. Si une journée sort du plan, reprenez à la prochaine occasion raisonnable et ajustez la cause.</li>
           </ol>
-          <p>La motivation périssable s'éteint. Les réflexes, non.</p>
+          <p>Un plan utile se répète, se questionne et s'ajuste.</p>
+        </div>
+
+        <div class="evidence-note">
+          <h2>Preuves et limites</h2>
+          <p>Le guide cite une <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13757920/" target="_blank" rel="noopener">revue narrative de 2026 sur la recomposition</a>, la <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/" target="_blank" rel="noopener">position de l'ISSN sur les protéines</a> et la <a href="https://pubmed.ncbi.nlm.nih.gov/28698222/" target="_blank" rel="noopener">méta-analyse de Morton sur les protéines</a>. Il précise aussi le petit échantillon et la courte durée derrière l'étude souvent citée sur le sommeil.</p>
         </div>
 
         <div class="related-tools">
           <h2>Allez plus loin sur Motiva Hub</h2>
           <div class="related-grid">
+            <a class="related-card" href="/fr/journal/body-recomposition-guide/">
+              <p class="related-name">📘 Le Guide Complet de la Recomposition</p>
+              <p class="related-desc">Quand perdre du gras, gagner du muscle ou travailler les deux</p>
+            </a>
             <a class="related-card" href="/fr/pdf/30-days-discipline/">
               <p class="related-name">📘 30 Jours de Discipline</p>
               <p class="related-desc">Le PDF des habitudes qui font tenir le système</p>
             </a>
             <a class="related-card" href="/fr/tools/habit-stacker/">
               <p class="related-name">🧱 Générateur d'empilement d'habitudes</p>
-              <p class="related-desc">Rendez les réflexes automatiques — 2 minutes</p>
+              <p class="related-desc">Transformer une routine en plan clair indice-action</p>
             </a>
             <a class="related-card" href="/fr/tools/discipline-quiz/">
               <p class="related-name">🎯 Quiz Type de Discipline</p>
@@ -155,8 +164,8 @@ const faq = [
 
   <section class="pdf-cta-final">
     <div class="container">
-      <h2>Le corps suit la routine</h2>
-      <p>Téléchargez le guide gratuit et suivez le démarrage de 30 jours. Au jour 30, vous n'êtes plus « quelqu'un qui essaie de se mettre en forme » — vous êtes quelqu'un qui s'entraîne, mange bien et se présente.</p>
+      <h2>Utilisez 30 jours pour tester la routine</h2>
+      <p>Commencez par le plan de quatre semaines, observez les tendances et décidez ce qu'il faut garder. Un changement visible de composition corporelle demande un bilan plus long et individualisé.</p>
       <a href={pdfUrl} download class="btn-pill btn-pill-cream">Télécharger le PDF gratuit</a>
     </div>
   </section>
@@ -227,6 +236,9 @@ const faq = [
   .pdf-info { max-width: 720px; margin: 0 auto; line-height: 1.7; }
   .pdf-info h2 { font-family: var(--serif, Georgia, serif); font-size: 28px; margin: 48px 0 20px; }
   .pdf-info p { margin: 0 0 20px; font-size: 16px; }
+  .pdf-info a { color: #8a6a20; text-underline-offset: 3px; }
+  .evidence-note { margin: 40px 0; padding: 24px; border-left: 3px solid var(--gold, #111111); background: var(--panel); border-radius: 0 12px 12px 0; }
+  .evidence-note h2 { margin-top: 0; }
   .benefits-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin: 24px 0 32px; }
   .benefit-card { padding: 24px; background: var(--cream, #ffffff); border: 1px solid var(--line, #e5e5e5); border-radius: 12px; }
   .benefit-icon { font-size: 28px; margin: 0 0 12px; line-height: 1; }

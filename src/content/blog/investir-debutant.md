@@ -83,4 +83,4 @@ The market will go up and down. Do not panic-sell during dips. Long-term investi
 
 <div data-i18n-html="article_investir-debutant_p14"><blockquote><em>The stock market is a device for transferring money from the impatient to the patient. — Warren Buffett</em></blockquote></div>
 
-<div data-i18n-html="article_investir-debutant_p16"><strong>Start investing today.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> builds the habits of financial success. Track your progress with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_investir-debutant_p16"><strong>Make the next learning step specific.</strong> Review your goals, time horizon and risk before acting, and seek qualified advice when needed. Our <a href="/tracker/">Habit Tracker</a> can organise your research; it is not financial advice.</div>

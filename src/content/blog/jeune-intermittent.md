@@ -86,4 +86,4 @@ IF is not for everyone. If you feel dizzy, weak, or unwell, break your fast. Lis
 
 <div data-i18n-html="article_jeune-intermittent_p15"><blockquote><em>The first wealth is health. — Ralph Waldo Emerson</em></blockquote></div>
 
-<div data-i18n-html="article_jeune-intermittent_p17"><strong>Try intermittent fasting today.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> gives you the structure to build any eating habit. Track your fasting with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_jeune-intermittent_p17"><strong>Do not use a workbook as a fasting prescription.</strong> If fasting is appropriate for you, discuss it with a qualified clinician and track only the plan you have agreed on.</div>

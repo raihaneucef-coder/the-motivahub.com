@@ -79,4 +79,4 @@ When you share your failures, you inspire others. You also learn from the failur
 
 <div data-i18n-html="article_echec-retroaction_p15"><blockquote><em>I have not failed. I have just found thousands of ways that will not work. — attributed to Thomas Edison</em></blockquote></div>
 
-<div data-i18n-html="article_echec-retroaction_p17"><strong>Turn failure into success today.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> teaches you to persist through setbacks. Track your progress with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_echec-retroaction_p17"><strong>Turn one setback into one adjustment.</strong> Write down what happened, what you can change and the next attempt. Our <a href="/tracker/">Habit Tracker</a> can keep that pattern visible.</div>

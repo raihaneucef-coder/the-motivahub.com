@@ -139,4 +139,4 @@ relatedArticles:
 
 <div data-i18n-html="article_vaincre-procrastination_p39">Use our <a href="/tracker/">Habit Tracker</a> to keep those wins visible. Each tick is evidence that you can act despite the resistance.</div>
 
-<div data-i18n-html="article_vaincre-procrastination_p41"><strong>Ready to stop postponing?</strong> Start our <a href="/30-days-discipline/">30 Days of Discipline</a> — thirty days of one action per day, no negotiation and no perfectionism. Just the action.</div>
+<div data-i18n-html="article_vaincre-procrastination_p41"><strong>Ready to stop postponing?</strong> Try our <a href="/30-days-discipline/">30 Days of Discipline</a> — thirty days to test clearer cues, smaller first steps and a sensible way to resume after a missed day.</div>

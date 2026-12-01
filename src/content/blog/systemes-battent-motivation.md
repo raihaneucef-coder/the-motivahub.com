@@ -97,4 +97,4 @@ Every week, ask: "Is my system producing results?" If not, adjust the system —
 
 <div data-i18n-html="article_systemes-battent-motivation_p23"><blockquote><em>You do not rise to the level of your goals. You fall to the level of your systems. — James Clear, Atomic Habits (2018)</em></blockquote></div>
 
-<div data-i18n-html="article_systemes-battent-motivation_p25"><strong>Build your system today.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> gives you a system to follow. Track your consistency with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_systemes-battent-motivation_p25"><strong>Test one part of your system.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> helps you practise one cue, one small action and one environmental change, then adjust what does not fit. Record your observations with our <a href="/tracker/">Habit Tracker</a>.</div>

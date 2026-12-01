@@ -146,4 +146,4 @@ relatedArticles:
 
 <div data-i18n-html="article_productivite-efficace_p35"><blockquote><em>The morning is not invented in the morning. It is prepared the night before.</em></blockquote></div>
 
-<div data-i18n-html="article_productivite-efficace_p37"><strong>Want to give the day a structure?</strong> Try our <a href="/30-days-discipline/">30 Days of Discipline</a> to build routines that last, and use our <a href="/tracker/">Habit Tracker</a> to keep a visible record.</div>
+<div data-i18n-html="article_productivite-efficace_p37"><strong>Test one daily structure, then adjust it.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> can help you choose a cue, try a small routine and review what fits. Use our <a href="/tracker/">Habit Tracker</a> to record the pattern rather than promising permanent productivity.</div>

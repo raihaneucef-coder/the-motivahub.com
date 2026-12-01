@@ -1,9 +1,9 @@
 import { test, expect } from '@playwright/test';
 
 const PAGES = [
-  { name: 'homepage', url: 'https://the-motivahub.com/' },
-  { name: 'journal', url: 'https://the-motivahub.com/journal/' },
-  { name: 'guide', url: 'https://the-motivahub.com/guides/atomic-habits-ultimate-guide/' },
+  { name: 'homepage', url: '/' },
+  { name: 'journal', url: '/journal/' },
+  { name: 'guide', url: '/guides/atomic-habits-ultimate-guide/' },
 ];
 
 const TARGETS = {
@@ -32,8 +32,9 @@ async function measureVitals(page: any): Promise<any> {
             seen.add('FCP');
             data.FCP = Math.round(entry.startTime);
           }
-          if (entry.entryType === 'largest-contentful-paint' && !seen.has('LCP')) {
-            seen.add('LCP');
+          if (entry.entryType === 'largest-contentful-paint') {
+            // Conserver le dernier LCP observé : un élément tardif (bandeau de
+            // consentement, bannière) peut remplacer le LCP initial.
             data.LCP = Math.round(entry.startTime);
             try {
               const el = entry.element as Element | undefined;
@@ -47,15 +48,19 @@ async function measureVitals(page: any): Promise<any> {
               data.lcpSelectorError = String(e);
             }
           }
-          if (entry.entryType === 'layout-shift' && !seen.has('CLS')) {
-            seen.add('CLS');
-            data.CLS = Math.round(entry.value * 10000) / 10000;
+          if (entry.entryType === 'layout-shift') {
+            const shift = entry as PerformanceEntry & { value: number; hadRecentInput?: boolean };
+            if (!shift.hadRecentInput) {
+              data.CLS = Math.round(((data.CLS || 0) + shift.value) * 10000) / 10000;
+            }
           }
           if (entry.entryType === 'longtask') {
-            longTasks.push(Math.round(entry.duration));
+            // Une tâche ne bloque le thread que pendant ses 50 premières ms.
+            const blockingTime = Math.max(0, Math.round(entry.duration) - 50);
+            if (blockingTime > 0) longTasks.push(blockingTime);
             data.TBT = longTasks.reduce((a, b) => a + b, 0);
             data.longTaskCount = longTasks.length;
-            data.longTaskMax = Math.max(...longTasks);
+            data.longTaskMax = longTasks.length ? Math.max(...longTasks) : 0;
           }
         }
       });
@@ -80,6 +85,7 @@ async function measureVitals(page: any): Promise<any> {
 test.describe('Performance baseline', () => {
   for (const page of PAGES) {
     test(`mobile baseline - ${page.name}`, async ({ page: p }) => {
+      await p.setViewportSize({ width: 412, height: 915 });
       const client = await p.context().newCDPSession(p);
       await client.send('Network.emulateNetworkConditions', {
         offline: false,
@@ -102,6 +108,7 @@ test.describe('Performance baseline', () => {
     });
 
     test(`desktop baseline - ${page.name}`, async ({ page: p }) => {
+      await p.setViewportSize({ width: 1440, height: 900 });
       await p.goto(page.url, { waitUntil: 'load' });
       await p.waitForTimeout(500);
 

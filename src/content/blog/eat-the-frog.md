@@ -79,4 +79,4 @@ Confidence is built from evidence, not affirmations. Each morning you eat the fr
 
 <div data-i18n-html="article_eat-the-frog_p14"><blockquote><em>If you have to eat two frogs, eat the biggest one first. — often attributed to Mark Twain</em></blockquote></div>
 
-<div data-i18n-html="article_eat-the-frog_p16"><strong>Eat your frog today.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> teaches you to face the hard thing first. Track your frogs with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_eat-the-frog_p16"><strong>Choose one priority task and shrink its first step.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> can help you test the cue and review what made starting easier. Track the attempt with our <a href="/tracker/">Habit Tracker</a>.</div>

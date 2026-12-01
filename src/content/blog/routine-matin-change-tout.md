@@ -120,4 +120,4 @@ Your mind needs nourishment. Feed it something that makes you better.
 
 <div data-i18n-html="article_routine-matin-change-tout_p26"><blockquote><em>Win the morning, win the day. Win enough days, and you win the life.</em></blockquote></div>
 
-<div data-i18n-html="article_routine-matin-change-tout_p28"><strong>Build your morning routine.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> gives you 30 morning challenges to practice. Track your mornings with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_routine-matin-change-tout_p28"><strong>Build the smallest useful morning routine.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> can help you test one action, one cue and one adjustment. Track what fits with our <a href="/tracker/">Habit Tracker</a>; thirty morning challenges are not required.</div>

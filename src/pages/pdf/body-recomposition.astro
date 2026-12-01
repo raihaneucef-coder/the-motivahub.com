@@ -1,31 +1,31 @@
 ---
 import Layout from "../../layouts/Layout.astro";
 
-const title = "Body Recomposition — Free Science-Based PDF | Motiva Hub";
-const description = "A free, science-based guide to losing fat and building muscle at once: three levers (training, protein, energy), a daily system, and a 30-day starter.";
+const title = "Body Recomposition — Free Research-Informed PDF | Motiva Hub";
+const description = "A free guide to losing fat while preserving or building muscle: resistance training, protein, energy, recovery, and a flexible 12–16-week review plan.";
 const canonical = "https://the-motivahub.com/pdf/body-recomposition/";
 const pdfUrl = "/body-recomposition.pdf";
 
 const benefits = [
-  { icon: "🧪", title: "Evidence-based", text: "Built on Barakat (2017), Morton (2018), Schoenfeld (2017) and Helms (2014) — not Instagram bro-science." },
-  { icon: "🍗", title: "Protein first", text: "The one diet rule that matters (1.6–2.2 g/kg) made simple and repeatable — no forbidden foods." },
-  { icon: "🧱", title: "Habit-driven", text: "No motivation required. Set defaults, never miss twice, and let the system do the work." },
-  { icon: "📈", title: "Trackable", text: "Measure the signals that actually change — lifts, waist and photos — not just a misleading scale." },
+  { icon: "🧪", title: "Evidence with limits", text: "Based on a 2026 narrative review, protein and training syntheses, and primary sleep research — with the limits stated." },
+  { icon: "🍗", title: "Protein without dogma", text: "A practical 1.6–2.4 g/kg/day range, adjusted for training status, energy intake and health context." },
+  { icon: "🧱", title: "A repeatable week", text: "Flexible training and meal defaults you can adapt to your schedule, appetite and recovery." },
+  { icon: "📈", title: "Useful tracking", text: "Read weight trend, waist, photos and performance together — without treating one signal as proof." },
 ];
 
 const levers = [
-  { n: "1", title: "Training", focus: "Progressive overload, 3–4×/week, compound lifts" },
-  { n: "2", title: "Protein", focus: "1.6–2.2 g/kg, spread across 3–4 meals" },
-  { n: "3", title: "Energy", focus: "Near maintenance or a small deficit — never starve" },
-  { n: "★", title: "Sleep", focus: "7–9h — the silent lever that decides fat vs muscle" },
+  { n: "1", title: "Training", focus: "Two to four sessions as a starting point; progress when recovered" },
+  { n: "2", title: "Protein", focus: "1.6–2.4 g/kg/day; daily total before meal timing" },
+  { n: "3", title: "Energy", focus: "Near maintenance or a modest deficit; adjust from the trend" },
+  { n: "★", title: "Recovery", focus: "Sleep, aerobic activity and rest based on your needs" },
 ];
 
 const faq = [
-  { q: "Can you really lose fat and build muscle at the same time?", a: "Yes — especially if you're new to lifting, carrying extra body fat, or returning after a break. Your body can use stored fat to power muscle growth when you train hard and eat enough protein. It's slower for people who are already lean and advanced." },
-  { q: "Do I need to count calories?", a: "Not forever. Estimate your maintenance once, keep your protein fixed, then use daily steps and how your clothes fit. Formal calorie tracking is optional, not required." },
-  { q: "How long until I see results?", a: "Think 8–16 weeks for visible change. The scale often stays flat while you recomp, so track progress photos, waist measurement and your lifts going up — those tell the real story." },
-  { q: "What should I eat?", a: "Anchor every meal on protein (about a palm-to-two of it), fill half the plate with vegetables, add carbs around your training, and use healthy fats in moderation. Aim to eat around maintenance or a small deficit." },
-  { q: "Is cardio required?", a: "No. Start with daily steps (8–10k). Add one or two easy sessions for health if you like, but don't let excessive cardio hurt your recovery from lifting." },
+  { q: "Can you really lose fat and build muscle at the same time?", a: "Yes. Recomposition is generally more likely in beginners, people with higher adiposity and those returning after a break. Changes are usually smaller in trained, lean people. Energy balance still matters: training and protein do not cancel out a surplus." },
+  { q: "Do I need to count calories?", a: "No. A food log for a few weeks can improve your estimate of maintenance. After that, weight trends, appetite and training performance can guide adjustments." },
+  { q: "How long until I see results?", a: "There is no guaranteed timeline. Many studies run 12–16 weeks, so use that as a review window rather than a promise. Check your routine every three to four weeks and keep measuring conditions consistent." },
+  { q: "What should I eat?", a: "Build meals around a protein source, then add vegetables, fruit, carbohydrate foods and fats according to your energy needs. The daily protein total matters more than a rigid meal schedule or a list of forbidden foods." },
+  { q: "Is cardio required?", a: "It is not required to stimulate muscle growth, but aerobic activity supports health. Start from your current level and build gradually toward public-health guidelines. There is no mandatory 8,000–10,000-step target for recomposition." },
 ];
 ---
 
@@ -51,9 +51,9 @@ const faq = [
 
   <section class="pdf-head">
     <div class="container">
-      <p class="kicker">Free PDF · 10 Pages · Science-Based</p>
+      <p class="kicker">Free PDF · 10 Pages · Research-Informed</p>
       <h1>Body <em>Recomposition</em></h1>
-      <p class="pdf-subtitle"><em>Lose fat and build muscle at the same time — the honest, science-based system. No crash diets, no bulk/cut confusion.</em></p>
+      <p class="pdf-subtitle"><em>Lose fat while preserving or building muscle — without crash diets, rigid rules or a fixed before-and-after deadline.</em></p>
     </div>
   </section>
 
@@ -62,7 +62,7 @@ const faq = [
       <div class="coming-soon-box">
         <p class="coming-soon-label">📥 Free Download</p>
         <h2 class="coming-soon-title">Get the free PDF guide</h2>
-        <p class="coming-soon-text">Enter your email to unlock the 10-page guide — the 3 levers, the daily system, and a 30-day starter you can run on autopilot. Free forever, no spam.</p>
+        <p class="coming-soon-text">Get the 10-page guide to training, protein, energy and recovery, plus a four-week starter for testing your routine. Free to download; the direct link stays available if you prefer not to subscribe.</p>
         <form class="notify-form" id="gate-form" novalidate>
           <input type="email" name="email" placeholder="your@email.com" required aria-label="Email address">
           <button type="submit" class="btn-pill btn-pill-cream" id="gate-btn">Send me the PDF</button>
@@ -78,9 +78,9 @@ const faq = [
     <div class="container">
       <div class="pdf-info">
         <h2>What's inside</h2>
-        <p>This isn't another "just cut" or "just bulk" plan. It's the research-backed method for <strong>changing your body composition</strong> — dropping fat while gaining muscle — plus the habit system that keeps you consistent long enough for it to work.</p>
+        <p>This is not a promise that everyone can transform in 30 days. It is a practical guide to <strong>changing body composition</strong> — losing fat while preserving or gaining fat-free mass — and to deciding when a dedicated fat-loss or muscle-gain phase may suit you better.</p>
 
-        <h2>4 reasons it works</h2>
+        <h2>What the guide helps you do</h2>
         <div class="benefits-grid">
           {benefits.map((b) => (
             <div class="benefit-card">
@@ -91,11 +91,11 @@ const faq = [
           ))}
         </div>
 
-        <h2>The 3 levers (+ 1 silent)</h2>
+        <h2>Four connected foundations</h2>
         <div class="weeks-grid">
           {levers.map((l) => (
             <div class="week-card">
-              <p class="week-label">Lever {l.n}</p>
+              <p class="week-label">Foundation {l.n}</p>
               <h3 class="week-title">{l.title}</h3>
               <p class="week-focus">{l.focus}</p>
             </div>
@@ -106,18 +106,27 @@ const faq = [
         <div class="day-sample">
           <p class="day-title">Your weekly defaults</p>
           <ol>
-            <li><strong>Train</strong> 3–4×/week with progressive overload — log every set, add a little.</li>
-            <li><strong>Eat protein</strong> at every meal (~0.4 g/kg each), vegetables on half the plate.</li>
-            <li><strong>Move</strong> 8–10k steps daily and <strong>sleep</strong> 7–9h on a fixed wake time.</li>
-            <li><strong>Track</strong> weekly weight average, photos, waist and lifts — not the scale alone.</li>
-            <li><strong>Recover</strong> one rest day a week. Never miss twice.</li>
+            <li><strong>Train</strong> two to four times per week as a starting point. Log load, repetitions and effort; progress only when recovered.</li>
+            <li><strong>Eat protein</strong> across three to five meals, then add vegetables, fruit, carbohydrates and fats to meet your needs.</li>
+            <li><strong>Move</strong> from your current baseline toward aerobic-health guidelines and <strong>protect sleep</strong>, usually 7–9 hours for adults.</li>
+            <li><strong>Track</strong> weekly weight trend, photos, waist and performance — none is a precise muscle measurement on its own.</li>
+            <li><strong>Recover</strong> according to fatigue. If a day goes off plan, resume at the next sensible opportunity and adjust the cause.</li>
           </ol>
-          <p>Perishable motivation fades. Defaults don't.</p>
+          <p>A useful plan is one you can repeat, question and adjust.</p>
+        </div>
+
+        <div class="evidence-note">
+          <h2>Evidence and limits</h2>
+          <p>The guide cites a <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13757920/" target="_blank" rel="noopener">2026 narrative review of recomposition</a>, the <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/" target="_blank" rel="noopener">ISSN protein position stand</a> and the <a href="https://pubmed.ncbi.nlm.nih.gov/28698222/" target="_blank" rel="noopener">Morton protein meta-analysis</a>. It also states the small sample and short duration behind the often-quoted sleep study.</p>
         </div>
 
         <div class="related-tools">
           <h2>Go deeper on Motiva Hub</h2>
           <div class="related-grid">
+            <a class="related-card" href="/journal/body-recomposition-guide/">
+              <p class="related-name">📘 The Full Body Recomposition Guide</p>
+              <p class="related-desc">When to lose fat, gain muscle, or work on both</p>
+            </a>
             <a class="related-card" href="/journal/protein-is-not-just-for-athletes/">
               <p class="related-name">🍗 Protein Is Not Just for Athletes</p>
               <p class="related-desc">Why protein is the anchor of body composition</p>
@@ -132,7 +141,7 @@ const faq = [
             </a>
             <a class="related-card" href="/tools/habit-stacker/">
               <p class="related-name">🧱 Habit Stack Generator</p>
-              <p class="related-desc">Make the defaults stick — 2 minutes</p>
+              <p class="related-desc">Turn a routine into a clear cue-action plan</p>
             </a>
           </div>
         </div>
@@ -155,8 +164,8 @@ const faq = [
 
   <section class="pdf-cta-final">
     <div class="container">
-      <h2>The body follows the routine</h2>
-      <p>Download the free guide and run the 30-day starter. By day 30 you're not "trying to get in shape" — you're someone who trains, eats well, and shows up.</p>
+      <h2>Use 30 days to test the routine</h2>
+      <p>Start with the four-week plan, watch the trends, and decide what to keep. Visible body-composition change needs a longer, individual review.</p>
       <a href={pdfUrl} download class="btn-pill btn-pill-cream">Download the free PDF</a>
     </div>
   </section>
@@ -227,6 +236,9 @@ const faq = [
   .pdf-info { max-width: 720px; margin: 0 auto; line-height: 1.7; }
   .pdf-info h2 { font-family: var(--serif, Georgia, serif); font-size: 28px; margin: 48px 0 20px; }
   .pdf-info p { margin: 0 0 20px; font-size: 16px; }
+  .pdf-info a { color: #8a6a20; text-underline-offset: 3px; }
+  .evidence-note { margin: 40px 0; padding: 24px; border-left: 3px solid var(--gold, #111111); background: var(--panel); border-radius: 0 12px 12px 0; }
+  .evidence-note h2 { margin-top: 0; }
   .benefits-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin: 24px 0 32px; }
   .benefit-card { padding: 24px; background: var(--cream, #ffffff); border: 1px solid var(--line, #e5e5e5); border-radius: 12px; }
   .benefit-icon { font-size: 28px; margin: 0 0 12px; line-height: 1; }

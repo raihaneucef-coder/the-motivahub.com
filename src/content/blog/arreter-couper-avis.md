@@ -163,7 +163,7 @@ relatedArticles:
 
 <div data-i18n-html="article_arreter-couper-avis_p57"><h2>Free Yourself From Opinions</h2></div>
 
-<div data-i18n-html="article_arreter-couper-avis_p58">Our <a href="/30-days-discipline/">30 Days of Discipline</a> helps you build inner strength. Track your progress with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_arreter-couper-avis_p58"><strong>Choose which opinions deserve your attention.</strong> Name one value to guide the decision and one outside judgment to release. Use our <a href="/tracker/">Habit Tracker</a> to notice the pattern without demanding indifference.</div>
 
 <div data-i18n-html="article_arreter-couper-avis_p59">The goal is not to stop caring completely. The goal is to care about the right things: your values, your principles, the opinions of people who know and respect you. Everything else is noise.</div>
 

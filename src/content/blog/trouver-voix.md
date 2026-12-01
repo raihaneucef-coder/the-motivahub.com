@@ -83,4 +83,4 @@ You are not speaking up to impress. You are speaking because a thought you have 
 
 <div data-i18n-html="article_trouver-voix_p15"><blockquote><em>The quieter you become, the more you can hear. — Ram Dass</em></blockquote></div>
 
-<div data-i18n-html="article_trouver-voix_p17"><strong>Find your voice today.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> helps you build the courage to speak up. Track your progress with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_trouver-voix_p17"><strong>Practise one small act of expression.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> can help you choose a relevant action, reduce its first step and review what you learn. Note the attempt with our <a href="/tracker/">Habit Tracker</a>.</div>

@@ -78,4 +78,4 @@ relatedArticles:
 
 <div data-i18n-html="article_mythe-reussite-instantanee_p13"><blockquote><em>Success is not final, failure is not fatal: it is the courage to continue that counts. — often attributed to Winston Churchill</em></blockquote></div>
 
-<div data-i18n-html="article_mythe-reussite-instantanee_p15"><strong>Embrace the process today.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> teaches you to persist through the invisible years. Track your consistency with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_mythe-reussite-instantanee_p15"><strong>Track one process action while results stay invisible.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> can help you choose a repeatable step and review it without promising a breakthrough. Use our <a href="/tracker/">Habit Tracker</a> to record what you did.</div>

@@ -71,4 +71,4 @@ relatedArticles:
 
 <div data-i18n-html="article_histoire-athlete-recommence_p12"><blockquote><em>It is not how many times you fall. It is how many times you get up. — Vince Lombardi</em></blockquote></div>
 
-<div data-i18n-html="article_histoire-athlete-recommence_p14"><strong>Start over today.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> gives you the foundation to rebuild. Track your progress with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_histoire-athlete-recommence_p14"><strong>Restart with one small action and a return plan.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> can help you choose the cue, reduce the first step and review what gets in the way. Use our <a href="/tracker/">Habit Tracker</a> to note the restart, not a perfect streak.</div>

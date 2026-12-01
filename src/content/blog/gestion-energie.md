@@ -109,4 +109,4 @@ Purpose fuels persistence. When you know why you are doing something, you find t
 <div data-i18n-html="article_gestion-energie_p21">For provenance, since this page runs on the framework: the four dimensions of energy and the principle "energy, not time" come from Jim Loehr and Tony Schwartz, <a href="https://openlibrary.org/works/OL34309474W" target="_blank" rel="noopener"><em>The Power of Full Engagement</em></a> (2003). The ideas above are simplified from their work — the book is where the reasoning and the actual drills live, if you want to go deeper than the summary.</div>
 
 
-<div data-i18n-html="article_gestion-energie_p20"><strong>Manage your energy.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> builds energy through daily challenges. Track your energy with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_gestion-energie_p20"><strong>Notice one energy drain and one restorative pause.</strong> Change one condition you control and record the effect. Our <a href="/tracker/">Habit Tracker</a> can help you spot patterns; it does not diagnose fatigue.</div>

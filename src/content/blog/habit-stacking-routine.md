@@ -1,13 +1,13 @@
 ---
-title: "Habit Stacking: The Easiest Way to Build New Routines"
-seoTitle: "Habit Stacking: The Easiest Way to Build Routines"
-description: "Habit stacking with the exact anchor formula, its Atomic Habits origins, a 30-day test with honest results, and ready-made stacks for your day."
-titleFr: "L'empilement d'habitudes : la façon la plus simple de construire de nouvelles routines"
-seoTitleFr: "Empilement d'habitudes : bâtir des routines"
-descriptionFr: "L'empilement d'habitudes avec la formule exacte, ses origines dans Atomic Habits, un test de 30 jours avec résultats honnêtes, et des piles prêtes à l'emploi."
+title: "Habit Stacking: A Practical Guide to If-Then Plans"
+seoTitle: "Habit Stacking: A Practical Guide to If-Then Plans"
+description: "Use habit stacking to link a new action to a reliable cue. Get the formula, examples, evidence limits, and a flexible 28-day experiment."
+titleFr: "L'empilement d'habitudes : un guide pratique des plans « si… alors »"
+seoTitleFr: "Habit stacking : les plans « si… alors »"
+descriptionFr: "Utilisez l'empilement d'habitudes pour relier une nouvelle action à un signal fiable. Formule, exemples, limites des preuves et expérience souple de 28 jours."
 pubDate: 2026-08-24
-updatedDate: 2026-09-25
-readTime: "5 MIN"
+updatedDate: 2026-11-29
+readTime: "8 MIN"
 image: "/images/blog/habit-stacking-routine-2.jpg"
 imageAlt: "A hand ticking off a checklist in a notebook beside a green sticky note"
 topic: "Habits"
@@ -18,146 +18,125 @@ keywords:
   - "habit stacking examples"
   - "morning routine habit stacking"
   - "james clear habit stacking"
-  - "build new habits easily"
+  - "implementation intentions"
   - "habit chaining method"
 tags:
   - "habits"
-wordCount: 1096
+wordCount: 1307
 bookSlug: "atomic-habits"
 faq:
   - q: "What is habit stacking?"
-    a: "Habit stacking is a technique where you attach a new habit to an existing one. Formula: 'After [CURRENT HABIT], I will [NEW HABIT].' Example: After pouring coffee, I will meditate for 1 minute. Popularized by James Clear in Atomic Habits."
-  - q: "What are good habit stacking examples for mornings?"
-    a: "After waking up → drink a glass of water. After brushing teeth → 2-minute stretch. After coffee → write 3 priorities for the day. After getting dressed → 10 push-ups. Each anchor triggers the next action automatically."
-  - q: "Why does habit stacking work better than setting reminders?"
-    a: "Because it leverages existing neural pathways. Your brain already runs the anchor habit on autopilot. By chaining a new action to it, you skip the decision-making step that causes procrastination and willpower fatigue."
+    a: "Habit stacking is a practical way to write an if-then plan: after a cue you already notice, you perform a specific new action. It can reduce the need to remember a separate time, but it does not remove motivation, ability, or obstacles."
+  - q: "How long does it take for a habit stack to become automatic?"
+    a: "There is no fixed timeline. Habit formation varies by behavior, context, and person. A 28-day plan is a useful review period, not proof that a habit has formed."
+  - q: "Can I stack several new habits on one anchor?"
+    a: "You can test more than one, but each added action increases the time and the number of links that must work. Start with one, observe what happens, and add another only if the first remains useful and manageable."
+  - q: "Does habit stacking work better than reminders?"
+    a: "Not for everyone in every situation. Research supports clear if-then plans on average, but a reminder may work better when the cue is unreliable, the action is complex, or the environment blocks it."
 faqFr:
   - q: "Qu'est-ce que l'empilement d'habitudes ?"
-    a: "L'empilement d'habitudes est une technique où vous attachez une nouvelle habitude à une existante. Formule : « Après [HABITUDE ACTUELLE], je vais [NOUVELLE HABITUDE] ». Popularisé par James Clear dans Atomic Habits."
-  - q: "Quels sont de bons exemples d'empilement matinal ?"
-    a: "Après le réveil → boire un verre d'eau. Après le brossage de dents → 2 minutes d'étirement. Après le café → écrire 3 priorités. Après s'être habillé → 10 pompes."
-  - q: "Pourquoi l'empilement fonctionne mieux que les rappels ?"
-    a: "Parce qu'il exploite des voies neuronales existantes. Votre cerveau exécute déjà l'habitude ancre en mode automatique. En enchaînant une nouvelle action, vous sautez l'étape de décision qui cause la procrastination."
-
+    a: "L'empilement d'habitudes est une façon pratique d'écrire un plan « si… alors » : après un signal que vous remarquez déjà, vous effectuez une nouvelle action précise. Il peut réduire le besoin de retenir une heure séparée, mais il ne supprime ni la motivation, ni les capacités, ni les obstacles."
+  - q: "Combien de temps faut-il pour qu'un empilement devienne automatique ?"
+    a: "Il n'existe pas de délai fixe. La formation d'une habitude varie selon le comportement, le contexte et la personne. Un plan de 28 jours permet de faire le point ; il ne prouve pas qu'une habitude est formée."
+  - q: "Puis-je ajouter plusieurs nouvelles habitudes à une seule ancre ?"
+    a: "Vous pouvez en tester plusieurs, mais chaque action ajoutée augmente le temps nécessaire et le nombre de maillons qui doivent fonctionner. Commencez par une seule, observez le résultat, puis ajoutez-en une autre si la première reste utile et maniable."
+  - q: "L'empilement fonctionne-t-il mieux que les rappels ?"
+    a: "Pas pour tout le monde ni dans toutes les situations. La recherche soutient les plans « si… alors » précis en moyenne, mais un rappel peut être préférable si le signal est peu fiable, si l'action est complexe ou si l'environnement la bloque."
 relatedArticles:
+  - "comment-creer-des-habitudes"
   - "regle-21-jours"
   - "regle-deux-minutes"
-  - "routine-matin-change-tout"
-  - "small-wins-big-life"
+  - "missed-day-protocol"
 ---
 
-<div data-i18n-html="article_habit-stacking-routine_p2">I stacked three habits on one anchor and ran the chain for 30 days. Two of them stuck — one didn't, and I'll show you exactly where it broke. That experiment is why I trust habit stacking more than any motivational system: it needs no willpower, only the right sequence. More in <a href="/topics/habits/">Habits</a>.</div>
+<div data-i18n-html="article_habit-stacking-routine_p2">In one 30-day self-test, I attached three small actions to my morning coffee: write one journal line, name the day's main priority, and read one page. I logged 23 clean days. That experience is useful as a personal observation, not as proof that habit stacking works for everyone or that 30 days creates automaticity. Here is how to test the idea without turning it into a promise. More in <a href="/topics/habits/">Habits</a>.</div>
 
-<div data-i18n-html="article_habit-stacking-routine_p3">You already have dozens of habits. You wake up, brush your teeth, make coffee, check your phone. These behaviors run on autopilot. The key to building new habits is to <strong>attach them to the ones that already exist</strong>.</div>
+<div data-i18n-html="article_habit-stacking-routine_p3">Habit stacking means linking a new action to a cue that already happens in your day. The cue might be pouring coffee, brushing your teeth, sitting at your desk, or finishing lunch. You are not trying to create a habit from nothing; you are giving a specific action a clear place to begin.</div>
 
+<div data-i18n-html="article_habit-stacking-routine_p4">The method is often associated with James Clear's <em>Atomic Habits</em>. The underlying idea is older: psychologist Peter Gollwitzer's work on <strong>implementation intentions</strong> describes plans that specify when, where, and how an action will be performed.</div>
 
-<div data-i18n-html="article_habit-stacking-routine_p4">This is habit stacking — and it is the most reliable way to build consistent routines.</div>
+<div data-i18n-html="article_habit-stacking-routine_p5"><h2>The formula: after this, I will do that</h2></div>
 
-<div data-i18n-html="article_habit-stacking-routine_p5"><h2>The Formula</h2></div>
-
-<div data-i18n-html="article_habit-stacking-routine_p6">The formula is simple: <strong>After I [CURRENT HABIT], I will [NEW HABIT].</strong></div>
+<div data-i18n-html="article_habit-stacking-routine_p6">Write the plan as one sentence: <strong>After I [CURRENT CUE], I will [NEW ACTION].</strong> Keep the cue and the action concrete enough that you can tell whether each one happened.</div>
 
 <div data-i18n-html="article_habit-stacking-routine_p7"><ul>
-<li>After I pour my coffee, I will write my top 3 priorities</li>
-<li>After I brush my teeth, I will do 10 push-ups</li>
-<li>After I sit down at my desk, I will close all tabs except one</li>
-<li>After I eat lunch, I will walk for 10 minutes</li>
-<li>After I get into bed, I will read for 5 minutes</li>
+<li>After I pour my coffee, I will write one journal line.</li>
+<li>After I brush my teeth, I will do five squats.</li>
+<li>After I sit at my desk, I will write my main priority.</li>
+<li>After I finish lunch, I will walk for ten minutes.</li>
+<li>After I get into bed, I will read one page.</li>
 </ul></div>
 
-<div data-i18n-html="article_habit-stacking-routine_p8">The existing habit acts as a trigger for the new one. You do not need a reminder. You do not need willpower. You just need to follow the chain.</div>
+<div data-i18n-html="article_habit-stacking-routine_p8">A good stack is not just a memorable sentence. The cue must actually occur, the action must fit the situation, and you must have the time and ability to do it. A plan attached to a cue you rarely notice will give you few opportunities to practice.</div>
 
-<div data-i18n-html="article_habit-stacking-routine_p9"><h2>Why Habit Stacking Works</h2></div>
+<div data-i18n-html="article_habit-stacking-routine_p9"><h2>Why an if-then plan can help</h2></div>
 
-<div data-i18n-html="article_habit-stacking-routine_p10">Habit stacking leverages the brain's existing neural pathways. When you perform a habit, the neural pathway fires. If you attach a new behavior to that firing pathway, the new behavior piggybacks on the existing one.</div>
+<div data-i18n-html="article_habit-stacking-routine_p10">A separate intention such as “I should read more” leaves the starting moment open. An if-then plan connects the action to an event, which can make the next step easier to notice and remember. That is the practical rationale; it does not require a claim about borrowing a special neural pathway.</div>
 
-<div data-i18n-html="article_habit-stacking-routine_p11">This is why the order matters. "After I brush my teeth, I will meditate" works. "After I meditate, I will brush my teeth" does not — because you do not meditate every day yet.</div>
+<div data-i18n-html="article_habit-stacking-routine_p11">Gollwitzer's <a href="https://doi.org/10.1037/0003-066X.54.7.493" target="_blank" rel="noopener">1999 article on implementation intentions</a> presented the theory and early evidence. The often-quoted figure from 94 independent tests belongs to the later <a href="https://doi.org/10.1016/S0065-2601(06)38002-1" target="_blank" rel="noopener">2006 meta-analysis by Gollwitzer and Sheeran</a>, which found a medium-to-large average effect on goal attainment.</div>
 
-<div data-i18n-html="article_habit-stacking-routine_p12">Always attach the new habit to an established one.</div>
+<div data-i18n-html="article_habit-stacking-routine_p12">A <a href="https://doi.org/10.1080/10463283.2024.2334563" target="_blank" rel="noopener">2025 meta-analysis of 642 tests</a> found smaller effects and a substantially reduced estimate after correcting for publication bias. Clear plans can help, but they are not a guarantee, and the evidence concerns implementation intentions more broadly rather than one branded stacking formula.</div>
 
-<div data-i18n-html="article_habit-stacking-routine_p35"><h2>The Atomic Habits Connection</h2></div>
+<div data-i18n-html="article_habit-stacking-routine_p13"><h2>Choose an anchor you can rely on</h2></div>
 
-<div data-i18n-html="article_habit-stacking-routine_p36">Habit stacking was popularized by James Clear in <a href="/journal/atomic-habits-review/">Atomic Habits</a>, where it appears as one of the four laws of behavior change. Clear credits the term to B.J. Fogg's tiny habit research, but the underlying mechanism is older: psychologist <a href="https://doi.org/10.1037/0003-066X.54.7.493" target="_blank" rel="noopener">Peter Gollwitzer's 1999 studies on <em>implementation intentions</em></a> showed that people who pre-decide a time and place for an action follow through at roughly twice the rate of people who simply intend to.</div>
+<div data-i18n-html="article_habit-stacking-routine_p14">The best anchor is observable, reasonably frequent, and close to the context where the new action makes sense. “After I finish lunch” is more useful than “after I feel inspired.” “After I open my laptop” is more useful than “when I have free time.”</div>
 
-<div data-i18n-html="article_habit-stacking-routine_p37">That is the whole insight in one sentence: <strong>you are not relying on memory, you are outsourcing the trigger to a behavior you already run on autopilot.</strong> If you want the full system this formula belongs to — identity, environment, and the four laws — the <a href="/journal/atomic-habits-review/">Atomic Habits review</a> breaks down what the book gets right and where it oversells.</div>
+<div data-i18n-html="article_habit-stacking-routine_p15">Check the anchor before building the chain. If lunch happens at different times, if coffee is often skipped, or if your desk is shared, choose another cue. Reliability matters more than how established the behavior sounds.</div>
 
-<div data-i18n-html="article_habit-stacking-routine_p13"><h2>Building a Full Routine</h2></div>
+<div data-i18n-html="article_habit-stacking-routine_p16">Add a backup for predictable interruptions: <strong>“If I miss the lunch cue, I will take a ten-minute walk after dinner.”</strong> A backup plan keeps one missed cue from becoming a reason to abandon the whole experiment.</div>
 
-<div data-i18n-html="article_habit-stacking-routine_p14">You can chain multiple habits together to create a complete routine.</div>
+<div data-i18n-html="article_habit-stacking-routine_p17"><h2>Build one link before building a routine</h2></div>
 
-<div data-i18n-html="article_habit-stacking-routine_p15"><strong>Morning Routine Example:</strong>
+<div data-i18n-html="article_habit-stacking-routine_p18">Start with one cue and one small, specific action. Prepare the environment so the action is easy to begin: put the notebook beside the coffee maker, leave the book on your pillow, or open the document before the meeting starts. The goal is to reduce avoidable friction, not to prove that you can ignore every obstacle.</div>
+
+<div data-i18n-html="article_habit-stacking-routine_p19"><strong>A short morning stack:</strong>
 <ol>
-<li>After I wake up, I drink a glass of water</li>
-<li>After I drink water, I do 5 minutes of stretching</li>
-<li>After I stretch, I write in my journal for 5 minutes</li>
-<li>After I journal, I review my priorities for the day</li>
-<li>After I review my priorities, I start my most important task</li>
+<li>After I get out of bed, I will drink a glass of water.</li>
+<li>After I brush my teeth, I will stretch for two minutes.</li>
+<li>After I stretch, I will write my main priority.</li>
 </ol></div>
 
-<div data-i18n-html="article_habit-stacking-routine_p16">Each step triggers the next. The entire routine runs automatically.</div>
-
-<div data-i18n-html="article_habit-stacking-routine_p17"><strong>Evening Routine Example:</strong>
+<div data-i18n-html="article_habit-stacking-routine_p20"><strong>A short evening stack:</strong>
 <ol>
-<li>After I eat dinner, I clean the kitchen</li>
-<li>After I clean the kitchen, I prepare my clothes for tomorrow</li>
-<li>After I prepare my clothes, I read for 15 minutes</li>
-<li>After I read, I write down 3 things I am grateful for</li>
-<li>After I write, I turn off all screens</li>
+<li>After I finish dinner, I will put one dish away.</li>
+<li>After I put the dish away, I will prepare tomorrow's clothes.</li>
+<li>After I prepare my clothes, I will read one page.</li>
 </ol></div>
 
-<div data-i18n-html="article_habit-stacking-routine_p18"><h2>Tips for Success</h2></div>
+<div data-i18n-html="article_habit-stacking-routine_p21">Longer chains can be useful, but every added link creates another point of failure and another demand on your time. There is no scientific rule that one anchor can carry exactly two actions. Test a length you can manage, and remove steps that add pressure without adding value.</div>
 
-<div data-i18n-html="article_habit-stacking-routine_p19"><h3>1. Start With One Stack</h3>
-Do not try to build a 10-step routine overnight. Start with one chain: one existing habit plus one new habit. Once that is automatic, add the next link.</div>
+<div data-i18n-html="article_habit-stacking-routine_p22"><h2>A 28-day experiment, not a deadline</h2></div>
 
-<div data-i18n-html="article_habit-stacking-routine_p20"><h3>2. Be Specific</h3>
-"After lunch, I will exercise" is vague. "After I eat lunch, I will walk around the block three times" is specific. Specificity creates clarity. Clarity creates action. In my own test, the vague version — "journal a bit" — became the stack that died first.</div>
+<div data-i18n-html="article_habit-stacking-routine_p23"><strong>Week 1:</strong> use the smallest version and note whether the cue happened. <strong>Week 2:</strong> review what helped or blocked the action, then change one part of the plan. <strong>Week 3:</strong> keep, shrink, or adjust the action instead of adding complexity. <strong>Week 4:</strong> decide whether to continue, revise, or stop.</div>
 
-<div data-i18n-html="article_habit-stacking-routine_p21"><h3>3. Keep It Small</h3>
-Each new habit in the chain should be small — ideally 2 minutes or less. You can expand later. First, build the chain.</div>
+<div data-i18n-html="article_habit-stacking-routine_p24">Track information rather than a perfect streak: Was the cue present? Did the action happen? What got in the way? A missed day is data, not damage to your character. “Never miss twice” can be a memorable reminder, but it is not a scientifically established two-day threshold. Return at the next realistic opportunity and review the plan.</div>
 
-<div data-i18n-html="article_habit-stacking-routine_p22"><h3>4. Never Break the Chain</h3>
-The power of habit stacking is in the repetition. If you miss one link, the chain breaks and you have to rebuild. Protect the chain at all costs.</div>
+<div data-i18n-html="article_habit-stacking-routine_p25">Twenty-eight days will not prove that the behavior is automatic. In <a href="https://doi.org/10.1002/ejsp.674" target="_blank" rel="noopener">Lally et al. (2010)</a>, modeled estimates for simple daily behaviors ranged from 18 to 254 days, with a median of 66. The study was small, automaticity was self-reported, and the estimates came from fitted curves rather than a universal calendar. A <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11641623/" target="_blank" rel="noopener">2024 systematic review of 20 studies</a> also found substantial variation and heterogeneity.</div>
 
-<div data-i18n-html="article_habit-stacking-routine_p23"><h2>Real-World Application</h2></div>
+<div data-i18n-html="article_habit-stacking-routine_p26"><h2>What my 30-day test can and cannot tell you</h2></div>
 
-<div data-i18n-html="article_habit-stacking-routine_p24"><strong>For Health:</strong>
+<div data-i18n-html="article_habit-stacking-routine_p27">My test used one anchor and three actions: one journal line, one written priority, and one page of reading. I recorded 23 days when the full chain happened. The journal line felt easier by around day 12; the reading action was the first to disappear after the test ended. These are recollections and self-reports, not controlled measurements of automaticity.</div>
+
+<div data-i18n-html="article_habit-stacking-routine_p28">The vague action was hardest to start, while prepared materials made the first step easier. I also noticed that the chain became more fragile when I added a third link. Those observations suggest useful questions about specificity, friction, and chain length. They do not establish that two links are a universal maximum, that the method beats reminders, or that the method caused the result.</div>
+
+<div data-i18n-html="article_habit-stacking-routine_p29"><h2>Five mistakes to avoid</h2>
 <ul>
-<li>After I wake up, I drink water</li>
-<li>After I drink water, I take my vitamins</li>
-<li>After I take vitamins, I eat a healthy breakfast</li>
+<li><strong>Using an unreliable cue.</strong> If the anchor rarely happens, the stack gets few chances to run.</li>
+<li><strong>Keeping the action vague.</strong> “Exercise” leaves more decisions than “walk for ten minutes.”</li>
+<li><strong>Making every step large.</strong> A small starting action can reduce friction, but it is not the same as completing the full goal.</li>
+<li><strong>Protecting a perfect streak.</strong> If the plan creates pressure or conflicts with health, work, or rest, revise it.</li>
+<li><strong>Treating a month as proof.</strong> Use the experiment to learn what fits your life, not to certify a permanent routine.</li>
 </ul></div>
 
-<div data-i18n-html="article_habit-stacking-routine_p25"><strong>For Productivity:</strong>
-<ul>
-<li>After I sit at my desk, I write my top priority</li>
-<li>After I write my priority, I set a timer for 90 minutes</li>
-<li>After I set the timer, I work without interruption</li>
-</ul></div>
+<div data-i18n-html="article_habit-stacking-routine_p30"><h2>Sources and limits</h2>
+<ol>
+<li>Gollwitzer (1999), <a href="https://doi.org/10.1037/0003-066X.54.7.493" target="_blank" rel="noopener">Implementation intentions: Strong effects of simple plans</a> — theory and early evidence.</li>
+<li>Gollwitzer and Sheeran (2006), <a href="https://doi.org/10.1016/S0065-2601(06)38002-1" target="_blank" rel="noopener">Implementation intentions and goal achievement</a> — meta-analysis of 94 tests.</li>
+<li>Sheeran, Listrom, and Gollwitzer (2025), <a href="https://doi.org/10.1080/10463283.2024.2334563" target="_blank" rel="noopener">The when and how of planning</a> — 642 tests, including publication-bias analysis.</li>
+<li>Lally et al. (2010), <a href="https://doi.org/10.1002/ejsp.674" target="_blank" rel="noopener">How are habits formed</a> — small longitudinal study with modeled timelines.</li>
+<li>Singh et al. (2024), <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11641623/" target="_blank" rel="noopener">Time to form a habit</a> — systematic review and meta-analysis with substantial heterogeneity.</li>
+</ol></div>
 
-<div data-i18n-html="article_habit-stacking-routine_p26"><strong>For Learning:</strong>
-<ul>
-<li>After I finish work, I read for 15 minutes</li>
-<li>After I read, I write one sentence about what I learned</li>
-<li>After I write, I share it with one person</li>
-</ul></div>
+<div data-i18n-html="article_habit-stacking-routine_p31"><strong>Try one stack this week.</strong> Use our <a href="/tools/habit-stacker/">Habit Stacker</a> to write an if-then plan and the <a href="/tracker/">Habit Tracker</a> to record what happened. Start with one link, review the evidence from your own week, and change the design before adding another.</div>
 
-<div data-i18n-html="article_habit-stacking-routine_p38"><h2>Our 30-Day Stack Test</h2></div>
-
-<div data-i18n-html="article_habit-stacking-routine_p39">In July I ran the formula on myself. One anchor — pouring my morning coffee — and three stacks attached to it: write one journal line, name the day's single priority, read one page. Tracked daily, no exceptions, for 30 days.</div>
-
-<div data-i18n-html="article_habit-stacking-routine_p40">The honest scorecard: <strong>23 clean days out of 30.</strong> The journal line felt automatic by day 12. The priority ritual took about three weeks to stop needing conscious thought. The reading stack had the best streak but never became effortless — and it is the one that died within a week of the test ending. Two of three stacks survived; the weakest one was not the hardest habit, but the one with no visible result.</div>
-
-<div data-i18n-html="article_habit-stacking-routine_p41">Two lessons the generic guides skip. First: <strong>one anchor carries about two stacks comfortably, not five</strong> — the chain got fragile the moment I added the third link. Second: missing a day is not failure, it is data. The fix is resuming with the smallest version of the stack the very next day, which is exactly the logic behind our <a href="/journal/missed-day-protocol/">missed-day protocol</a>.</div>
-
-<div data-i18n-html="article_habit-stacking-routine_p27"><h2>The Compound Effect</h2></div>
-
-<div data-i18n-html="article_habit-stacking-routine_p28">One habit stacked on another creates a routine. A routine repeated for 30 days becomes automatic. Once automatic, it becomes part of your identity.</div>
-
-<div data-i18n-html="article_habit-stacking-routine_p29">You do not have to think about your morning routine. You just do it. That is the power of habit stacking — it transforms conscious effort into unconscious behavior.</div>
-
-<div data-i18n-html="article_habit-stacking-routine_p30"><blockquote><em>You do not rise to the level of your goals. You fall to the level of your systems. Habit stacking is the simplest system there is.</em></blockquote></div>
-
-<div data-i18n-html="article_habit-stacking-routine_p32"><strong>Build your first habit stack today.</strong> Use our free <a href="/tools/habit-stacker/">Habit Stacker</a> to generate your chain from the after-this-then-that formula in three minutes, and the <a href="/tracker/">Habit Tracker</a> to keep it alive past day 30. Start with one stack. Then add another. Watch your routine build itself.</div>
-
-<div data-i18n-html="article_habit-stacking-routine_p34"><strong>Related reads on Motiva Hub:</strong> <a href="/journal/mindset-etat-esprit/">Mindset, état d'esprit</a> · <a href="/journal/identity-based-habits-90-day-test/">Identity-Based 90-Day Test</a> · <a href="/journal/two-minute-rule-guide/">2-Minute Rule guide</a></div>
+<div data-i18n-html="article_habit-stacking-routine_p32"><strong>Related reads on Motiva Hub:</strong> <a href="/journal/comment-creer-des-habitudes/">how to build habits that last</a> · <a href="/journal/regle-21-jours/">the 21-day myth</a> · <a href="/journal/regle-deux-minutes/">the 2-minute rule</a> · <a href="/journal/missed-day-protocol/">what to do after a missed day</a></div>

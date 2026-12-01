@@ -13,6 +13,9 @@ const BLOG = join(ROOT, 'src/content/blog');
 const SITE = 'https://the-motivahub.com';
 
 const clean = (s) => (s || '').replace(/\s+/g, ' ').trim();
+const cleanList = (values) => Array.isArray(values) ? values.map(clean).filter(Boolean) : [];
+const topicId = (value) => clean(value).toLowerCase().replace(/\s+/g, '-');
+const dictFr = JSON.parse(readFileSync(join(ROOT, 'public/i18n/dict-fr.json'), 'utf8'));
 
 function frontmatter(md) {
   const m = md.match(/^---\n([\s\S]*?)\n---/);
@@ -36,8 +39,14 @@ for (const file of readdirSync(BLOG).filter((f) => f.endsWith('.md'))) {
     description: clean(fm.description),
     descriptionFr: clean(fm.descriptionFr),
     topic: clean(fm.topic),
+    topicFr: clean(dictFr[`topic-${topicId(fm.topic)}`] || fm.topic),
+    keywords: cleanList(fm.keywords),
+    tags: cleanList(fm.tags),
+    datePublished: fm.pubDate ? new Date(fm.pubDate).toISOString().slice(0, 10) : '',
     url: `${SITE}/journal/${slug}/`,
-    urlFr: fm.titleFr ? `${SITE}/fr/journal/${frSlug}/` : null,
+    // Every non-draft article has a generated /fr/journal/<slug>/ route, even
+    // when its French title is missing and the card falls back to English.
+    urlFr: `${SITE}/fr/journal/${frSlug}/`,
   });
 }
 

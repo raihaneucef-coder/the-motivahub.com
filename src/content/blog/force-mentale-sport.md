@@ -87,4 +87,4 @@ Failure is not the enemy. It is feedback. <a href="/journal/echec-retroaction/">
 
 <div data-i18n-html="article_force-mentale-sport_p16"><blockquote><em>Talent wins games, but teamwork and intelligence win championships. — Michael Jordan</em></blockquote></div>
 
-<div data-i18n-html="article_force-mentale-sport_p18"><strong>Build your mental toughness.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> trains your mind daily. Track your progress with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_force-mentale-sport_p18"><strong>Train one response, not your toughness.</strong> Choose a pressure cue and rehearse a simple reset or next action. Use our <a href="/tracker/">Habit Tracker</a> to note what happened, without scoring yourself.</div>

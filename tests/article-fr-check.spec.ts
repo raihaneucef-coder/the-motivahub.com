@@ -2,7 +2,7 @@ import { test, expect } from '@playwright/test';
 
 const articlesToCheck = [
   { slug: 'sommeil-avantage-indefendable', expectedFr: 'Le Sommeil est votre Avantage Indéfendable' },
-  { slug: '2-minute-rule-system', expectedFr: 'La Règle des 2 Minutes' },
+  { slug: '2-minute-rule-system', expectedFr: 'La règle des 2 minutes' },
   { slug: 'atomic-habits-review', expectedFr: 'Atomic Habits' },
 ];
 

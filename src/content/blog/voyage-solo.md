@@ -82,4 +82,4 @@ Groups are self-contained; strangers rarely approach them. A solo traveller sitt
 
 <div data-i18n-html="article_voyage-solo_p12"><blockquote><em>Not all those who wander are lost. — J.R.R. Tolkien</em></blockquote></div>
 
-<div data-i18n-html="article_voyage-solo_p14"><strong>Travel solo today.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> builds the confidence to explore alone. Track your journey with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_voyage-solo_p14"><strong>Prepare one practical solo-trip step.</strong> Check transport, accommodation and a way to ask for help, then build experience gradually. Use our <a href="/tracker/">Habit Tracker</a> to organise preparation; no workbook can guarantee confidence or safety.</div>

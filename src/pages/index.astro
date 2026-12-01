@@ -44,7 +44,7 @@ const stats = [
 ];
 ---
 
-<Layout title="Motiva Hub: Build the Discipline | Mindset & Habits" description="Mindset, habits, books, and free tools — for the long ascent, one day at a time. Build the discipline that outlasts the motivation.">
+<Layout title="Motiva Hub: Discipline, Habits & Focus | Essays & Free Tools" description="Practical essays, free tools, and a 30-day program to build discipline that lasts. By Youssef Raihane, in English and French.">
   <!-- Phase 1 G4: hero image preloads removed — Hero.astro (rendered below in
        the same document) already emits media-conditioned preloads for both
        files; duplicating them double-charged the preload scanner. -->
@@ -96,11 +96,11 @@ const stats = [
 
   {/* ============ ENTRY ============ */}
   <Hero
-    kicker="EST. 2026 · THE LONG ASCENT"
-    title={`Build the discipline.<br/><em>One day at a time.</em>`}
-    subtitle="Essays, tools, books, and systems for becoming better — one day at a time."
-    primaryCta={{ label: "Explore Journal", href: "/journal/" }}
-    secondaryCta={{ label: "Take the Quiz", href: "/tools/discipline-quiz/" }}
+    kicker="ESSAYS · TOOLS · 30-DAY PRACTICE"
+    title={`Build discipline you can <em>actually keep.</em>`}
+    subtitle="Practical essays, free tools, and a 30-day program by Youssef Raihane — in English and French."
+    primaryCta={{ label: "Read the Journal", href: "/journal/" }}
+    secondaryCta={{ label: "Try a free tool", href: "/tools/" }}
     meta={[
       { num: String(essayCount), label: "Essays", labelKey: "metaEssays" },
       { num: String(bookCount), label: "Books", labelKey: "metaBooks" },
@@ -111,7 +111,7 @@ const stats = [
 
   <section class="trust-strip">
     <div class="container trust-inner">
-      <span class="trust-label" data-i18n="trustLabel">The books that built the work</span>
+      <span class="trust-label" data-i18n="trustLabel">Books worth returning to</span>
       <div class="trust-logos">
         <span class="trust-logo">Atomic Habits</span>
         <span class="trust-logo-bold">CAN'T HURT ME</span>
@@ -282,7 +282,7 @@ const stats = [
         <div class="hp-program-text">
           <p class="hp-program-tag" data-i18n="hpProgramTag">The 30-Day Program</p>
           <h3 class="hp-program-title" data-i18n="hpProgramTitle">30 Days of Discipline</h3>
-          <p class="hp-program-desc" data-i18n="hpProgramDesc">One page a day, for one month. A free PDF that turns these ideas into a daily practice you can hold.</p>
+          <p class="hp-program-desc" data-i18n="hpProgramDesc">Thirty small experiments to notice, repeat and adjust one useful action. A free 34-page workbook, without rigid rules or a transformation promise.</p>
         </div>
         <a class="btn btn-primary" href="/30-days-discipline/">
           <span data-i18n="hpProgramLink">Open the program</span>

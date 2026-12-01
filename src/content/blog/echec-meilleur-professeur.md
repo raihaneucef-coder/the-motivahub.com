@@ -181,6 +181,6 @@ relatedArticles:
 
 <div data-i18n-html="article_echec-meilleur-professeur_p44">Short answer: nobody owns it. The sentence circulates as a modern proverb, quoted by coaches and CEOs without a verified original source. The closest documented ancestor is Samuel Smiles' <em>Self-Help</em> (1859), which argues that failure instructs where success soothes; Bill Gates later produced the famous inversion in 1998 — "Success is a lousy teacher." The attribution is weaker than the claim, and that is fine: the phrase survives because the mechanism — failure as specific, unignorable feedback — is what actually holds up.</div>
 
-<div data-i18n-html="article_echec-meilleur-professeur_p39"><strong>Turn failure into fuel.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> teaches you to fail forward every day. Track your comeback with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_echec-meilleur-professeur_p39"><strong>Keep a failure log with a next test.</strong> Record the lesson, the adjustment and the next attempt instead of turning failure into identity. Our <a href="/tracker/">Habit Tracker</a> can keep the sequence visible.</div>
 
 <div data-i18n-html="article_echec-meilleur-professeur_p41"><strong>Related reads on Motiva Hub:</strong> <a href="/journal/mindset-etat-esprit/">Mindset, état d'esprit</a> · <a href="/journal/identity-based-habits-90-day-test/">Identity-Based 90-Day Test</a> · <a href="/journal/two-minute-rule-guide/">2-Minute Rule guide</a></div>

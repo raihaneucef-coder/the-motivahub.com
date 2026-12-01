@@ -2,7 +2,7 @@
 title: "Deep Work: How to Focus Like a World-Class Performer"
 description: "Deep work is the ability to focus without distraction on a cognitively demanding task. Learn how to develop this rare skill and multiply your output."
 titleFr: "Deep Work : Le Protocole de Concentration Profonde"
-seoTitleFr: "Travail en profondeur : le protocole de concentration"
+seoTitleFr: "Travail en profondeur : le protocole"
 descriptionFr: "Le travail en profondeur (Deep Work) de Cal Newport est le guide pour maîtriser la concentration. Découvrez le protocole pour un travail profond."
 pubDate: 2026-08-24
 updatedDate: 2026-11-06
@@ -121,7 +121,7 @@ Use our <a href="/tracker/">Habit Tracker</a> to mark every day you complete a d
 
 <div data-i18n-html="article_deep-work-focus_p15"><blockquote><em>The ability to perform deep work is becoming increasingly rare at exactly the same time it is becoming increasingly valuable. — Cal Newport</em></blockquote></div>
 
-<div data-i18n-html="article_deep-work-focus_p17"><strong>Master deep work.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> trains your focus through daily challenges. Track your sessions with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_deep-work-focus_p17"><strong>Schedule one focused block.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> can help you test the setup, remove one source of friction and review the session. Track what helped with our <a href="/tracker/">Habit Tracker</a>.</div>
 
 <div data-i18n-html="article_deep-work-focus_p34"><h2>Deep Work or a Focus Ritual?</h2></div>
 

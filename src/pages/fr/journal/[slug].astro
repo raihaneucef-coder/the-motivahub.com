@@ -18,6 +18,7 @@ import { getLangFromUrl, getPathWithoutLocale, getFrenchSlug, getEnglishSlug } f
 import { getImageDimensions, coverSrcset } from "../../../utils/image";
 import { stripHtml } from "../../../utils/inlineHtml";
 import frSlugs from "../../../i18n/slugs-fr.json";
+import { books } from "../../../data/books";
 
 export async function getStaticPaths() {
   const posts = await getCollection("blog");
@@ -67,6 +68,9 @@ const bodyHtml = post.body ?? "";
 const frWordCount = Object.entries(frArticles)
   .filter(([key]) => key.startsWith(`article_${post.id}_p`) && bodyHtml.includes(`data-i18n-html="${key}"`))
   .reduce((total, [, html]) => total + countFrWords(html), 0);
+const articleWordCount = frWordCount || post.data.wordCount || stripHtml(post.body ?? "")
+  .split(/[^\p{L}\p{N}]+/u)
+  .filter(Boolean).length;
 
 // GitHub-style slugger with per-page dedup, shared by heading ids and the TOC
 // so every TOC link always matches an id on the same page.
@@ -230,13 +234,20 @@ const postLang = currentLocale;
 const displayTitle = currentLocale === "fr" && post.data.titleFr ? post.data.titleFr : post.data.title;
 const seoTitle = post.data.seoTitleFr || displayTitle;
 const displayDesc = currentLocale === "fr" && post.data.descriptionFr ? post.data.descriptionFr : post.data.description;
-const isReviewPost = /review|revue|test/i.test(post.id) || /review|revue/i.test(post.data.topic) || post.data.topic.toLowerCase() === "books";
-// Same rule as the English page: the disclosure follows the content, not the slug.
-const showAffiliateBanner = isReviewPost || /tag=motivahub-21/.test(post.body ?? "");
+// Seuls les avis de livres explicitement identifiés peuvent émettre un balisage Review.
+// Les slugs et sujets contenant « test » correspondent aussi à des essais ordinaires.
+const reviewBookName = post.data.reviewBookName?.trim();
+const isReviewPost = Boolean(reviewBookName);
+// Same rule as the English page: both inline links and generated book CTAs
+// can lead to an affiliate purchase, so either one triggers the disclosure.
+const hasBookCta = Boolean(
+  post.data.bookSlug && books.some((book) => book.id === post.data.bookSlug)
+);
+const showAffiliateBanner = hasBookCta || /tag=motivahub-21/.test(post.body ?? "");
 const isoDate = post.data.pubDate.toISOString();
 ---
 
-<Layout title={`${seoTitle} — Motiva Hub`} description={displayDesc} image={post.data.image} ogType="article" lang={postLang} noindex={post.data.noindex}>
+<Layout title={`${seoTitle} — Motiva Hub`} description={displayDesc} image={post.data.image} ogType="article" articleSection={post.data.topic} lang={postLang} noindex={post.data.noindex}>
   <meta slot="head" property="article:published_time" content={post.data.pubDate.toISOString()} />
   <meta slot="head" property="article:modified_time" content={(post.data.updatedDate || post.data.pubDate).toISOString()} />
   <meta slot="head" name="keywords" content={(post.data.keywords || []).join(", ")} />
@@ -251,9 +262,9 @@ const isoDate = post.data.pubDate.toISOString();
     inLanguage: postLang,
     keywords: (post.data.keywords || []).join(", "),
     articleSection: post.data.topic,
-    wordCount: frWordCount || post.data.wordCount || 0,
-    author: { "@type": "Person", "name": "Youssef Raihane", "url": "https://the-motivahub.com/fr/about/" },
-    publisher: { "@type": "Organization", "name": "Motiva Hub", "logo": { "@type": "ImageObject", "url": "https://the-motivahub.com/logo.jpg" } },
+    wordCount: articleWordCount,
+    author: { "@id": "https://the-motivahub.com/author/youssef-raihane/#person" },
+    publisher: { "@id": "https://the-motivahub.com/#organization" },
     mainEntityOfPage: { "@type": "WebPage", "@id": `https://the-motivahub.com${Astro.url.pathname}` }
   })} />
   <script type="application/ld+json" set:html={JSON.stringify({
@@ -271,16 +282,10 @@ const isoDate = post.data.pubDate.toISOString();
       "@type": "Review",
       "itemReviewed": {
         "@type": "Book",
-        "name": displayTitle.replace(/^(Book Review|Test|Review|Revue):?\s*/i, "").replace(/[—–-]\s*(review|revue|test|complete|complète).*$/i, "").trim()
+        "name": reviewBookName
       },
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "author": { "@type": "Person", "name": "Youssef Raihane", "url": "https://the-motivahub.com/fr/about/" },
-      "publisher": { "@type": "Organization", "name": "Motiva Hub" },
+      "author": { "@id": "https://the-motivahub.com/author/youssef-raihane/#person" },
+      "publisher": { "@id": "https://the-motivahub.com/#organization" },
       "datePublished": post.data.pubDate.toISOString(),
       "inLanguage": postLang
     })} />

@@ -51,7 +51,7 @@ const stats = [
 ];
 ---
 
-<Layout title="Motiva Hub : Bâtir la discipline | Mindset & Habitudes" description="Mindset, habitudes, livres et outils gratuits — pour la longue ascension, un jour à la fois. Bâtis la discipline qui survit à la motivation.">
+<Layout title="Motiva Hub — Discipline, habitudes et concentration" description="Essais pratiques, outils gratuits et un programme de 30 jours pour construire une discipline durable. Par Youssef Raihane, en français et en anglais.">
   <!-- Phase 1 G4: hero image preloads removed — Hero.astro already emits
        media-conditioned preloads for both files (see EN index note). -->
   <script type="application/ld+json" set:html={JSON.stringify({
@@ -61,7 +61,7 @@ const stats = [
         "@type": "WebPage",
         "@id": "https://the-motivahub.com/fr/#webpage-fr",
         "url": "https://the-motivahub.com/fr/",
-        "name": "Motiva Hub — La Longue Ascension",
+        "name": "Motiva Hub — Discipline, habitudes et concentration",
         "isPartOf": { "@id": "https://the-motivahub.com/#website" },
         "inLanguage": "fr"
       },
@@ -102,22 +102,22 @@ const stats = [
 
   {/* ============ ENTRY ============ */}
   <Hero
-    kicker="EST. 2026 · THE LONG ASCENT"
-    title={`Build the discipline.<br/><em>One day at a time.</em>`}
-    subtitle="Essays, tools, books, and systems for becoming better — one day at a time."
-    primaryCta={{ label: "Explore Journal", href: "/journal/" }}
-    secondaryCta={{ label: "Take the Quiz", href: "/tools/discipline-quiz/" }}
+    kicker="ESSAIS · OUTILS · PRATIQUE 30 JOURS"
+    title={`Construire une discipline <em>qu'on tient vraiment.</em>`}
+    subtitle="Essais pratiques, outils gratuits et un programme de 30 jours par Youssef Raihane — en français et en anglais."
+    primaryCta={{ label: "Lire le Journal", href: "/journal/" }}
+    secondaryCta={{ label: "Essayer un outil gratuit", href: "/tools/" }}
     meta={[
-      { num: String(essayCount), label: "Essays", labelKey: "metaEssays" },
-      { num: String(bookCount), label: "Books", labelKey: "metaBooks" },
-      { num: String(toolCount), label: "Free Tools", labelKey: "metaTools" },
-      { num: "EN · FR", label: "Bilingual", labelKey: "metaBilingual" },
+      { num: String(essayCount), label: "Essais", labelKey: "metaEssays" },
+      { num: String(bookCount), label: "Livres", labelKey: "metaBooks" },
+      { num: String(toolCount), label: "Outils gratuits", labelKey: "metaTools" },
+      { num: "FR · EN", label: "Bilingue", labelKey: "metaBilingual" },
     ]}
   />
 
   <section class="trust-strip">
     <div class="container trust-inner">
-      <span class="trust-label" data-i18n="trustLabel">The books that built the work</span>
+      <span class="trust-label" data-i18n="trustLabel">Des livres auxquels revenir</span>
       <div class="trust-logos">
         <span class="trust-logo">Atomic Habits</span>
         <span class="trust-logo-bold">CAN'T HURT ME</span>
@@ -286,12 +286,12 @@ const stats = [
 
       <div class="hp-program reveal">
         <div class="hp-program-text">
-          <p class="hp-program-tag" data-i18n="hpProgramTag">The 30-Day Program</p>
-          <h3 class="hp-program-title" data-i18n="hpProgramTitle">30 Days of Discipline</h3>
-          <p class="hp-program-desc" data-i18n="hpProgramDesc">One page a day, for one month. A free PDF that turns these ideas into a daily practice you can hold.</p>
+          <p class="hp-program-tag" data-i18n="hpProgramTag">Le programme des 30 jours</p>
+          <h3 class="hp-program-title" data-i18n="hpProgramTitle">30 Jours de Discipline</h3>
+          <p class="hp-program-desc" data-i18n="hpProgramDesc">Trente petites expériences pour observer, répéter et ajuster une action utile. Un cahier gratuit de 34 pages, sans règle rigide ni promesse de transformation.</p>
         </div>
         <a class="btn btn-primary" href="/fr/30-days-discipline/">
-          <span data-i18n="hpProgramLink">Open the program</span>
+          <span data-i18n="hpProgramLink">Ouvrir le programme</span>
           <span class="btn-arrow-sm">{String.fromCharCode(8594)}</span>
         </a>
       </div>

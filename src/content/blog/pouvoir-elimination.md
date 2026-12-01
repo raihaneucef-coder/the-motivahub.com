@@ -121,4 +121,4 @@ When you eliminate distractions, you might feel bored. That is good. Boredom is 
 
 <div data-i18n-html="article_pouvoir-elimination_p15"><blockquote><em>There is nothing so useless as doing efficiently that which should not be done at all. — Peter Drucker</em></blockquote></div>
 
-<div data-i18n-html="article_pouvoir-elimination_p17"><strong>Eliminate the unnecessary.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> teaches you to focus on what matters. Track your progress with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_pouvoir-elimination_p17"><strong>Remove one commitment that does not serve the goal.</strong> Notice the time and attention it frees, then decide whether the space is useful. Use our <a href="/tracker/">Habit Tracker</a> to record the change.</div>

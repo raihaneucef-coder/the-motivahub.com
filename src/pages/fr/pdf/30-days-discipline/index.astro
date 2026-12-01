@@ -1,36 +1,24 @@
 ---
 import Layout from "../../../../layouts/Layout.astro";
+import { getDisciplineProgram } from "../../../../data/disciplineProgram.js";
 
-const title = "30 Jours de Discipline — PDF Gratuit — Motiva Hub";
-const description = "Téléchargez gratuitement le PDF 30 Jours de Discipline. Un guide quotidien pour construire des habitudes durables et transformer votre mentalité.";
+const program = getDisciplineProgram("fr");
+const { faq } = program;
+const allDays = program.weeks.flatMap((week) => week.days);
+const sampleDay = allDays.find((day) => day.n === program.pdf.sampleDay);
 const canonical = "https://the-motivahub.com/fr/pdf/30-days-discipline/";
-
-const benefits = [
-  { icon: "📄", title: "Une page par jour", text: "30 jours, 30 pages. Pas de submersion. Lisez 1 page le matin, faites l'action de 2 minutes, répondez à la question de réflexion." },
-  { icon: "🧪", title: "Fondé sur la recherche", text: "Construit sur Lally (2010), Wood (2007), Clear (2018) et 8 ans de pratique personnelle. Pas de la motivation — un système." },
-  { icon: "⏱️", title: "5 minutes au total", text: "Affirmation + micro-action de 2 min + 1 question de réflexion. Tenable même le pire de vos jours." },
-  { icon: "🪞", title: "Changement d'identité", text: "Au jour 30, vous n'êtes plus quelqu'un qui recommence sans cesse. Vous êtes celui qui a terminé." },
-];
-
-const weeklyThemes = [
-  { week: 1, title: "Fondations", focus: "Auditer, simplifier, choisir 2-3 priorités" },
-  { week: 2, title: "Identité", focus: "Devenir quelqu'un qui fait l'action" },
-  { week: 3, title: "Systèmes", focus: "Aménager l'environnement pour réussir" },
-  { week: 4, title: "Résilience", focus: "Rebondir après les ratés inévitables" },
-  { week: 5, title: "Corps", focus: "10 pompes, eau froide, marche, sommeil" },
-  { week: 6, title: "Direction", focus: "Bilan, héritage, mentor, les 30 prochains" },
-];
-
-const faq = [
-  { q: "Quand le PDF sera-t-il prêt ?", a: "Nous finalisons la version définitive sur Canva. Les abonnés le reçoivent dès sa sortie — en général sous 2 semaines. Vous serez premier de la liste, avant la publication publique." },
-  { q: "Est-il vraiment gratuit ?", a: "Oui. 100 % gratuit, sans paywall, sans vente additionnelle. Nous pourrons ajouter des liens affiliate dans la section « livres recommandés » (clairement indiqués), mais le PDF central reste et restera gratuit." },
-  { q: "Ai-je besoin d'une imprimante ?", a: "Non. Le PDF fonctionne sur n'importe quelle tablette avec annotation (GoodNotes, Notability), ou vous pouvez l'utiliser en numérique et taper vos réflexions." },
-  { q: "En quoi est-ce différent d'Atomic Habits ou d'autres livres ?", a: "Un rien peut tout changer est un livre à lire. Ici, c'est un programme de 30 jours à faire. Le contenu s'inspire d'Atomic Habits, Slow Productivity, Deep Work et de 8 ans de pratique personnelle — mais organisé en protocole quotidien, pas en théorie." },
-  { q: "Et si je rate un jour ?", a: "Le protocole est conçu pour ça. Le principe : ne jamais rater deux fois. Si vous sautez un jour, reprenez le lendemain. La semaine 4 est dédiée à la résilience — exactement à cela." },
-];
 ---
 
-<Layout title={title} description={description} image="/images/youssef-raihane.jpg">
+<Layout title={program.pdf.metaTitle} description={program.pdf.metaDescription} image="/images/hero-mountain-man.jpg" canonical={canonical}>
+  <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://the-motivahub.com/fr/" },
+      { "@type": "ListItem", "position": 2, "name": "PDF gratuits", "item": "https://the-motivahub.com/fr/guides/" },
+      { "@type": "ListItem", "position": 3, "name": program.pdfTitle, "item": canonical }
+    ]
+  })} />
   <script type="application/ld+json" set:html={JSON.stringify({
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -44,30 +32,42 @@ const faq = [
     "@context": "https://schema.org",
     "@type": "WebPage",
     "@id": canonical + "#webpage",
-    "name": title,
-    "description": description,
-    "inLanguage": "fr",
+    "name": program.pdf.metaTitle,
+    "description": program.pdf.metaDescription,
+    "url": canonical,
+    "inLanguage": "fr"
   })} />
 
   <section class="pdf-head">
     <div class="container">
-      <p class="kicker" data-i18n="pdfKicker">PDF Gratuit · 32 Pages · Disponible dans 2 semaines</p>
-      <h1 data-i18n-html="pdfTitle">30 Jours de <em>Discipline</em></h1>
-      <p class="pdf-subtitle" data-i18n-html="pdfSubtitle"><em>Le PDF de pratique quotidienne qui transforme la motivation en système. Une page par jour. 2 minutes chaque matin. Gratuit pour toujours.</em></p>
+      <p class="kicker">{program.pdf.kicker}</p>
+      <h1>{program.heroTitle}<br /><em>{program.heroEmphasis}</em></h1>
+      <p class="pdf-subtitle">{program.pdf.subtitle}</p>
     </div>
   </section>
 
-  <section class="pdf-coming-soon">
+  <section class="pdf-download">
     <div class="container">
-      <div class="coming-soon-box">
-        <p class="coming-soon-label" data-i18n="pdfStatusLabel">📦 Statut</p>
-        <h2 class="coming-soon-title" data-i18n="pdfStatusTitle">Le PDF est en cours de création dans Canva</h2>
-        <p class="coming-soon-text" data-i18n="pdfStatusText">Nous fabriquons chaque page à la main — typographie, mise en page, prompts, micro-actions. La version finale sera prête à imprimer (A4) et adaptée au numérique (tablette). Abonnez-vous ci-dessous pour le recevoir dès sa publication.</p>
-        <form class="notify-form" id="notify-form" novalidate>
-          <input type="email" name="email" placeholder="your@email.com" required aria-label="Email address" data-i18n-placeholder="pdfNotifyPlaceholder">
-          <button type="submit" class="btn-pill btn-pill-cream" data-i18n="pdfNotifyButton">Prévenez-moi quand il sera disponible</button>
-        </form>
-        <p class="notify-note" id="notify-note" aria-live="polite"></p>
+      <div class="pdf-download-box">
+        <div>
+          <p class="pdf-download-label">{program.download.label}</p>
+          <h2>{program.pdf.downloadTitle}</h2>
+          <p>{program.pdf.downloadText}</p>
+        </div>
+        <div class="pdf-download-actions">
+          <a href={program.pdfUrl} download class="btn-pill btn-pill-cream">{program.download.button}</a>
+          <form class="notify-form" id="pdf-form" novalidate
+            data-source={program.emailSource}
+            data-invalid={program.download.invalid}
+            data-sending={program.download.sending}
+            data-thanks={program.download.thanks}
+            data-error={program.download.error}>
+            <input type="text" name="name" placeholder="Nom (facultatif)" aria-label="Nom" autocomplete="name" />
+            <input type="email" name="email" placeholder={program.download.emailPlaceholder} aria-label={program.download.emailAria} required autocomplete="email" />
+            <button type="submit" class="btn-pill btn-pill-cream">{program.download.send}</button>
+          </form>
+          <p class="notify-note" id="pdf-msg" aria-live="polite"></p>
+        </div>
       </div>
     </div>
   </section>
@@ -75,79 +75,89 @@ const faq = [
   <section class="pdf-content">
     <div class="container">
       <div class="pdf-info">
-        <h2 data-i18n="pdfWhatsInside">Ce qu'il contient (aperçu)</h2>
-        <p data-i18n-html="pdfInsideText">Ce n'est pas un livre de motivation. C'est un <strong>système</strong>. Pendant 30 jours, vous avancerez à travers six thèmes hebdomadaires, complèterez des exercices quotidiens et suivrez vos progrès sur une page imprimable. Au jour 30, vous aurez posé les fondations d'un système de discipline qui survit aux mauvais jours.</p>
+        <h2>{program.pdf.benefitTitle}</h2>
+        <p set:html={program.pdf.inside}></p>
 
-        <h2 data-i18n="pdfReasonsTitle">4 raisons pour lesquelles cela fonctionne</h2>
         <div class="benefits-grid">
-          {benefits.map((b) => (
+          {program.pdf.benefits.map((benefit) => (
             <div class="benefit-card">
-              <p class="benefit-icon">{b.icon}</p>
-              <h3 class="benefit-title">{b.title}</h3>
-              <p class="benefit-text">{b.text}</p>
+              <p class="benefit-icon">{benefit.icon}</p>
+              <h3 class="benefit-title">{benefit.title}</h3>
+              <p class="benefit-text">{benefit.text}</p>
             </div>
           ))}
         </div>
 
-        <h2 data-i18n="pdfWeeksTitle">6 thèmes hebdomadaires (la structure)</h2>
+        <h2>{program.pdf.weeksTitle}</h2>
         <div class="weeks-grid">
-          {weeklyThemes.map((w) => (
+          {program.weeks.map((week) => (
             <div class="week-card">
-              <p class="week-label">Semaine {w.week}</p>
-              <h3 class="week-title">{w.title}</h3>
-              <p class="week-focus">{w.focus}</p>
+              <p class="week-label">Semaine {week.number}</p>
+              <h3 class="week-title">{week.title}</h3>
+              <p class="week-focus">{week.label}</p>
             </div>
           ))}
         </div>
 
-        <h2 data-i18n="pdfHowTitle">Comment vous l'utiliserez (5 min/jour)</h2>
+        <h2>{program.pdf.howTitle}</h2>
         <ol class="how-to">
-          <li><strong data-i18n="pdfMorningRitual">Rituel du matin :</strong> Lisez la page du jour. Café, eau, silence.</li>
-          <li><strong data-i18n="pdfAffirmation">Affirmation :</strong> Lisez l'affirmation du jour à voix haute. Laissez-la poser.</li>
-          <li><strong data-i18n="pdfMicroAction">Micro-action (2 min) :</strong> Faites la petite action du jour. Mettez un minuteur. Arrêtez à 2 min.</li>
-          <li><strong data-i18n="pdfReflection">Réflexion (1 min) :</strong> Répondez à 1 question. Dans votre tête, dans un journal, sur la page.</li>
-          <li><strong data-i18n="pdfCloseGo">Fermez et avancez :</strong> Fermez le PDF. Vivez votre journée.</li>
+          {program.pdf.howSteps.map((step) => <li set:html={step}></li>)}
         </ol>
 
-        <h2 data-i18n="pdfDaySampleTitle">Le protocole quotidien (exemple — Jour 7)</h2>
-        <div class="day-sample">
-          <p class="day-title" data-i18n="pdfDay7Title">Jour 7 — Le rituel des 2 minutes</p>
-          <ol>
-            <li><strong data-i18n="pdfSampleAffirmation">Affirmation :</strong> « Deux minutes, c'est la porte. Je l'ouvre chaque jour. »</li>
-            <li><strong data-i18n="pdfSampleMicroAction">Micro-action (2 min) :</strong> Faites la nouvelle habitude pendant 2 minutes. Mettez un minuteur. Arrêtez à 2 min — pas plus.</li>
-            <li><strong data-i18n="pdfSampleReflection">Réflexion :</strong> « Qu'est-ce que j'avais envie de faire au-delà des 2 minutes ? »</li>
-          </ol>
-          <p data-i18n="pdfTotalTime">Durée totale : 5 minutes. Tenable même le pire de vos jours.</p>
-        </div>
+        {sampleDay && (
+          <>
+            <h2>{program.pdf.sampleTitle}</h2>
+            <div class="day-sample">
+              <p class="day-title">Jour {sampleDay.n} — {sampleDay.title}</p>
+              <p class="day-sample-reason">{sampleDay.text}</p>
+              <div class="day-sample-practice"><strong>{program.practiceLabel} :</strong> {sampleDay.action}</div>
+              <div class="day-sample-practice"><strong>{program.adaptationLabel} :</strong> {sampleDay.adaptation}</div>
+              <div class="day-sample-practice"><strong>{program.reflectionLabel} :</strong> {sampleDay.reflection}</div>
+            </div>
+          </>
+        )}
 
-        <div class="related-tools">
-          <h2 data-i18n="pdfRelatedTitle">Outils à utiliser avec le PDF</h2>
-          <div class="related-grid">
-            <a class="related-card" href="/fr/tools/discipline-quiz/">
-              <p class="related-name">🎯 Quiz du type discipline</p>
-              <p class="related-desc">Trouvez votre archétype (Bâtisseur, Sprinter, Marathonien, Stratège) — 2 minutes</p>
-            </a>
-            <a class="related-card" href="/fr/tools/habit-stacker/">
-              <p class="related-name">🧱 Générateur de chaînes d'habitudes</p>
-              <p class="related-desc">Construisez votre chaîne quotidienne avec la formule d'Atomic Habits — 2 minutes</p>
-            </a>
-            <a class="related-card" href="/fr/journal/identity-based-habits-90-day-test/">
-              <p class="related-name">📖 Objectifs identitaires</p>
-              <p class="related-desc">Le principe plus profond derrière le protocole — lecture de 9 minutes</p>
-            </a>
-            <a class="related-card" href="/fr/tools/meditation-timer/">
-              <p class="related-name">🧘 Minuteur de méditation</p>
-              <p class="related-desc">Carillons audio web. Séances de 2 minutes pour démarrer la journée.</p>
-            </a>
+        <section class="pdf-evidence">
+          <h2>{program.pdf.evidenceTitle}</h2>
+          <p>{program.pdf.evidenceText}</p>
+        </section>
+
+        <section class="pdf-sources">
+          <h2>{program.pdf.sourcesTitle}</h2>
+          <div class="pdf-source-list">
+            {program.sources.map((source, index) => (
+              <article class="pdf-source">
+                <span>{String(index + 1).padStart(2, '0')}</span>
+                <div>
+                  <h3><a href={source.url}>{source.title}</a></h3>
+                  <p class="source-citation">{source.citation}</p>
+                  <p>{source.takeaway}</p>
+                </div>
+              </article>
+            ))}
           </div>
-        </div>
+        </section>
+
+        <section class="related-tools">
+          <h2>Pour continuer</h2>
+          <div class="related-grid">
+            {program.related.map((item) => (
+              <a class="related-card" href={item.href}>
+                <p class="related-name">{item.name}</p>
+                <p class="related-desc">{item.desc}</p>
+              </a>
+            ))}
+          </div>
+        </section>
+
+        <p class="pdf-disclaimer">{program.pdf.disclaimer}</p>
       </div>
     </div>
   </section>
 
   <section class="pdf-faq">
     <div class="container">
-      <h2 data-i18n="pdfFaqTitle">Questions fréquentes</h2>
+      <h2>{program.pdf.faqTitle}</h2>
       {faq.map((item) => (
         <details>
           <summary>{item.q}</summary>
@@ -159,57 +169,51 @@ const faq = [
 
   <section class="pdf-cta-final">
     <div class="container">
-      <h2 data-i18n="pdfCtaTitle">The PDF is almost ready</h2>
-      <p data-i18n="pdfCtaText">Subscribe above to be first in line. We'll email you the moment it ships — usually within 2 weeks.</p>
+      <h2>{program.pdf.ctaTitle}</h2>
+      <p>{program.pdf.ctaText}</p>
+      <a href={program.pdfUrl} download class="btn-pill btn-pill-cream">{program.download.button}</a>
+      <p class="pdf-program-link"><a href="/fr/30-days-discipline/">Ou lire le programme complet en ligne →</a></p>
     </div>
   </section>
 </Layout>
 
 <script is:inline>
   (function () {
-    const form = document.getElementById('notify-form');
-    const note = document.getElementById('notify-note');
-    const getT = () => {
-      const lang = localStorage.getItem("lang") || "en";
-      return window.i18nDict?.[lang] || window.i18nDict?.en || {};
-    };
-    if (!form) return;
-    form.addEventListener('submit', async (e) => {
-      e.preventDefault();
-      const email = String(new FormData(form).get('email') || '').trim();
-      const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
-      const originalText = form.querySelector('button').textContent;
-      const t = getT();
-      if (!emailOk) {
-        note.textContent = t.daysEmailError || 'Please enter a valid email address.';
+    const form = document.getElementById('pdf-form');
+    const note = document.getElementById('pdf-msg');
+    if (!form || !note) return;
+    const button = form.querySelector('button');
+    const originalText = button?.textContent || '';
+
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      const data = new FormData(form);
+      const email = String(data.get('email') || '').trim();
+      const name = String(data.get('name') || '').trim();
+      const messages = form.dataset;
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        note.textContent = messages.invalid || 'Veuillez entrer une adresse email valide.';
         note.style.color = '#c0392b';
         return;
       }
-      form.querySelector('button').textContent = t.daysSending || 'Saving...';
-      form.querySelector('button').disabled = true;
+      note.textContent = messages.sending || 'Envoi en cours…';
+      note.style.color = '#666666';
+      if (button) { button.disabled = true; button.textContent = messages.sending || 'Envoi en cours…'; }
       try {
-        const res = await fetch('https://formsubmit.co/ajax/' + 'raihaneucef@gmail.com', {
+        const response = await fetch('/api/pdf-subscribe', {
           method: 'POST',
-          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-          body: JSON.stringify({
-            email,
-            source: 'pdf/30-days-discipline (notify-me)',
-            page: window.location.pathname,
-            _subject: '🔔 PDF notify signup — 30 Days of Discipline',
-            _template: 'table'
-          })
+          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+          body: JSON.stringify({ name, email, source: messages.source })
         });
-        if (res.ok) {
-          note.textContent = t.daysThanks || "🎉 You're on the list. We'll email you the moment the PDF ships.";
-          note.style.color = 'var(--text-1)';
-          form.reset();
-        } else throw new Error('failed');
-      } catch (err) {
-        note.textContent = t.daysSomethingWrong || '⚠️ Something went wrong. Email us at contact@the-motivahub.com';
+        if (!response.ok) throw new Error('failed');
+        note.textContent = messages.thanks || 'C’est fait. Vérifiez votre boîte mail pour le lien PDF.';
+        note.style.color = '#246b45';
+        form.reset();
+      } catch {
+        note.textContent = messages.error || 'Une erreur est survenue. Le téléchargement direct fonctionne toujours.';
         note.style.color = '#c0392b';
       } finally {
-        form.querySelector('button').textContent = originalText;
-        form.querySelector('button').disabled = false;
+        if (button) { button.disabled = false; button.textContent = originalText; }
       }
     });
   })();
@@ -219,64 +223,88 @@ const faq = [
   .pdf-head { padding: 80px 0 32px; text-align: center; }
   .pdf-subtitle { max-width: 720px; margin: 24px auto 0; font-size: 18px; color: var(--muted); line-height: 1.6; }
 
-  .pdf-coming-soon { padding: 32px 0 48px; }
-  .coming-soon-box { max-width: 640px; margin: 0 auto; padding: 40px 32px; background: linear-gradient(180deg, rgba(17, 17, 17, 0.08), rgba(17, 17, 17, 0.02)); border: 1px solid rgba(17, 17, 17, 0.25); border-radius: 16px; text-align: center; }
-  .coming-soon-label { font-family: var(--sans, system-ui, sans-serif); font-size: 11px; letter-spacing: 2px; color: var(--gold, #111111); margin: 0 0 12px; font-weight: 700; }
-  .coming-soon-title { font-family: var(--serif, Georgia, serif); font-size: 26px; font-weight: 600; color: var(--ink, #1a1a1a); margin: 0 0 16px; line-height: 1.3; }
-  .coming-soon-text { font-size: 15px; line-height: 1.6; color: var(--muted, #666); margin: 0 0 24px; }
-
-  .notify-form { display: flex; gap: 8px; max-width: 480px; margin: 0 auto; flex-wrap: wrap; }
-  .notify-form input { flex: 1; min-width: 200px; padding: 14px 18px; border: 1px solid var(--line, #e5e5e5); border-radius: 8px; font-family: var(--sans, system-ui, sans-serif); font-size: 15px; }
-  .notify-form input:focus { outline: 2px solid var(--gold, #111111); outline-offset: 2px; }
-  .notify-note { margin: 12px 0 0; font-family: var(--sans, system-ui, sans-serif); font-size: 14px; min-height: 20px; }
+  .pdf-download { padding: 24px 0 48px; }
+  .pdf-download-box { display: grid; grid-template-columns: 1.1fr 1fr; gap: 40px; align-items: center; max-width: 960px; margin: 0 auto; padding: 36px; background: var(--cream); border: 1px solid var(--line); border-radius: 16px; }
+  .pdf-download-label { margin: 0 0 10px; font-family: var(--sans); font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--gold); }
+  .pdf-download-box h2 { margin: 0 0 14px; font-family: var(--serif); font-size: 30px; line-height: 1.2; }
+  .pdf-download-box p { margin: 0; color: var(--muted); line-height: 1.7; }
+  .pdf-download-actions { display: grid; gap: 14px; }
+  .pdf-download-actions > .btn-pill { text-align: center; }
+  .notify-form { display: flex; gap: 8px; flex-wrap: wrap; }
+  .notify-form input { flex: 1; min-width: 180px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 8px; font-family: var(--sans); font-size: 15px; background: var(--panel); color: var(--text-1); }
+  .notify-form input:focus { outline: 2px solid var(--gold); outline-offset: 2px; }
+  .notify-note { margin: 0; min-height: 20px; font-family: var(--sans); font-size: 14px; }
 
   .pdf-content { padding: 32px 0 64px; }
-  .pdf-info { max-width: 720px; margin: 0 auto; font-family: var(--sans, system-ui, sans-serif); line-height: 1.7; color: var(--ink, #1a1a1a); }
-  .pdf-info h2 { font-family: var(--serif, Georgia, serif); font-size: 28px; margin: 48px 0 20px; }
+  .pdf-info { max-width: 760px; margin: 0 auto; font-family: var(--sans); line-height: 1.7; color: var(--ink); }
+  .pdf-info h2 { font-family: var(--serif); font-size: 28px; margin: 48px 0 20px; }
   .pdf-info p { margin: 0 0 20px; font-size: 16px; }
 
   .benefits-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin: 24px 0 32px; }
-  .benefit-card { padding: 24px; background: var(--cream, #ffffff); border: 1px solid var(--line, #e5e5e5); border-radius: 12px; }
-  .benefit-icon { font-size: 28px; margin: 0 0 12px; line-height: 1; }
-  .benefit-title { font-family: var(--serif, Georgia, serif); font-size: 18px; font-weight: 600; color: var(--ink, #1a1a1a); margin: 0 0 8px; }
-  .benefit-text { font-family: var(--sans, system-ui, sans-serif); font-size: 14px; line-height: 1.6; color: var(--muted, #666); margin: 0; }
+  .benefit-card { padding: 24px; background: var(--cream); border: 1px solid var(--line); border-radius: 12px; }
+  .benefit-icon { width: 34px; height: 34px; display: grid; place-items: center; margin: 0 0 12px; border: 1px solid var(--line); border-radius: 50%; font-size: 11px; font-weight: 700; letter-spacing: 1px; color: var(--gold); }
+  .benefit-title { font-family: var(--serif); font-size: 18px; font-weight: 600; margin: 0 0 8px; }
+  .benefit-text { font-size: 14px; line-height: 1.6; color: var(--muted); margin: 0; }
 
   .weeks-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin: 24px 0 32px; }
-  .week-card { padding: 20px; background: var(--cream, #ffffff); border: 1px solid var(--line, #e5e5e5); border-radius: 12px; }
-  .week-label { font-family: var(--sans, system-ui, sans-serif); font-size: 11px; letter-spacing: 2px; color: var(--gold, #111111); margin: 0 0 8px; font-weight: 700; }
-  .week-title { font-family: var(--serif, Georgia, serif); font-size: 20px; font-weight: 600; color: var(--ink, #1a1a1a); margin: 0 0 8px; }
-  .week-focus { font-family: var(--sans, system-ui, sans-serif); font-size: 13px; color: var(--muted, #666); margin: 0; }
+  .week-card { padding: 20px; background: var(--cream); border: 1px solid var(--line); border-radius: 12px; }
+  .week-label { margin: 0 0 8px; font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--gold); }
+  .week-title { font-family: var(--serif); font-size: 20px; font-weight: 600; margin: 0 0 8px; }
+  .week-focus { font-size: 13px; color: var(--muted); margin: 0; }
 
   .how-to { padding-left: 20px; }
   .how-to li { padding: 8px 0; font-size: 15px; }
 
-  .day-sample { padding: 24px; background: var(--cream, #ffffff); border-left: 3px solid var(--gold, #111111); border-radius: 0 12px 12px 0; margin: 24px 0; }
-  .day-title { font-family: var(--serif, Georgia, serif); font-size: 20px; font-weight: 600; color: var(--ink, #1a1a1a); margin: 0 0 12px; }
-  .day-sample ol { padding-left: 20px; margin: 0 0 16px; }
-  .day-sample ol li { padding: 4px 0; font-size: 14px; }
-  .day-sample p { font-size: 14px; color: var(--muted, #666); margin: 12px 0 0; }
+  .day-sample { padding: 24px; background: var(--cream); border-left: 3px solid var(--gold); border-radius: 0 12px 12px 0; margin: 24px 0; }
+  .day-title { font-family: var(--serif); font-size: 22px; font-weight: 600; margin: 0 0 14px; }
+  .day-sample-reason { color: var(--muted); }
+  .day-sample-practice { padding: 12px 0; border-top: 1px solid var(--line); font-size: 14px; }
+  .day-sample-practice:last-child { padding-bottom: 0; }
+
+  .pdf-evidence { margin-top: 48px; padding: 24px; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; }
+  .pdf-evidence h2 { margin-top: 0; }
+  .pdf-evidence p { margin-bottom: 0; }
+
+  .pdf-source-list { display: grid; gap: 16px; }
+  .pdf-source { display: grid; grid-template-columns: 36px 1fr; gap: 16px; padding: 20px; background: var(--cream); border: 1px solid var(--line); border-radius: 12px; }
+  .pdf-source > span { font-family: var(--serif); font-size: 20px; color: var(--gold); }
+  .pdf-source h3 { margin: 0 0 6px; font-family: var(--serif); font-size: 18px; line-height: 1.35; }
+  .pdf-source h3 a { color: inherit; }
+  .pdf-source p { margin: 0 0 8px; font-size: 14px; }
+  .pdf-source p:last-child { margin-bottom: 0; }
+  .source-citation { color: var(--muted); font-size: 12px !important; }
 
   .related-tools { margin: 48px 0; }
   .related-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
-  .related-card { padding: 20px; background: var(--panel); border: 1px solid var(--line, #e5e5e5); border-radius: 12px; text-decoration: none; transition: border-color 0.2s ease; }
-  .related-card:hover { border-color: var(--gold, #111111); }
-  .related-name { font-family: var(--sans, system-ui, sans-serif); font-size: 15px; font-weight: 600; color: #1a1a1a; margin: 0 0 6px; }
-  .related-desc { font-family: var(--sans, system-ui, sans-serif); font-size: 13px; color: #555555; margin: 0; }
+  .related-card { padding: 20px; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; text-decoration: none; transition: border-color 0.2s ease; }
+  .related-card:hover { border-color: var(--gold); }
+  .related-name { font-size: 15px; font-weight: 600; margin: 0 0 6px; }
+  .related-desc { font-size: 13px; color: var(--muted); margin: 0; }
 
-  .pdf-faq { padding: 64px 0; background: var(--cream, #ffffff); }
-  .pdf-faq h2 { font-family: var(--serif, Georgia, serif); font-size: 28px; text-align: center; margin: 0 0 32px; color: var(--ink, #1a1a1a); }
-  .pdf-faq details { max-width: 720px; margin: 0 auto 16px; background: var(--panel); border: 1px solid var(--line, #e5e5e5); border-radius: 12px; padding: 16px 20px; }
-  .pdf-faq summary { cursor: pointer; font-family: var(--sans, system-ui, sans-serif); font-size: 15px; font-weight: 600; color: #1a1a1a; list-style: none; }
+  .pdf-disclaimer { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+
+  .pdf-faq { padding: 64px 0; background: var(--cream); }
+  .pdf-faq h2 { font-family: var(--serif); font-size: 28px; text-align: center; margin: 0 0 32px; }
+  .pdf-faq details { max-width: 760px; margin: 0 auto 16px; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 16px 20px; }
+  .pdf-faq summary { cursor: pointer; font-size: 15px; font-weight: 600; list-style: none; }
   .pdf-faq summary::-webkit-details-marker { display: none; }
   .pdf-faq details[open] summary::before { content: "▾ "; color: var(--gold); }
   .pdf-faq details summary::before { content: "▸ "; color: var(--gold); }
-  .pdf-faq details p { margin: 12px 0 0; line-height: 1.6; color: var(--ink, #1a1a1a); }
+  .pdf-faq details p { margin: 12px 0 0; line-height: 1.6; }
 
   .pdf-cta-final { padding: 64px 0; text-align: center; }
-  .pdf-cta-final h2 { font-family: var(--serif, Georgia, serif); font-size: 36px; margin: 0 0 16px; color: var(--ink, #1a1a1a); }
-  .pdf-cta-final p { max-width: 540px; margin: 0 auto 32px; color: var(--muted, #666); font-size: 16px; }
+  .pdf-cta-final h2 { font-family: var(--serif); font-size: 36px; margin: 0 0 16px; }
+  .pdf-cta-final p { max-width: 560px; margin: 0 auto 28px; color: var(--muted); font-size: 16px; line-height: 1.7; }
+  .pdf-program-link { margin-top: 20px; font-size: 14px; }
 
   .btn-pill { display: inline-block; padding: 14px 32px; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 15px; cursor: pointer; border: none; }
   .btn-pill-cream { background: var(--text-1); color: #ffffff; }
   .btn-pill-cream:hover { background: var(--text-1); }
+  .btn-pill:disabled { cursor: wait; opacity: 0.7; }
+
+  @media (max-width: 760px) {
+    .pdf-head { padding-top: 56px; }
+    .pdf-download-box { grid-template-columns: 1fr; gap: 24px; padding: 26px; }
+    .pdf-source { grid-template-columns: 1fr; gap: 8px; }
+  }
 </style>

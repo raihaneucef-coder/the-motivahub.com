@@ -86,4 +86,4 @@ relatedArticles:
 
 <div data-i18n-html="article_regle-1-pourcent_p14"><blockquote><em>Small daily improvements are the key to staggering long-term results. — Robin Sharma</em></blockquote></div>
 
-<div data-i18n-html="article_regle-1-pourcent_p16"><strong>Start your 1% improvement today.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> gives you daily 1% improvements. Track your streak with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_regle-1-pourcent_p16"><strong>Choose one small improvement you can measure.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> can help you repeat and review it without assuming daily gains compound automatically. Track the action with our <a href="/tracker/">Habit Tracker</a>.</div>

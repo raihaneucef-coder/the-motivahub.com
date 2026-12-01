@@ -76,4 +76,4 @@ End with one concrete "thank you": "Thank you for making dinner tonight — it m
 
 <div data-i18n-html="article_habitude-5-min-relations_p13"><blockquote><em>The most important thing in communication is hearing what isn't said. — Peter Drucker</em></blockquote></div>
 
-<div data-i18n-html="article_habitude-5-min-relations_p15"><strong>Strengthen your relationships today.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> builds the habits that make you a better partner. Track your progress with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_habitude-5-min-relations_p15"><strong>Try one five-minute connection ritual.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> can help you plan and review the practice, but it is not relationship therapy. Note what helped with our <a href="/tracker/">Habit Tracker</a>.</div>

@@ -112,4 +112,4 @@ Reply. File. Put it away. Confirm. The key word is <em>completely</em>. Half-doi
 
 <div data-i18n-html="article_regle-2-min-productivite_p15"><blockquote><em>The 2-minute rule prevents small tasks from becoming big problems.</em></blockquote></div>
 
-<div data-i18n-html="article_regle-2-min-productivite_p17"><strong>Apply the 2-minute rule today.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> teaches you to handle small tasks efficiently. Track your habits with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_regle-2-min-productivite_p17"><strong>Use the two-minute rule as a starting cue.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> can help you test a smaller first step and review whether it makes starting easier. Track the attempt with our <a href="/tracker/">Habit Tracker</a>; it is not an efficiency guarantee.</div>

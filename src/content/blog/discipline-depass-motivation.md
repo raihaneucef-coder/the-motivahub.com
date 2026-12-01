@@ -92,4 +92,4 @@ One day of discipline does not change your life. But 365 days of discipline crea
 
 <hr />
 
-<div data-i18n-html="article_discipline-depass-motivation_p17"><strong>Build discipline today.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> gives you 30 days of daily discipline. Track your streak with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_discipline-depass-motivation_p17"><strong>Practise showing up without making it a moral test.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> can help you choose a small action, define its cue and review what fits. Use our <a href="/tracker/">Habit Tracker</a> to note obstacles and returns.</div>

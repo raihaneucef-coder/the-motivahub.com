@@ -90,4 +90,4 @@ Refrigerate the meals for the first three days — that is the official window f
 
 <div data-i18n-html="article_meal-prep-dimanche_p12"><blockquote><em>Failing to plan is planning to fail. — Alan Lakein</em></blockquote></div>
 
-<div data-i18n-html="article_meal-prep-dimanche_p14"><strong>Start meal prepping today.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> teaches you the habits of healthy eating. Track your progress with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_meal-prep-dimanche_p14"><strong>Prepare one simple session and follow food-safety guidance.</strong> Choose a realistic menu, note the time and friction, and use our <a href="/tracker/">Habit Tracker</a> to plan the next week. The workbook is not a nutrition plan.</div>

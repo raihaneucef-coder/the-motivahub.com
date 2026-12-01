@@ -15,6 +15,7 @@ interface Props {
   image?: string;
   noindex?: boolean;
   ogType?: string;
+  articleSection?: string;
   lang?: "en" | "fr" | "ar";
   schema?: any;
   // Optional canonical override (pagination page 1 points at /journal/).
@@ -28,7 +29,7 @@ interface Props {
   hideAlternates?: boolean;
 }
 
-const { title, description, image = "/images/youssef-raihane.jpg", noindex = false, ogType = "website", lang, schema, canonical: canonicalOverride, robots, hideAlternates = false } = Astro.props;
+const { title, description, image = "/images/youssef-raihane.jpg", noindex = false, ogType = "website", articleSection, lang, schema, canonical: canonicalOverride, robots, hideAlternates = false } = Astro.props;
 const currentLocale = getLangFromUrl(Astro.url);
 const canonical = canonicalOverride === null ? null : (canonicalOverride ?? Astro.url.href);
 // hreflang alternates must point at the real sibling page: map the journal
@@ -49,8 +50,8 @@ const frUrl = new URL(onFrPath ? Astro.url.pathname : frTwin, Astro.site ?? Astr
 const ogImage = new URL(image, Astro.site ?? Astro.url.origin).href;
 const isFr = lang === "fr" || (lang !== "ar" && Astro.url.pathname.startsWith("/fr") || Astro.url.searchParams.get("lang") === "fr");
 const htmlLang = lang || (Astro.url.pathname.startsWith("/ar") ? "ar" : Astro.url.pathname.startsWith("/fr") ? "fr" : "en");
-const ogLocale = lang === "ar" ? "ar_SA" : lang === "fr" ? "fr_FR" : "en_US";
-const ogLocaleAlt = lang === "ar" ? "en_US" : lang === "fr" ? "en_US" : "fr_FR";
+const ogLocale = lang === "ar" ? "ar_SA" : isFr ? "fr_FR" : "en_US";
+const ogLocaleAlt = lang === "ar" ? "en_US" : isFr ? "en_US" : "fr_FR";
 // Cache-busting version of the global stylesheet: the file is served with a
 // 1-year immutable header, so its URL must change whenever its content does.
 // Astro 7 bundles server code, so `import.meta.url` no longer points at src/;
@@ -59,18 +60,18 @@ const globalCssV = createHash("sha256")
   .update(readFileSync("public/styles/global.css"))
   .digest("hex")
   .slice(0, 10);
-// Consent Mode v2: all four signals default to denied on every page, set inline
-// before gtag.js initialises. The Google Privacy & messaging CMP then supplies
-// the real consent decision (see the googlefc consent-mode bridge in <head>).
+// Consent Mode v2 : les quatre signaux sont refusés par défaut avant tout
+// chargement de gtag.js. GA4 ne démarre qu'après un consentement analytics explicite.
+// Le wrapper gtag n'accepte que les commandes consent avant l'accord : les événements
+// déclenchés par le site ne sont donc pas mis en file puis rejoués après acceptation.
 const gaSnippet = GA_ID
-  ? `window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});`
+  ? `window.dataLayer=window.dataLayer||[];window.__mhAnalyticsGranted=false;window.gtag=function(){var a=Array.prototype.slice.call(arguments);if(a[0]==='consent'||window.__mhAnalyticsGranted===true){dataLayer.push(a);}};gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});`
   : "";
-// GA4: the pageview (gtag('js')/gtag('config')) is queued into dataLayer
-// immediately so every visit still counts with an accurate timestamp; only the
-// heavy gtag.js download+execution is deferred to idle after load, off the
-// mobile critical path (frees main thread -> lower TBT/LCP contention).
+// Le script GA4 et le page_view restent absents tant que analytics_storage n'est
+// pas accordé. L'évènement est émis par ConsentBanner après chaque décision,
+// y compris la restauration d'un choix enregistré au chargement suivant.
 const deferGa = GA_ID
-  ? `(function(){var done=false;function load(){if(done)return;done=true;var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=${GA_ID}";document.head.appendChild(s);}function schedule(){if("requestIdleCallback" in window){requestIdleCallback(load,{timeout:4000});}else{setTimeout(load,1500);}}if(document.readyState==='complete'){schedule();}else{window.addEventListener('load',schedule,{once:true});}function fire(){gtag('js',new Date());gtag('config','${GA_ID}');}(function wait(n){if(n>24||typeof window.__mhConsentSettled==="boolean"){fire();}else{setTimeout(function(){wait(n+1);},50);}})(0);})();`
+  ? `(function(){var done=false;function start(){if(done)return;done=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=${GA_ID}';document.head.appendChild(s);gtag('js',new Date());gtag('config','${GA_ID}');}window.addEventListener('mh-consent-change',function(e){var granted=!!(e.detail&&e.detail.analytics_storage==='granted');window.__mhAnalyticsGranted=granted;if(granted)start();});})();`
   : "";
 ---
 
@@ -94,13 +95,14 @@ const deferGa = GA_ID
     <meta property="og:type" content={ogType} />
     {canonical && <meta property="og:url" content={canonical} />}
     <meta property="og:image" content={ogImage} />
+    <meta property="og:image:alt" content={title} />
     <meta property="og:site_name" content="Motiva Hub" />
     <meta property="og:locale" content={ogLocale} />
     <meta property="og:locale:alternate" content={ogLocaleAlt} />
     {ogType === "article" && (
       <>
         <meta property="article:author" content="Youssef Raihane" />
-        <meta property="article:section" content="Self-Improvement" />
+        {articleSection && <meta property="article:section" content={articleSection} />}
       </>
     )}
     {!hideAlternates && (
@@ -125,8 +127,8 @@ const deferGa = GA_ID
     <script is:inline>
       // F-09: make GA4 / Consent Mode honour the Google Privacy & messaging (CMP)
       // decision for all four signals, using the documented googlefc API only.
-      // The ad tag is already loaded (idle), so this callback only carries the
-      // consent verdict;          Consent values are propagated to Consent Mode.
+      // This callback only carries the consent verdict; GA4 itself is loaded
+      // later, only after an explicit analytics grant.
       window.googlefc = window.googlefc || {};
       window.googlefc.callbackQueue = window.googlefc.callbackQueue || [];
       // F-12: the certified Google CMP verdict is routed through the banner
@@ -165,7 +167,6 @@ const deferGa = GA_ID
     </script>
     <link rel="preload" href="/fonts/fraunces-normal-latin-63f165.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/inter-normal-latin-1ab1ad.woff2" as="font" type="font/woff2" crossorigin />
-    {GA_ID && <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin />}
 
     <link rel="stylesheet" href={`/styles/global.css?v=${globalCssV}`} />
     <slot name="head" />
@@ -180,7 +181,9 @@ const deferGa = GA_ID
           "logo": { "@type": "ImageObject", "url": "https://the-motivahub.com/logo.jpg" },
           "founder": { "@type": "Person", "@id": "https://the-motivahub.com/author/youssef-raihane/#person", "name": "Youssef Raihane", "url": "https://the-motivahub.com/author/youssef-raihane/" },
           "sameAs": [
-            "https://www.instagram.com/motivahub/"
+            "https://www.instagram.com/motivahub/",
+            "https://x.com/themotivahub",
+            "https://www.youtube.com/@motivahub"
           ]
         },
         {
@@ -379,26 +382,14 @@ const coreDict = {"en":{"newsletterEmailRequired":"Please enter your email addre
       })();
     </script>
     <script is:inline>
-      (function(){
-        try{
-          var US_TAGS = ["US","CA","PR"];
-          fetch("/api/geo").then(function(r){return r.json();}).then(function(d){
-            if(!d || US_TAGS.indexOf(d.country) === -1) return;
-            document.querySelectorAll('a[href*="amazon."]').forEach(function(a){
-              a.href = a.href
-                .replace("amazon.fr/dp", "amazon.com/dp")
-                .replace(/([?&])tag=[^&]*/, "$1tag=motivahub21-20");
-            });
-          }).catch(function(){});
-        }catch(e){}
-      })();
-    </script>
-    <script is:inline>
       window.trackAffiliateClick = function(bookId, bookTitle){
         var payload = {event:"book_affiliate_click", bookId: bookId, bookTitle: bookTitle, timestamp: new Date().toISOString()};
         try{console.debug("[book_affiliate_click]", payload);}catch(e){}
-        if (typeof window.gtag === "function") try{window.gtag("event","book_affiliate_click",{book_id:bookId, book_title:bookTitle});}catch(e){}
-        if (Array.isArray(window.dataLayer)) try{window.dataLayer.push(payload);}catch(e){}
+        // Le wrapper gtag ignore les événements avant acceptation. Ne pas écrire
+        // directement dataLayer : cela créerait une file rejouée après l'accord.
+        if (window.__mhAnalyticsGranted === true && typeof window.gtag === "function") {
+          try{window.gtag("event","book_affiliate_click",{book_id:bookId, book_title:bookTitle});}catch(e){}
+        }
       };
     </script>
 

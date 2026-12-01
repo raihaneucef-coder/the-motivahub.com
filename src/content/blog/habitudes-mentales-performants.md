@@ -119,4 +119,4 @@ relatedArticles:
 
 <div data-i18n-html="article_habitudes-mentales-performants_p30">High performance is not about what you do when people are watching. It is about what you do when no one is.</div>
 
-<div data-i18n-html="article_habitudes-mentales-performants_p32"><strong>Build the mental habits that matter.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> gives you 30 daily challenges to build these habits. Use our <a href="/tracker/">Habit Tracker</a> to stay consistent.</div>
+<div data-i18n-html="article_habitudes-mentales-performants_p32"><strong>Choose one mental habit, not thirty.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> can help you attach it to a cue, make the action small and review what fits. Use our <a href="/tracker/">Habit Tracker</a> to record observations.</div>

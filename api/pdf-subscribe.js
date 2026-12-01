@@ -14,9 +14,15 @@
  *                                  notified via RESEND while the domain is unverified
  */
 import { Resend } from 'resend';
-import { PDF_CATALOG, TEMPLATES, fill } from '../src/data/welcomeEmails.js';
+import { PDF_CATALOG, fill, getTemplate } from '../src/data/welcomeEmails.js';
 
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+function escapeHtml(value) {
+  return String(value).replace(/[&<>"']/g, (character) => ({
+    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
+  })[character]);
+}
 
 function ok(res, payload = {}) {
   res.status(200).json({ ok: true, ...payload });
@@ -47,6 +53,8 @@ export default async function handler(req, res) {
   if (!email || !EMAIL_REGEX.test(email)) return fail(res, 400, 'Please enter a valid email.');
   const pdf = PDF_CATALOG[source];
   if (!pdf) return fail(res, 400, 'Unknown guide source.');
+  const welcomeTemplate = getTemplate(source, 'day0');
+  if (!welcomeTemplate) return fail(res, 500, 'Welcome template unavailable.');
 
   const RESEND_KEY = process.env.RESEND_API_KEY;
   const RESEND_AUDIENCE = process.env.RESEND_AUDIENCE_ID_PDF;
@@ -85,7 +93,7 @@ export default async function handler(req, res) {
       from: 'Motiva Hub <onboarding@resend.dev>',
       to: OWNER_EMAIL,
       subject: `🔔 New PDF subscriber — ${source}`,
-      html: `<p><strong>${email}</strong>${name ? ` (${name})` : ''} signed up for <strong>${pdf.title}</strong>.</p><p>Source: <code>${source}</code> · Time: ${new Date().toISOString()}</p><p>Direct link: <a href="${pdf.url}">${pdf.url}</a></p>`,
+      html: `<p><strong>${escapeHtml(email)}</strong>${name ? ` (${escapeHtml(name)})` : ''} signed up for <strong>${escapeHtml(pdf.title)}</strong>.</p><p>Source: <code>${escapeHtml(source)}</code> · Time: ${new Date().toISOString()}</p><p>Direct link: <a href="${escapeHtml(pdf.url)}">${escapeHtml(pdf.url)}</a></p>`,
     });
   } catch (err) {
     console.warn('[pdf-subscribe] owner notify failed:', err.message);
@@ -98,8 +106,8 @@ export default async function handler(req, res) {
     const eRes = await resend.emails.send({
       from: RESEND_FROM,
       to: email,
-      subject: TEMPLATES.day0.subject(pdf),
-      html: fill(TEMPLATES.day0.html(), { firstName: name, pdf }),
+      subject: welcomeTemplate.subject(pdf),
+      html: fill(welcomeTemplate.html(), { firstName: name, pdf }),
       headers: { 'X-Entity-Ref-ID': `${source}-${Date.now()}` },
     });
     if (eRes.error) throw new Error(eRes.error.message || 'email send failed');

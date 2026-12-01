@@ -80,4 +80,4 @@ Every time you say no, you are <a href="/journal/quiet-power-of-doing-less/">say
 
 <div data-i18n-html="article_art-dire-non_p14"><blockquote><em>The difference between successful people and really successful people is that really successful people say no to almost everything. — attributed to Warren Buffett</em></blockquote></div>
 
-<div data-i18n-html="article_art-dire-non_p16"><strong>Master the art of no.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> teaches you to protect your time. Track your boundaries with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_art-dire-non_p16"><strong>Prepare one respectful no.</strong> Decide what you are protecting and what you can offer instead. Our <a href="/30-days-discipline/">30 Days of Discipline</a> can help you test the boundary as a repeatable practice; note when it helps with our <a href="/tracker/">Habit Tracker</a>.</div>

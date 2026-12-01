@@ -118,4 +118,4 @@ Once the small discomfort becomes easy, increase it. 30 seconds becomes 1 minute
 
 <div data-i18n-html="article_inconfort-volontaire_p25"><blockquote><em>The more you voluntarily embrace discomfort, the less pain life can throw at you that will actually hurt.</em></blockquote></div>
 
-<div data-i18n-html="article_inconfort-volontaire_p27"><strong>Choose discomfort today.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> gives you 30 daily challenges to build your comfort with discomfort. Track your courage with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_inconfort-volontaire_p27"><strong>Choose a safe challenge with a clear stop rule.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> can help you plan a small, voluntary experiment and review it without treating discomfort as proof of toughness. Track what you learn with our <a href="/tracker/">Habit Tracker</a>.</div>

@@ -77,4 +77,4 @@ Routine can quietly dull creativity and happiness once nothing is left to notice
 
 <div data-i18n-html="article_voyage-sante-mentale_p12"><blockquote><em>Travel makes one modest. You see what a tiny place you occupy in the world. — Gustave Flaubert</em></blockquote></div>
 
-<div data-i18n-html="article_voyage-sante-mentale_p14"><strong>Travel for your mental health.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> builds the habits that support mental wellness. Track your progress with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_voyage-sante-mentale_p14"><strong>Plan for rest and support, not a cure.</strong> Choose a pace and boundaries that fit your health, and seek professional advice when needed. Use our <a href="/tracker/">Habit Tracker</a> to organise preparation; travel is not therapy.</div>

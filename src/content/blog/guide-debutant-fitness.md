@@ -104,4 +104,4 @@ relatedArticles:
 
 <div data-i18n-html="article_guide-debutant-fitness_p16"><blockquote><em>The secret of getting ahead is getting started. — often attributed to Mark Twain</em></blockquote></div>
 
-<div data-i18n-html="article_guide-debutant-fitness_p18"><strong>Start your fitness habit today.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> gives you the daily structure. Track your streak with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_guide-debutant-fitness_p18"><strong>Start with an appropriate movement and dose.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> can help you track the routine and adjust it, but it is not an exercise prescription. Record what feels manageable with our <a href="/tracker/">Habit Tracker</a>.</div>

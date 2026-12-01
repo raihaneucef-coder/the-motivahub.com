@@ -90,4 +90,4 @@ Every time you follow your system, remind yourself: "I am doing this because [de
 
 <div data-i18n-html="article_pourquoi-profond-objectifs_p17"><blockquote><em>He who has a why to live can bear almost any how. — Friedrich Nietzsche</em></blockquote></div>
 
-<div data-i18n-html="article_pourquoi-profond-objectifs_p19"><strong>Find your deep why.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> helps you discover your purpose. Track your progress with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_pourquoi-profond-objectifs_p19"><strong>Write your why in your own words.</strong> Choose one action that would express it this week and review what happened. Use our <a href="/tracker/">Habit Tracker</a> to record the action; a workbook cannot discover your purpose for you.</div>

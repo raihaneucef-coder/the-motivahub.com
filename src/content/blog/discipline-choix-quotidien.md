@@ -113,4 +113,4 @@ relatedArticles:
 
 <div data-i18n-html="article_discipline-choix-quotidien_p34"><blockquote><em>Discipline is choosing between what you want now and what you want most.</em></blockquote></div>
 
-<div data-i18n-html="article_discipline-choix-quotidien_p36"><strong>Choose discipline today.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> gives you 30 daily choices to practice. Track your choices with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_discipline-choix-quotidien_p36"><strong>Make one values-based choice today.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> can help you turn it into a repeatable experiment and review the result. Track the choice with our <a href="/tracker/">Habit Tracker</a>.</div>

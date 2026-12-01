@@ -8,7 +8,7 @@ export default defineConfig({
   workers: 1,
   reporter: 'list',
   use: {
-    baseURL: 'https://the-motivahub.com',
+    baseURL: process.env.PLAYWRIGHT_BASE_URL || 'https://the-motivahub.com',
     trace: 'on-first-retry',
   },
   projects: [

@@ -90,4 +90,4 @@ You do not need to feel confident to act confidently. <a href="/journal/confiden
 
 <div data-i18n-html="article_syndrome-imposteur_p18"><blockquote><em>I have written 11 books, but each time I think, "Uh oh, they're going to find out now. I've run a game on everybody." — Maya Angelou</em></blockquote></div>
 
-<div data-i18n-html="article_syndrome-imposteur_p20"><strong>Overcome imposter syndrome today.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> helps you build evidence of your capability. Track your progress with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_syndrome-imposteur_p20"><strong>Keep a factual evidence log and talk to a trusted peer.</strong> Record completed work, feedback and what you learned. Our <a href="/tracker/">Habit Tracker</a> can organise the evidence; it is not therapy or proof of your worth.</div>

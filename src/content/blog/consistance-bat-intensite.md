@@ -79,4 +79,4 @@ Showing up on days you do not feel like it is the training itself. The transfer 
 
 <div data-i18n-html="article_consistance-bat-intensite_p14"><blockquote><em>It does not matter how slow you go, as long as you do not stop. — often attributed to Confucius</em></blockquote></div>
 
-<div data-i18n-html="article_consistance-bat-intensite_p16"><strong>Be consistent today.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> gives you 30 days of daily practice. Track your streak with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_consistance-bat-intensite_p16"><strong>Measure repetition, not perfection.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> gives you 30 days to observe one practice and review the pattern. A missed day is information; use our <a href="/tracker/">Habit Tracker</a> to record it without punishment.</div>

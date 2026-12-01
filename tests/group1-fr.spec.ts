@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 
 const articles = [
-  { slug: '2-minute-rule-system', frTitle: 'La Règle des 2 Minutes' },
+  { slug: '2-minute-rule-system', frTitle: 'La règle des 2 minutes' },
   { slug: '5-minute-morning-habit', frTitle: 'Habitude Matinale' },
   { slug: 'arreter-auto-sabotage', frTitle: 'Auto-Sabotage' },
   { slug: 'attention-as-asset', frTitle: 'Attention comme Actif' },

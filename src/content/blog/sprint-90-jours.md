@@ -124,6 +124,6 @@ Five written questions:
 
 <div data-i18n-html="article_sprint-90-jours_p16"><blockquote><em>The secret to getting ahead is getting started. The secret to getting started is breaking your complex, overwhelming tasks into small manageable tasks, and starting on the first one. — a line commonly attributed to Mark Twain</em></blockquote></div>
 
-<div data-i18n-html="article_sprint-90-jours_p18"><strong>Start your 90-day sprint today.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> is your first month of the sprint. Track your progress with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_sprint-90-jours_p18"><strong>Use the first month as a review cycle.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> can help you test one routine and decide what to carry into the next 60 days. Track your observations with our <a href="/tracker/">Habit Tracker</a>.</div>
 
 <div data-i18n-html="article_sprint-90-jours_p42"><strong>Related reads on Motiva Hub:</strong> <a href="/journal/process-vs-outcome/">Process Goals vs Outcome Goals</a> · <a href="/journal/identity-based-habits-90-day-test/">Identity-Based Habits: The 90-Day Test</a> · <a href="/journal/one-target-at-a-time/">One Target at a Time</a></div>

@@ -79,4 +79,4 @@ Reading a physical book before bed signals your brain to produce melatonin. Scre
 
 <div data-i18n-html="article_lire-divertissement_p12"><blockquote><em>A reader lives a thousand lives before he dies. The man who never reads lives only one. — George R.R. Martin</em></blockquote></div>
 
-<div data-i18n-html="article_lire-divertissement_p14"><strong>Start reading today.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> includes daily reading goals. Track your progress with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_lire-divertissement_p14"><strong>Choose one book and one realistic reading cue.</strong> A few pages after a stable routine can be enough to test. Record the sessions with our <a href="/tracker/">Habit Tracker</a>; there is no daily quota to hit.</div>

@@ -54,8 +54,6 @@ relatedArticles:
 
 <div data-i18n-html="article_focus-on-yourself-stay-silent-shi-heng-yi_p3"><blockquote><em>Source of inspiration: <a href="https://www.youtube.com/watch?v=teJ_rMsFJn0">Shi Heng Yi — Focus on Yourself and Stay Silent (YouTube)</a></em></blockquote></div>
 
-<div data-i18n-html="article_focus-on-yourself-stay-silent-shi-heng-yi_p1"><blockquote><strong>Affiliate Disclosure</strong>: This article contains Amazon affiliate links. If you purchase through these links, I earn a small commission at no extra cost to you. I only recommend products I personally use or have tested. The price is always the same for you.</blockquote></div>
-
 <div data-i18n-html="article_focus-on-yourself-stay-silent-shi-heng-yi_p4">In a world full of noise, opinions and constant comparison, the most powerful move you can make is simple: <strong>focus on yourself and stay silent.</strong></div>
 
 <div data-i18n-html="article_focus-on-yourself-stay-silent-shi-heng-yi_p5">This is not escape. It is strategy. Master Shi Heng Yi, one of the most respected Shaolin teachers alive, keeps saying the same thing: real strength does not come from noise, attention or outside approval — it comes from within.</div>
@@ -87,11 +85,6 @@ relatedArticles:
 <div data-i18n-html="article_focus-on-yourself-stay-silent-shi-heng-yi_p18">Shi Heng Yi cuts it short: <strong>strength comes from inside, not from the gaze of others.</strong> When you stay silent, you stop feeding the need to be seen. You build a force that depends on nobody.</div>
 
 <div data-i18n-html="article_focus-on-yourself-stay-silent-shi-heng-yi_p19">Ask yourself: which decision have you been postponing because you fear judgement? Take it this week — in silence. Do not announce it. Do it. Silence protects the seed before it becomes a tree.</div>
-
-<div data-i18n-html="article_focus-on-yourself-stay-silent-shi-heng-yi_p20"><div style="text-align:center;margin:2.5rem 0;padding:1.5rem;border-radius:12px;background:var(--bg-deep);">
-<p><strong>Go deeper into the Shaolin path</strong></p>
-<p><a href="https://www.amazon.fr/dp/1529149755?tag=motivahub-21&utm_source=motivahub&utm_medium=journal&utm_campaign=shi-heng-yi" target="_blank" rel="nofollow sponsored noopener" style="font-weight:bold;">Discover the Shaolin teachings on Amazon</a></p>
-</div></div>
 
 <div data-i18n-html="article_focus-on-yourself-stay-silent-shi-heng-yi_p21"><h2>4. Do the hard things — in silence</h2></div>
 

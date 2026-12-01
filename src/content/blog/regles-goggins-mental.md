@@ -4,7 +4,7 @@ seoTitle: "David Goggins Rules: 5 Codes of an Unbreakable Mind"
 description: "David Goggins rules, explained: the 40% Rule, Take Souls, Cookie Jar, Accountability Mirror and Callous Mind — with a how-to and a 7-day starter protocol."
 titleFr: "Règles de David Goggins : Les 5 Codes derrière son Esprit Inébranlable"
 seoTitleFr: "Règles de David Goggins : les 5 codes"
-descriptionFr: "Les règles de David Goggins expliquées : Règle des 40 %, Take Souls, Boîte à Cookies, Miroir de Responsabilité — avec un protocole de 7 jours."
+descriptionFr: "Les règles de David Goggins expliquées : Règle des 40 %, Take Souls, Boîte à Cookies, Miroir de Responsabilité, Callosifier l'Esprit — avec un protocole de 7 jours."
 pubDate: 2026-08-24
 updatedDate: 2026-09-25
 readTime: "7 MIN"
@@ -22,20 +22,20 @@ keywords:
   - "goggins mindset strategies"
 tags:
   - "discipline"
-wordCount: 832
+wordCount: 908
 bookSlug: "cant-hurt-me"
 faq:
   - q: "What are David Goggins' 5 rules?"
-    a: "The 5 core rules: (1) The 40% Rule — when your mind says you're done, you're only at 40%; (2) Take Souls — outwork everyone so quietly your effort raises others' standards; (3) The Cookie Jar — store past victories and cite them when doubt hits; (4) The Accountability Mirror — face your honest weaknesses daily; (5) Callous Your Mind — do one uncomfortable thing every day."
+    a: "The 5 core rules: (1) The 40% Rule — when your mind says you're done, you're only at 40%; (2) Take Souls — outwork everyone so quietly your effort raises others' standards; (3) The Cookie Jar — store past victories and cite them when doubt hits; (4) The Accountability Mirror — face your honest weaknesses daily; (5) Callous Your Mind — Goggins' practice of facing discomfort regularly (his framing, not a measured protocol)."
   - q: "How do you apply the 40% rule in everyday life?"
-    a: "When your mind says 'I'm done' or 'I can't focus anymore,' set a timer for 10 more minutes and keep going. This works for exercise, work tasks, and difficult conversations. You're training the gap between perceived and actual limits."
+    a: "When your mind says 'I'm done' or 'I can't focus anymore,' push about 10% past that point — for example, 10 more minutes on a hard task. This works for exercise, work tasks, and difficult conversations. You're training the gap between perceived and actual limits. The 40% figure is Goggins' own estimate from Can't Hurt Me, not a measured physiological limit."
   - q: "What is the accountability mirror method?"
     a: "Each morning, look at yourself in the mirror and write sticky notes with your honest weaknesses and the specific actions needed to fix them. No sugar-coating. It builds radical self-honesty, which Goggins calls the foundation of mental toughness."
 faqFr:
   - q: "Quelles sont les 5 règles de David Goggins ?"
-    a: "Les 5 règles centrales : (1) La Règle des 40 % — quand votre esprit dit « c'est fini », vous n'êtes qu'à 40 % ; (2) Take Souls — surclasser tout le monde en silence, jusqu'à ce que l'effort devienne contagieux ; (3) La Boîte à Cookies — stocker les victoires passées pour les jours de doute ; (4) Le Miroir de Responsabilité — faire face à ses faiblesses chaque jour ; (5) Callosifier l'Esprit — faire une chose inconfortable chaque jour."
+    a: "Les 5 règles centrales : (1) La Règle des 40 % — quand votre esprit dit « c'est fini », vous n'êtes qu'à 40 % ; (2) Take Souls — surclasser tout le monde en silence, jusqu'à ce que l'effort devienne contagieux ; (3) La Boîte à Cookies — stocker les victoires passées pour les jours de doute ; (4) Le Miroir de Responsabilité — faire face à ses faiblesses chaque jour ; (5) Callosifier l'Esprit — la pratique de Goggins d'affronter l'inconfort régulièrement (sa formulation, pas un protocole mesuré)."
   - q: "Comment appliquer la règle des 40 % dans la vie quotidienne ?"
-    a: "Quand votre esprit dit « j'en peux plus » ou « je n'arrive plus à me concentrer », mettez un minuteur pour 10 minutes de plus et continuez. Cela fonctionne pour l'exercice, le travail et les conversations difficiles."
+    a: "Quand votre esprit dit « j'en peux plus » ou « je n'arrive plus à me concentrier », poussez d'environ 10 % au-delà de ce point — par exemple 10 minutes de plus sur une tâche difficile. Cela fonctionne pour l'exercice, le travail et les conversations difficiles. Le chiffre de 40 % est l'estimation personnelle de Goggins dans Can't Hurt Me, pas une limite physiologique mesurée."
   - q: "Qu'est-ce que la méthode du miroir de responsabilité ?"
     a: "Chaque matin, regardez-vous dans le miroir et écrivez sur des post-its vos faiblesses honnêtes et les actions spécifiques pour les corriger. Sans édulcoration. Cela construit l'honnêteté radicale envers soi-même."
 
@@ -72,7 +72,7 @@ relatedArticles:
 
 <div data-i18n-html="article_regles-goggins-mental_p6">When your mind tells you that you are done — that you cannot take another step, another rep, another minute — you are only at 40% of your capacity.</div>
 
-<div data-i18n-html="article_regles-goggins-mental_p7">Your brain has a governor. It shuts you down early to protect you from discomfort. But that discomfort is not danger — it is growth.</div>
+<div data-i18n-html="article_regles-goggins-mental_p7">Goggins describes a brain “governor” that eases you off before absolute failure — an idea adjacent to Noakes' central governor model of fatigue. Discomfort is not always danger, but neither is every discomfort automatically “growth.”</div>
 
 <div data-i18n-html="article_regles-goggins-mental_p8"><strong>How to apply it:</strong> The next time you want to quit, tell yourself: "I am only at 40%." Goggins' prescription is to push roughly 10% past that point. He claims you'll be surprised what your body and mind can handle — his rule of thumb from his own experience, not a measured result. The rule deserves its own 30-day experiment — <a href="/journal/regle-40-pourcent/">see what happened when I tested it</a>.</div>
 
@@ -111,15 +111,15 @@ relatedArticles:
 
 <div data-i18n-html="article_regles-goggins-mental_p23"><h2>Rule 5: The Callus Mind</h2></div>
 
-<div data-i18n-html="article_regles-goggins-mental_p24">A callus forms on your hand when you repeated friction. The same thing happens in your mind. When you repeatedly expose yourself to discomfort, your mind hardens.</div>
+<div data-i18n-html="article_regles-goggins-mental_p24">Goggins uses a callus as a metaphor: skin thickens under repeated friction, and he argues the mind works the same way when you repeatedly face discomfort. This is an analogy from <em>Can't Hurt Me</em>, not a measured neurological mechanism.</div>
 
 <div data-i18n-html="article_regles-goggins-mental_p25">- Take cold showers daily
 - Do the thing you are afraid of
 - Embrace the suck</div>
 
-<div data-i18n-html="article_regles-goggins-mental_p26">Over time, what once felt unbearable becomes routine. Your mind develops calluses. And a mind with calluses is unbreakable.</div>
+<div data-i18n-html="article_regles-goggins-mental_p26">Over time, what once felt unbearable can become routine — habituation is real. Goggins frames this as the mind growing “calluses.” The metaphor is motivational; “unbreakable” is his language, not a clinical claim.</div>
 
-<div data-i18n-html="article_regles-goggins-mental_p27"><strong>How to apply it:</strong> Do one uncomfortable thing every day. Start small. Cold shower for 30 seconds. Talk to a stranger. Wake up 15 minutes earlier. The calluses will form.</div>
+<div data-i18n-html="article_regles-goggins-mental_p27"><strong>How to apply it:</strong> Goggins suggests doing one uncomfortable thing most days — start small (30 seconds of cold water, a hard conversation, an earlier wake-up). There is no proven daily dose; treat it as a personal practice to test, not a medical prescription.</div>
 
 <div data-i18n-html="article_regles-goggins-mental_p35"><h2>The 7-Day Goggins Starter Protocol</h2></div>
 
@@ -129,7 +129,7 @@ relatedArticles:
 <li><strong>Day 1 — Callous:</strong> end your shower with 30 seconds of cold water</li>
 <li><strong>Day 2 — Mirror:</strong> write one honest sticky note and put it where you'll see it tomorrow</li>
 <li><strong>Day 3 — Cookie Jar:</strong> list your 10 hardest wins. Keep it in your notes app</li>
-<li><strong>Day 4 — 40%:</strong> at the moment you stop, set a timer for 10% more and finish it</li>
+<li><strong>Day 4 — 40%:</strong> at the moment you'd stop, push about 10% further — for example 10 more minutes</li>
 <li><strong>Day 5 — Take Souls:</strong> do your work one rep better than yesterday, tell no one</li>
 <li><strong>Day 6 — Cookie Jar under fire:</strong> when doubt hits today, open the list and cite evidence</li>
 <li><strong>Day 7 — Full callous:</strong> cold water, one hard conversation, one thing you've been avoiding</li>
@@ -145,4 +145,4 @@ relatedArticles:
 
 <div data-i18n-html="article_regles-goggins-mental_p31"><blockquote><em>Who's gonna carry the boats? — David Goggins</em></blockquote></div>
 
-<div data-i18n-html="article_regles-goggins-mental_p33"><strong>Forge your mental toughness.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> is your callus-building program. Track your daily wins with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_regles-goggins-mental_p33"><strong>Test consistency without punishment.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> offers adaptable practices for challenge, recovery and honest review. Track what helps with our <a href="/tracker/">Habit Tracker</a>.</div>

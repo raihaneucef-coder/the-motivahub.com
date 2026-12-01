@@ -127,4 +127,4 @@ relatedArticles:
 
 <div data-i18n-html="article_secret-reussite_p36"><blockquote><em>Success is not a single act. It is a thousand small acts, repeated until they become who you are.</em></blockquote></div>
 
-<div data-i18n-html="article_secret-reussite_p38"><strong>Become consistently great.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> builds the muscle of daily action. Track your streak with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_secret-reussite_p38"><strong>Test one repeatable action.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> helps you notice cues, reduce friction and review what fits. Track observations rather than a perfect streak with our <a href="/tracker/">Habit Tracker</a>.</div>

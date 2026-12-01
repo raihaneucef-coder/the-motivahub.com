@@ -53,7 +53,7 @@ const articleSchema = {
   "description": description,
   "wordCount": wordCount,
   "inLanguage": "fr",
-  "author": { "@id": "https://the-motivahub.com/fr/author/youssef-raihane/#person" },
+  "author": { "@id": "https://the-motivahub.com/author/youssef-raihane/#person" },
   "publisher": { "@id": "https://the-motivahub.com/#organization" },
   "datePublished": "2026-09-01",
   "dateModified": "2026-09-25",
@@ -63,7 +63,7 @@ const articleSchema = {
 };
 ---
 
-<Layout title={title} description={description} image="/images/blog/atomic-habits-revue-complete-3.jpg" ogType="article">
+<Layout title={title} description={description} image="/images/blog/atomic-habits-revue-complete-3.jpg" ogType="article" articleSection={topic}>
   <script type="application/ld+json" set:html={JSON.stringify(articleSchema)}></script>
   <script type="application/ld+json" set:html={JSON.stringify(faqSchema)}></script>
 

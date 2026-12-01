@@ -88,4 +88,4 @@ relatedArticles:
 
 <div data-i18n-html="article_histoire-concierge-millionnaire_p13"><blockquote><em>Wealth consists not in having great possessions, but in having few wants. — Epictetus</em></blockquote></div>
 
-<div data-i18n-html="article_histoire-concierge-millionnaire_p15"><strong>Build your wealth with discipline.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> teaches you the habits of financial success. Track your progress with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_histoire-concierge-millionnaire_p15"><strong>Turn one lesson into a repeatable money habit.</strong> Choose a realistic review, saving or spending action and track what happens. The workbook does not promise wealth or returns.</div>

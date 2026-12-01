@@ -81,4 +81,4 @@ Use it on purpose — to keep a long-distance friendship alive, to research a to
 
 <div data-i18n-html="article_reseaux-sociaux-divertissement_p14"><blockquote><em><a href="/journal/comparison-trap/">Comparison is the thief of joy</a>. — often attributed to Theodore Roosevelt</em></blockquote></div>
 
-<div data-i18n-html="article_reseaux-sociaux-divertissement_p16"><strong>Use social media wisely today.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> builds the habits that protect your attention. Track your screen time with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_reseaux-sociaux-divertissement_p16"><strong>Set one attention boundary and one replacement.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> can help you test the pair and review what is realistic. Track screen time and the alternative with our <a href="/tracker/">Habit Tracker</a>.</div>

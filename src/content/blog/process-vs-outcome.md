@@ -133,6 +133,6 @@ Process goals are repeatable. You can do them every day, regardless of external 
 
 <div data-i18n-html="article_process-vs-outcome_p17"><blockquote><em>The goal is not to be better than the other person, but to be better than your previous self. — Karl Lagerfeld</em></blockquote></div>
 
-<div data-i18n-html="article_process-vs-outcome_p19"><strong>Focus on the process.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> gives you a daily process to follow. Track your consistency with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_process-vs-outcome_p19"><strong>Define one process measure you can control.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> can help you repeat the action and review it weekly. Track the input with our <a href="/tracker/">Habit Tracker</a>; the outcome remains uncertain.</div>
 
 <div data-i18n-html="article_process-vs-outcome_p39"><strong>Related reads on Motiva Hub:</strong> <a href="/journal/sprint-90-jours/">The 90-Day Sprint</a> · <a href="/journal/identity-based-habits-90-day-test/">Identity-Based Habits: The 90-Day Test</a> · <a href="/journal/goals-are-a-compass-not-a-cage/">Goals Are a Compass, Not a Cage</a></div>

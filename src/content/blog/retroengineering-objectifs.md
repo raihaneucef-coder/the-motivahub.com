@@ -105,4 +105,4 @@ When you know exactly what you need to do each day, you cannot hide from the wor
 
 <div data-i18n-html="article_retroengineering-objectifs_p22"><blockquote><em>The goal is not to see the entire staircase. Just take the first step. — often attributed to Martin Luther King Jr.</em></blockquote></div>
 
-<div data-i18n-html="article_retroengineering-objectifs_p24"><strong>Reverse engineer your goal today.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> gives you daily steps to practice. Track your progress with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_retroengineering-objectifs_p24"><strong>Work backward from one milestone.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> can help you identify a repeatable next action and review progress. Track the step with our <a href="/tracker/">Habit Tracker</a> rather than treating the plan as a guarantee.</div>

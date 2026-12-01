@@ -91,4 +91,4 @@ Every month, re-read your entries in one sitting. You will see three things invi
 
 <hr />
 
-<div data-i18n-html="article_journal-croissance_p17"><strong>Start journaling today.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> gives you 30 journal prompts. Track your writing streak with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_journal-croissance_p17"><strong>Use one prompt, not thirty.</strong> Write for five minutes about what happened, what mattered and what you want to try next. Our <a href="/tracker/">Habit Tracker</a> can keep the reflection visible.</div>

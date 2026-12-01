@@ -34,14 +34,6 @@ const secondaryCtaHref = getLocalePath(secondaryCta.href, locale);
   <img class="hero-full" src="/images/hero-static-pc.webp" alt="" width="1920" height="1080" decoding="async" fetchpriority="low" loading="lazy" aria-hidden="true">
   <div class="hero-portrait-overlay"></div>
 
-  <!-- The portrait hero is image-only: .hero-content (eyebrow, title, CTA row)
-       is display:none, so the <h1> inside it was never exposed to crawlers or
-       assistive tech. This sr-only copy keeps exactly one real H1 on the page
-       without changing the visual composition. -->
-  <h1 class="sr-only" data-i18n-html="heroTitle">
-    <Fragment set:html={title} />
-  </h1>
-
   <div class="container">
     <div class="hero-content">
       <!-- Phase 1 G4: eyebrow moved above the title (conventional editorial
@@ -51,9 +43,9 @@ const secondaryCtaHref = getLocalePath(secondaryCta.href, locale);
         <span data-i18n="heroKicker">{kicker}</span>
       </span>
 
-      <p class="hero-title" data-i18n-html="heroTitle">
+      <h1 class="hero-title" data-i18n-html="heroTitle">
         <Fragment set:html={title} />
-      </p>
+      </h1>
 
       <p class="hero-subtitle" data-i18n="heroSubtitle">{subtitle}</p>
 
@@ -66,13 +58,13 @@ const secondaryCtaHref = getLocalePath(secondaryCta.href, locale);
 
       <p class="hero-line">
         {meta && meta.map((m, i) => (
-          <Fragment>
-            {i > 0 && <span class="hero-line-sep">&middot;</span>}
+          <span class="hero-line-group">
+            {i > 0 && <span class="hero-line-sep" aria-hidden="true">&middot;</span>}
             <span class="hero-line-item"><b set:html={m.num}></b><span data-i18n={m.labelKey}>{m.label || ''}</span></span>
-          </Fragment>
+          </span>
         ))}
-        <!-- F-22: group the trailing separator with the quiz link so the "·" cannot wrap onto its own line at narrow widths -->
-        <span class="hero-line-quiz"><span class="hero-line-sep">&middot;</span><a class="hero-textlink" href={secondaryCtaHref} data-i18n="heroSecondary">{secondaryCta.label}</a></span>
+        <!-- Keep the trailing separator glued to the secondary link. -->
+        <span class="hero-line-quiz"><span class="hero-line-sep" aria-hidden="true">&middot;</span><a class="hero-textlink" href={secondaryCtaHref} data-i18n="heroSecondary">{secondaryCta.label}</a></span>
       </p>
     </div>
   </div>

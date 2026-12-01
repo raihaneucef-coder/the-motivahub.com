@@ -77,4 +77,4 @@ Before touching the fund, ask: Is it unexpected? Is it urgent? Is it necessary? 
 
 <div data-i18n-html="article_fond-urgence_p14"><em>A common budgeting principle is to set aside savings first, then plan spending around what remains.</em></div>
 
-<div data-i18n-html="article_fond-urgence_p16"><strong>Build your emergency fund today.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> builds the habits of financial success. Track your savings with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_fond-urgence_p16"><strong>Make the next money step concrete.</strong> Set a realistic transfer or review date and record what actually happens. Our <a href="/tracker/">Habit Tracker</a> can support the routine; it is not financial advice or a promise of security.</div>

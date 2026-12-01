@@ -2,8 +2,8 @@
 import Layout from "../../../../layouts/Layout.astro";
 import NewsletterSection from "../../../../components/NewsletterSection.astro";
 
-const title = "Habit Stacker — Empilez vos habitudes et construisez un système";
-const description = "Utilisez le Habit Stacker pour créer des routines durables. Empilez les habitudes, suivez votre progression et construisez un système qui fonctionne.";
+const title = "Habit Stacker — créez un plan « si… alors »";
+const description = "Outil gratuit d'empilement d'habitudes. Associez une nouvelle action à un signal fiable et obtenez une expérience souple de 28 jours à examiner et ajuster.";
 
 // Chip labels are French infinitives so the result reads as one sentence with
 // the "Dès que j'ai fini de … je vais …" frame below.
@@ -41,27 +41,27 @@ const newHabits = [
     "name": title,
     "description": description,
     "url": "https://the-motivahub.com/fr/tools/habit-stacker/",
-    "applicationCategory": "HealthApplication",
+    "applicationCategory": "LifestyleApplication",
     "operatingSystem": "Any",
     "browserRequirements": "Requires JavaScript",
     "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-    "author": { "@type": "Person", "@id": "https://the-motivahub.com/fr/author/youssef-raihane/#person", "name": "Youssef Raihane" }
+    "author": { "@type": "Person", "@id": "https://the-motivahub.com/author/youssef-raihane/#person", "name": "Youssef Raihane" }
   })} />
   <script type="application/ld+json" set:html={JSON.stringify({
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntity": [
-      { "@type": "Question", "name": "Qu'est-ce que l'empilement d'habitudes ?", "acceptedAnswer": { "@type": "Answer", "text": "C'est la méthode de James Clear : greffer une nouvelle habitude sur une habitude déjà installée grâce à la formule « Après [ACTUEL], je fais [NOUVEAU] ». L'habitude existante devient le déclencheur automatique de la nouvelle." } },
-      { "@type": "Question", "name": "Combien de temps pour installer une chaîne d'habitudes ?", "acceptedAnswer": { "@type": "Answer", "text": "En moyenne 66 jours pour qu'un comportement devienne automatique. Certains mettent 21 jours, d'autres plus de 200. La version en 2 minutes s'ancre souvent en 14 à 21 jours." } },
-      { "@type": "Question", "name": "Puis-je empiler plusieurs nouvelles habitudes sur une seule ?", "acceptedAnswer": { "@type": "Answer", "text": "Oui, mais seulement quand la première chaîne est devenue automatique. N'ajoutez pas de couche tant que chaque maillon n'est pas fiable. Une chaîne à la fois est la règle." } }
+      { "@type": "Question", "name": "Qu'est-ce que l'empilement d'habitudes ?", "acceptedAnswer": { "@type": "Answer", "text": "L'empilement d'habitudes relie une nouvelle action à un signal existant grâce à un plan « si… alors ». Le signal doit être fiable et l'action doit convenir au contexte. Cela peut faciliter le repérage de la prochaine étape, mais ne supprime ni la motivation, ni les capacités, ni les obstacles." } },
+      { "@type": "Question", "name": "Combien de temps faut-il pour installer un empilement d'habitudes ?", "acceptedAnswer": { "@type": "Answer", "text": "Il n'existe pas de délai fixe. Un plan de 28 jours permet de faire le point ; il ne prouve pas qu'une habitude est formée. La formation d'une habitude varie selon le comportement, le contexte et la personne." } },
+      { "@type": "Question", "name": "Puis-je ajouter plusieurs nouvelles habitudes à un seul signal ?", "acceptedAnswer": { "@type": "Answer", "text": "Vous pouvez en tester plusieurs, mais chaque action ajoute du temps et un maillon supplémentaire qui doit fonctionner. Commencez par une seule, observez le résultat, puis ajoutez-en une autre si la première reste utile et maniable." } }
     ]
   })} />
 
   <section class="hs-head">
     <div class="container">
-      <p class="kicker" data-i18n="hsKicker">Free Tool · 2-Minute Setup</p>
-      <h1 data-i18n-html="hsTitle">Build a <em>Habit Stack</em> That Actually Sticks</h1>
-      <p data-i18n="hsSubtitle">James Clear's method: pair a new habit with one you already do automatically. Get a personalized 30-day plan.</p>
+      <p class="kicker" data-i18n="hsKicker">Outil gratuit · Prise en main en 2 minutes</p>
+      <h1 data-i18n-html="hsTitle">Construisez un <em>empilage d'habitudes</em> à tester</h1>
+      <p data-i18n="hsSubtitle">Associez une nouvelle action à un signal qui existe déjà. Obtenez une expérience souple de 28 jours, pas une promesse d'automaticité.</p>
       <p class="page-head-tagline">De petits outils. Un usage quotidien. Un vrai changement.</p>
     </div>
   </section>
@@ -70,67 +70,67 @@ const newHabits = [
     <div class="container">
       <div class="hs-shell">
         <div class="hs-step hs-step-1" data-step="1">
-          <p class="hs-step-num" data-i18n="hsStep1Num">STEP 1</p>
-          <h2 data-i18n="hsStep1Title">Pick a habit you already do</h2>
-          <p class="hs-step-hint" data-i18n="hsStep1Hint">Choose something you do every day without thinking.</p>
+          <p class="hs-step-num" data-i18n="hsStep1Num">ÉTAPE 1</p>
+          <h2 data-i18n="hsStep1Title">Choisissez un signal qui existe déjà</h2>
+          <p class="hs-step-hint" data-i18n="hsStep1Hint">Choisissez quelque chose d'observable et de raisonnablement fiable dans votre journée.</p>
           <div class="hs-options">
             {currentHabits.map((h) => (
               <button class="hs-option" data-current>{h}</button>
             ))}
           </div>
           <div class="hs-custom">
-            <input type="text" placeholder="Or write your own..." aria-label="Habitude actuelle personnalisée" data-custom-current data-i18n-placeholder="hsCustomPlaceholder" />
+            <input type="text" placeholder="Ou écrivez votre propre signal..." aria-label="Habitude actuelle personnalisée" data-custom-current data-i18n-placeholder="hsCustomPlaceholder" />
           </div>
         </div>
 
         <div class="hs-step hs-step-2" data-step="2" hidden>
-          <p class="hs-step-num" data-i18n="hsStep2Num">STEP 2</p>
-          <h2 data-i18n="hsStep2Title">Choose a new habit to stack on</h2>
-          <p class="hs-step-hint" data-i18n="hsStep2Hint">Pick the smallest possible version. 2 minutes max.</p>
+          <p class="hs-step-num" data-i18n="hsStep2Num">ÉTAPE 2</p>
+          <h2 data-i18n="hsStep2Title">Choisissez une petite action</h2>
+          <p class="hs-step-hint" data-i18n="hsStep2Hint">Rendez-la précise et facile à commencer. Deux minutes sont une option, pas un seuil scientifique.</p>
           <div class="hs-options">
             {newHabits.map((h) => (
               <button class="hs-option hs-option-new" data-new>{h}</button>
             ))}
           </div>
           <div class="hs-custom">
-            <input type="text" placeholder="Or write your own..." aria-label="Nouvelle habitude personnalisée" data-custom-new data-i18n-placeholder="hsCustomPlaceholderNew" />
+            <input type="text" placeholder="Ou écrivez votre propre action..." aria-label="Nouvelle habitude personnalisée" data-custom-new data-i18n-placeholder="hsCustomPlaceholderNew" />
           </div>
         </div>
 
         <div class="hs-step hs-step-3" data-step="3" hidden>
-          <p class="hs-step-num" data-i18n="hsStep3Num">YOUR STACK</p>
+          <p class="hs-step-num" data-i18n="hsStep3Num">VOTRE EMPILEMENT</p>
           <div class="hs-result">
             <p class="hs-result-prefix" data-i18n="hsResultPrefix">Dès que j'ai fini de</p>
             <p class="hs-result-current" data-result-current></p>
-            <p class="hs-result-then" data-i18n="hsResultThen">I will</p>
+            <p class="hs-result-then" data-i18n="hsResultThen">je vais</p>
             <p class="hs-result-new" data-result-new></p>
           </div>
 
           <div class="hs-result-plan">
-            <h3 data-i18n="hsPlanTitle">Your 30-Day Protocol</h3>
+            <h3 data-i18n="hsPlanTitle">Votre expérience de 28 jours</h3>
             <div class="hs-plan-grid">
               <div class="hs-plan-card">
-                <p class="hs-plan-day" data-i18n="hsPlanDays1">Days 1-7</p>
-                <p class="hs-plan-text" data-i18n="hsPlanText1">Do the stack once daily. Same time. Same place. No exceptions.</p>
+                <p class="hs-plan-day" data-i18n="hsPlanDays1">Semaine 1</p>
+                <p class="hs-plan-text" data-i18n="hsPlanText1">Essayez la plus petite version quand le signal apparaît. Notez s'il a eu lieu.</p>
               </div>
               <div class="hs-plan-card">
-                <p class="hs-plan-day" data-i18n="hsPlanDays2">Days 8-14</p>
-                <p class="hs-plan-text" data-i18n="hsPlanText2">Track on a paper calendar. Each day = an X. Don't break the chain.</p>
+                <p class="hs-plan-day" data-i18n="hsPlanDays2">Semaine 2</p>
+                <p class="hs-plan-text" data-i18n="hsPlanText2">Examinez ce qui a aidé ou bloqué l'action. Changez un élément du plan.</p>
               </div>
               <div class="hs-plan-card">
-                <p class="hs-plan-day" data-i18n="hsPlanDays3">Days 15-21</p>
-                <p class="hs-plan-text" data-i18n="hsPlanText3">Notice if it's feeling automatic. If yes, expand duration slightly.</p>
+                <p class="hs-plan-day" data-i18n="hsPlanDays3">Semaine 3</p>
+                <p class="hs-plan-text" data-i18n="hsPlanText3">Conservez, réduisez ou ajustez l'action. Ajoutez un autre empilement seulement si celui-ci reste maniable.</p>
               </div>
               <div class="hs-plan-card">
-                <p class="hs-plan-day" data-i18n="hsPlanDays4">Days 22-30</p>
-                <p class="hs-plan-text" data-i18n="hsPlanText4">You have a habit. Add a second stack only after this one feels natural.</p>
+                <p class="hs-plan-day" data-i18n="hsPlanDays4">Semaine 4</p>
+                <p class="hs-plan-text" data-i18n="hsPlanText4">Faites le point du mois. Continuez, révisez ou arrêtez. Vingt-huit jours ne prouvent pas l'automaticité.</p>
               </div>
             </div>
           </div>
 
           <div class="hs-result-cta">
-            <button class="btn-pill btn-pill-cream" id="hs-restart" data-i18n="hsRestart">Build Another Stack</button>
-            <a class="btn-pill btn-pill-secondary" href="/fr/guides/atomic-habits-ultimate-guide/" data-i18n="hsReadGuide">Read the Full Atomic Habits Guide →</a>
+            <button class="btn-pill btn-pill-cream" id="hs-restart" data-i18n="hsRestart">Créer un autre empilement</button>
+            <a class="btn-pill btn-pill-secondary" href="/fr/guides/atomic-habits-ultimate-guide/" data-i18n="hsReadGuide">Lire le guide Atomic Habits →</a>
           </div>
         </div>
       </div>
@@ -139,35 +139,36 @@ const newHabits = [
 
   <section class="hs-faq">
     <div class="container">
-      <h2 data-i18n="hsFaqTitle">Pourquoi l'empilement d'habitudes fonctionne</h2>
-      <p data-i18n="hsFaqP1">La plupart des gens essaient de construire de nouvelles habitudes à partir de rien. Ils s'appuient sur la volonté et la motivation — toutes deux temporaires. L'empilement d'habitudes fonctionne parce qu'il s'appuie sur une voie neuronale déjà consolidée. Votre cerveau compte des milliers de comportements automatiques. En enchaînant votre nouvelle habitude sur une existante, vous gagnez de l'élan gratuitement.</p>
-      <p data-i18n-html="hsFaqP2">La formule : <em>« Après [ACTUEL], je fais [NOUVEAU]. »</em> Spécifique, immédiat, aucune réflexion nécessaire. C'est le même principe qu'utilisent chaque athlète, chirurgien et PDG — ils n'inventent pas de nouveaux déclencheurs, ils réutilisent ceux qui existent.</p>
-      <p data-i18n="hsFaqP3">Vous pouvez utiliser cette méthode dès maintenant. L'outil ci-dessus vous donne la structure. La discipline, c'est d'être présent pendant 30 jours.</p>
+      <h2 data-i18n="hsFaqTitle">Ce que l'empilement peut et ne peut pas faire</h2>
+      <p data-i18n="hsFaqP1">L'empilement d'habitudes relie une nouvelle action à un signal existant. Il peut faciliter le repérage de la prochaine étape, mais il ne supprime ni la motivation, ni les capacités, ni les obstacles.</p>
+      <p data-i18n-html="hsFaqP2">La formule : <em>« Après [SIGNAL], je vais [ACTION]. »</em> Le signal doit être fiable et l'action doit convenir au contexte.</p>
+      <p data-i18n="hsFaqP3">La recherche sur les intentions d'implémentation soutient les plans « si… alors » précis en moyenne, avec des effets plus faibles après correction du biais de publication. Utilisez ce plan de 28 jours comme une expérience, pas comme une échéance.</p>
+      <p data-i18n-html="hsFaqP4">Consultez les <a href="/fr/journal/habit-stacking-routine/">preuves, limites et exemples</a> avant de commencer.</p>
       <div class="hs-faq-details">
         <details>
           <summary>Qu'est-ce que l'empilement d'habitudes ?</summary>
-          <p>C'est la méthode de James Clear : greffer une nouvelle habitude sur une habitude déjà installée grâce à la formule « Après [ACTUEL], je fais [NOUVEAU] ». L'habitude existante devient le déclencheur automatique de la nouvelle.</p>
+          <p>L'empilement d'habitudes relie une nouvelle action à un signal existant grâce à un plan « si… alors ». Le signal doit être fiable et l'action doit convenir au contexte. Cela peut faciliter le repérage de la prochaine étape, mais ne supprime ni la motivation, ni les capacités, ni les obstacles.</p>
         </details>
         <details>
-          <summary>Combien de temps pour installer une chaîne d'habitudes ?</summary>
-          <p>En moyenne 66 jours pour qu'un comportement devienne automatique. Certains mettent 21 jours, d'autres plus de 200. La version en 2 minutes s'ancre souvent en 14 à 21 jours.</p>
+          <summary>Combien de temps faut-il pour installer un empilement d'habitudes ?</summary>
+          <p>Il n'existe pas de délai fixe. Un plan de 28 jours permet de faire le point ; il ne prouve pas qu'une habitude est formée. La formation d'une habitude varie selon le comportement, le contexte et la personne.</p>
         </details>
         <details>
-          <summary>Puis-je empiler plusieurs nouvelles habitudes sur une seule ?</summary>
-          <p>Oui, mais seulement quand la première chaîne est devenue automatique. N'ajoutez pas de couche tant que chaque maillon n'est pas fiable. Une chaîne à la fois est la règle.</p>
+          <summary>Puis-je ajouter plusieurs nouvelles habitudes à un seul signal ?</summary>
+          <p>Vous pouvez en tester plusieurs, mais chaque action ajoute du temps et un maillon supplémentaire qui doit fonctionner. Commencez par une seule, observez le résultat, puis ajoutez-en une autre si la première reste utile et maniable.</p>
         </details>
       </div>
     </div>
   </section>
 
-  <NewsletterSection variant="default" showLeadMagnet={true} title="Recevez votre chaîne d'habitudes suivie chaque jour." buttonText="Envoyer mon plan" />
+  <NewsletterSection variant="default" showLeadMagnet={true} title="Recevez des idées pratiques pour vos habitudes." buttonText="Recevoir les idées" />
   <script type="application/ld+json" set:html={JSON.stringify({
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://the-motivahub.com/fr/" },
       { "@type": "ListItem", "position": 2, "name": "Outils", "item": "https://the-motivahub.com/fr/tools/" },
-      { "@type": "ListItem", "position": 3, "name": "Habit Stack Generator", "item": "https://the-motivahub.com/fr/tools/habit-stacker/" }
+      { "@type": "ListItem", "position": 3, "name": "Générateur d'empilement d'habitudes", "item": "https://the-motivahub.com/fr/tools/habit-stacker/" }
     ]
   })} />
 </Layout>
@@ -236,6 +237,9 @@ const newHabits = [
     state.current = '';
     state.new = '';
     document.querySelectorAll('.hs-option').forEach((b) => b.classList.remove('selected'));
+    document.querySelectorAll('[data-custom-current], [data-custom-new]').forEach((input) => { input.value = ''; });
+    document.querySelector('[data-result-current]').textContent = '';
+    document.querySelector('[data-result-new]').textContent = '';
     goTo(1);
   });
 })();

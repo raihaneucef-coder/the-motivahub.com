@@ -102,4 +102,4 @@ relatedArticles:
 
 <div data-i18n-html="article_confiance-inbranlable_p12"><blockquote><em>Confidence is not "they will like me." Confidence is "I will be fine if they do not."</em></blockquote></div>
 
-<div data-i18n-html="article_confiance-inbranlable_p14"><strong>Start your 30-day confidence journey today.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> gives you the foundation. Track your progress with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_confiance-inbranlable_p14"><strong>Try one safe, small stretch.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> can help you plan the action, notice the result and review what you learned. It is not a 30-day confidence guarantee; track the attempt with our <a href="/tracker/">Habit Tracker</a>.</div>

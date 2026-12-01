@@ -125,6 +125,6 @@ relatedArticles:
 
 <div data-i18n-html="article_discipline-personnelle-guide_p39">How? By pushing slightly further every day. Not 50% more. Just 10%. The accumulation of those 10% is what produces extraordinary results.</div>
 
-<div data-i18n-html="article_discipline-personnelle-guide_p41"><strong>Ready to test your discipline?</strong> Start the <a href="/30-days-discipline/">30 Days of Discipline</a> — a daily challenge for building concrete self-discipline. And use the <a href="/tracker/">Habit Tracker</a> so you never lose the thread.</div>
+<div data-i18n-html="article_discipline-personnelle-guide_p41"><strong>Run a 30-day experiment, not a toughness test.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> helps you choose one practice, adapt it to ordinary life and decide what deserves to continue. Use our <a href="/tracker/">Habit Tracker</a> for observations, not a perfect streak.</div>
 
 <div data-i18n-html="article_discipline-personnelle-guide_p43"><strong>Related reads on Motiva Hub:</strong> <a href="/journal/mindset-etat-esprit/">Mindset: How to Adopt a Winning Mindset</a> · <a href="/journal/identity-based-habits-90-day-test/">Identity-Based 90-Day Test</a> · <a href="/journal/two-minute-rule-guide/">2-Minute Rule guide</a></div>

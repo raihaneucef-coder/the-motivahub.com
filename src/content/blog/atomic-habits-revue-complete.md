@@ -29,6 +29,7 @@ relatedArticles:
   - "identity-based-habits-90-day-test"
   - "habit-stacking-routine"
 bookSlug: atomic-habits
+reviewBookName: "Atomic Habits"
 faq:
   - q: "What are the four laws of Atomic Habits?"
     a: "The four laws are: (1) Make it obvious, (2) Make it attractive, (3) Make it easy, (4) Make it satisfying. These laws apply to building good habits. To break bad habits, invert them: make it invisible, unattractive, difficult, and unsatisfying."

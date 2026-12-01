@@ -80,4 +80,4 @@ Spend 2 minutes reviewing your goals for the day. This gives you direction and f
 
 <div data-i18n-html="article_routine-matin-sante_p14"><blockquote><em>How you start your day is how you live your day. How you live your day is how you live your life. — Louise Hay</em></blockquote></div>
 
-<div data-i18n-html="article_routine-matin-sante_p16"><strong>Start your morning routine today.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> gives you a morning routine to follow. Track your consistency with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_routine-matin-sante_p16"><strong>Test one morning action adapted to your sleep and health.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> can help you choose a cue and review what is sustainable. There is no universal routine; track observations with our <a href="/tracker/">Habit Tracker</a>.</div>

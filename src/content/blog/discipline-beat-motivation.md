@@ -120,4 +120,4 @@ relatedArticles:
 
 <div data-i18n-html="article_discipline-beat-motivation_p34"><blockquote><em>Motivation gets you started. Discipline keeps you going. Motivation is the spark. Discipline is the fire.</em></blockquote></div>
 
-<div data-i18n-html="article_discipline-beat-motivation_p36"><strong>Build discipline, not motivation.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> trains your discipline muscle daily. Track your consistency with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_discipline-beat-motivation_p36"><strong>Choose an action that survives a low-motivation day.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> can help you test one cue, one small action and one weekly review. Track observations with our <a href="/tracker/">Habit Tracker</a>.</div>

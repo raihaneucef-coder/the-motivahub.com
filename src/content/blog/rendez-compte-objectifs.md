@@ -96,4 +96,4 @@ Do not just report successes. Report failures too. The accountability partner is
 
 <div data-i18n-html="article_rendez-compte-objectifs_p17"><blockquote><em>You are <a href="/journal/people-who-raise-your-floor/">the average of the five people</a> you spend the most time with. — Jim Rohn</em></blockquote></div>
 
-<div data-i18n-html="article_rendez-compte-objectifs_p19"><strong>Find your accountability partner.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> gives you 30 goals to share with your partner. Track your progress with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_rendez-compte-objectifs_p19"><strong>Choose one practice to review together.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> gives you a shared structure for naming a cue, trying one action and discussing what helped. Keep your own notes with our <a href="/tracker/">Habit Tracker</a>.</div>

@@ -136,6 +136,6 @@ relatedArticles:
 
 <div data-i18n-html="article_puissance-dialogue-interieur_p39"><blockquote><em>The conversation you have with yourself is the most important conversation of your day. Make it a kind one.</em></blockquote></div>
 
-<div data-i18n-html="article_puissance-dialogue-interieur_p41"><strong>Rewrite your inner dialogue.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> gives you daily challenges that build a new narrative. Track your progress with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_puissance-dialogue-interieur_p41"><strong>Notice one harsh thought and write a balanced response.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> can support a repeatable practice, but it is not therapy. Track the wording and context with our <a href="/tracker/">Habit Tracker</a>.</div>
 
 <div data-i18n-html="article_puissance-dialogue-interieur_p43"><strong>Related reads on Motiva Hub:</strong> <a href="/journal/mindset-etat-esprit/">Mindset, état d'esprit</a> · <a href="/journal/identity-based-habits-90-day-test/">Identity-Based 90-Day Test</a> · <a href="/journal/two-minute-rule-guide/">2-Minute Rule guide</a></div>

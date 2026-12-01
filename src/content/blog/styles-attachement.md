@@ -79,4 +79,4 @@ You want intimacy but fear it. You push people away when they get close, then pu
 
 <div data-i18n-html="article_styles-attachement_p13"><blockquote><em>Nothing about where you come from has to decide where you go. What decides it is what you choose today, and what you keep choosing.</em></blockquote></div>
 
-<div data-i18n-html="article_styles-attachement_p15"><strong>Understand your attachment style.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> helps you build the consistency that creates secure attachment. Track your progress with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_styles-attachement_p15"><strong>Support yourself with one repeatable practice.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> can help you test a small self-care routine. It is not a substitute for relationship support or therapy. Track what helps with our <a href="/tracker/">Habit Tracker</a>.</div>

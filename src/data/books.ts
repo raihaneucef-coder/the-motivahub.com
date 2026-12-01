@@ -19,9 +19,8 @@ export interface Book {
   summaryFr?: string;
 }
 
-// NOTE: affiliateUrl is intentionally empty.
-// When you join Amazon Associates, paste your real links here,
-// e.g. "https://www.amazon.fr/dp/0735211299?tag=yourtag-20"
+// Every entry uses an explicit Amazon Associates URL. Keep the ASIN tied to
+// the exact edition named in title/author, and preserve the affiliate tag.
 export const books: Book[] = [
   {
     id: "meditations",
@@ -332,7 +331,7 @@ export const books: Book[] = [
     cover: "/images/books/covers/i-ching.jpg",
     description: "The oldest of the Chinese classics — a book of wisdom and divination.",
     reason: "A mirror for decision-making: sixty-four hexagrams describing how situations change, and how to act within them.",
-    affiliateUrl: "https://www.amazon.fr/dp/2251452370?tag=motivahub-21&utm_source=motivahub&utm_medium=bookstand&utm_campaign=books",
+    affiliateUrl: "https://www.amazon.fr/dp/1840134747?tag=motivahub-21&utm_source=motivahub&utm_medium=bookstand&utm_campaign=books",
     category: "WISDOM",
     author: "Trad. Richard Wilhelm · c. 1000 BC",
     descriptionFr: "Le plus ancien des classiques chinois — un livre de sagesse et de divination.",

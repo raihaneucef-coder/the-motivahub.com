@@ -6,6 +6,7 @@ import { topics } from "../../../data/topics";
 import { pillars } from "../../../data/pillars";
 import dictFr from "../../../../public/i18n/dict-fr.json";
 import { getCollection } from "astro:content";
+import { getFrenchSlug } from "../../../utils/i18n";
 
 export async function getStaticPaths() {
   return topics.map((t) => ({ params: { id: t.id }, props: { topic: t } }));
@@ -60,7 +61,7 @@ const feedPosts = curated ? posts.filter((p) => !curated.has(p.id)) : posts;
       "itemListElement": posts.slice(0, 10).map((p, i) => ({
         "@type": "ListItem",
         "position": i + 1,
-        "url": `https://the-motivahub.com/fr/journal/${p.id}/`,
+        "url": `https://the-motivahub.com/fr/journal/${getFrenchSlug(p.id)}/`,
         "name": p.data.titleFr || p.data.title
       }))
     }

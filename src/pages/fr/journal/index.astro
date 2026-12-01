@@ -5,6 +5,7 @@ import ArticleCard from "../../../components/ArticleCard.astro";
 import { getCollection } from "astro:content";
 import { getFrenchSlug } from "../../../utils/i18n";
 import { topics as allTopics } from "../../../data/topics";
+import JournalSearch from "../../../components/JournalSearch.astro";
 
 const posts = (await getCollection("blog"))
   .filter((p) => !p.data.draft && !p.data.noindex)
@@ -90,6 +91,7 @@ const archiveGroups: { topic: string; items: typeof posts }[] = (() => {
     </div>
   </section>
 
+  <JournalSearch locale="fr">
   <!-- Featured Article -->
   {featured && (
     <section class="journal-featured">
@@ -236,6 +238,7 @@ const archiveGroups: { topic: string; items: typeof posts }[] = (() => {
       ))}
     </div>
   </section>
+  </JournalSearch>
 
   <script>
     // Newsletter form

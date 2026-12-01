@@ -76,4 +76,4 @@ relatedArticles:
 
 <div data-i18n-html="article_histoire-professeur_p13"><blockquote><em>The best time to plant a tree was 20 years ago. The second best time is now. — Chinese Proverb</em></blockquote></div>
 
-<div data-i18n-html="article_histoire-professeur_p15"><strong>Create your impact today.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> helps you build the habits that create lasting impact. Track your progress with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_histoire-professeur_p15"><strong>Pick one contribution you can repeat.</strong> Define who it helps, ask for feedback and note what changed. Use our <a href="/tracker/">Habit Tracker</a> to keep the practice visible.</div>

@@ -10,15 +10,12 @@ export const GSC_VERIFICATION = ""; // ← insert Search Console verification to
 export function trackAffiliateClick(bookId: string, bookTitle: string) {
   const payload = { event: "book_affiliate_click", bookId, bookTitle, timestamp: new Date().toISOString() };
   if (typeof console !== "undefined") console.debug("[book_affiliate_click]", payload);
+  // Aucun événement n'est mis en file avant le consentement analytics explicite.
+  // Le wrapper gtag de Layout filtre aussi les appels des composants historiques.
   // @ts-ignore
-  if (typeof window !== "undefined" && typeof (window as any).gtag === "function") {
+  if (typeof window !== "undefined" && (window as any).__mhAnalyticsGranted === true && typeof (window as any).gtag === "function") {
     // @ts-ignore
     (window as any).gtag("event", "book_affiliate_click", { book_id: bookId, book_title: bookTitle });
-  }
-  // @ts-ignore
-  if (typeof window !== "undefined" && Array.isArray((window as any).dataLayer)) {
-    // @ts-ignore
-    (window as any).dataLayer.push(payload);
   }
 }
 if (typeof window !== "undefined") {

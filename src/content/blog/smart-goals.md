@@ -102,4 +102,4 @@ When you reach a milestone, celebrate. The brain learns from rewards. Celebratin
 
 <div data-i18n-html="article_smart-goals_p23"><blockquote><em>A goal without a plan is just a wish. A SMART goal with a plan is a destiny.</em></blockquote></div>
 
-<div data-i18n-html="article_smart-goals_p25"><strong>Set your first SMART goal today.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> gives you 30 daily goals to practice. Track your progress with our <a href="/tracker/">Habit Tracker</a>.</div>
+<div data-i18n-html="article_smart-goals_p25"><strong>Turn one goal into a small experiment.</strong> Our <a href="/30-days-discipline/">30 Days of Discipline</a> can help you choose a repeatable action, define its cue and review the result. Track what you notice with our <a href="/tracker/">Habit Tracker</a>.</div>

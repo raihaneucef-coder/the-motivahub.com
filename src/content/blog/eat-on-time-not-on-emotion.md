@@ -1,6 +1,6 @@
 ---
 title: "Eat on Time, Not on Emotion"
-seoTitle: "Eat on Time, Not on Emotion: Why Timing Beats Dieting"
+seoTitle: "Eat on Time, Not on Emotion: Why Timing Matters"
 description: "Hunger makes bad decisions. Regular meals make good ones automatic. How eating on schedule — not on emotion — steadies energy, mood and self-control."
 titleFr: "Mangez à l'heure, pas selon vos émotions"
 seoTitleFr: "Manger à l'heure, pas par émotion"
