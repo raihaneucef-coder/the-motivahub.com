@@ -49,6 +49,7 @@ const isFr = Astro.url.pathname.startsWith("/fr");
       <form class="newsletter-form" id="newsletter-form" novalidate>
         <input type="text" name="name" placeholder="First name (optional)" aria-label={isFr ? "Prénom" : "First name"} autocomplete="given-name" data-i18n-placeholder="newsletterName" />
         <input type="email" name="email" placeholder="Your email address *" aria-label={isFr ? "Adresse e-mail" : "Email address"} required autocomplete="email" data-i18n-placeholder="newsletterPlaceholder" />
+        <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;top:-9999px;width:1px;height:1px;opacity:0;overflow:hidden;" />
         <button type="submit" class="btn-pill btn-pill-cream" data-i18n="newsletterBtn">{buttonText}</button>
       </form>
       <p id="newsletter-msg" class="newsletter-note" aria-live="polite"></p>
@@ -63,6 +64,7 @@ const isFr = Astro.url.pathname.startsWith("/fr");
       </p>
       <form class="newsletter-compact-form" id="newsletter-compact-form" novalidate>
         <input type="email" name="email" placeholder="you@email.com" aria-label={isFr ? "Adresse e-mail" : "Email"} required data-i18n-placeholder="footerEmailPlaceholder" />
+        <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;top:-9999px;width:1px;height:1px;opacity:0;overflow:hidden;" />
         <button type="submit" data-i18n="footerSubscribe">Subscribe</button>
       </form>
     </div>
@@ -82,6 +84,8 @@ const isFr = Astro.url.pathname.startsWith("/fr");
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
       const fd = new FormData(form);
+      // Honeypot: real users never fill the hidden website field
+      if (String(fd.get('website') || '').trim()) return;
       const email = String(fd.get('email') || '').trim();
       const name = String(fd.get('name') || '').trim();
       // magnet radios render outside <form>; read the checked input from the document

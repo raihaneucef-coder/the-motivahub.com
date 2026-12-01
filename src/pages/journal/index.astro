@@ -200,6 +200,7 @@ const archiveGroups: { topic: string; items: typeof posts }[] = (() => {
         </div>
         <form class="journal-newsletter-form" action="https://formsubmit.co/ajax/raihaneucef@gmail.com" method="POST">
           <input type="email" name="email" placeholder="Your email address" required aria-label="Email address" data-i18n-placeholder="journalNewsletterPlaceholder" />
+          <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;top:-9999px;width:1px;height:1px;opacity:0;overflow:hidden;" />
           <button type="submit" data-i18n="journalNewsletterBtn">Subscribe →</button>
         </form>
       </div>
@@ -252,6 +253,8 @@ const archiveGroups: { topic: string; items: typeof posts }[] = (() => {
     if (nlForm) {
       nlForm.addEventListener('submit', async (e) => {
         e.preventDefault();
+        const hp = nlForm.querySelector('input[name="website"]') as HTMLInputElement | null;
+        if (hp && hp.value) return;
         const email = (nlForm.querySelector('input[type="email"]') as HTMLInputElement).value.trim();
         if (!email) return;
         const btn = nlForm.querySelector('button')!;
