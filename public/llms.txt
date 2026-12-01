@@ -7,8 +7,12 @@
 - [Homepage](https://the-motivahub.com/): English landing page with journal, tools, and guides
 - [Accueil](https://the-motivahub.com/fr/): French landing page (169+ essays)
 - [The Journal](https://the-motivahub.com/journal/): Long-form essays on discipline and habits
+- [Le Journal (FR)](https://the-motivahub.com/fr/journal/): French essays on discipline and habits
 - [Guides](https://the-motivahub.com/guides/): Ultimate guides (Atomic Habits, etc.)
+- [Guides (FR)](https://the-motivahub.com/fr/guides/): French ultimate guides
 - [Tools](https://the-motivahub.com/tools/): Interactive tools (discipline quiz, habit tracker, meditation timer)
+- [Outils (FR)](https://the-motivahub.com/fr/tools/): French interactive tools
+- [30 Days of Discipline (FR)](https://the-motivahub.com/fr/30-days-discipline/): French 30-day discipline program
 - [Best Books](https://the-motivahub.com/best/books/): Curated self-help book recommendations 2026
 - [Podcast](https://the-motivahub.com/podcast/): Curated listening recommendations
 - [About](https://the-motivahub.com/about/): About Motiva Hub and its founder
@@ -51,7 +55,7 @@
 - Article, BreadcrumbList, and ItemList structured data implemented
 - Canonical URLs set for all pages
 - Language: English (`/`) and French (`/fr/`) with hreflang pairs
-- 450 indexed URLs total
+- 454 indexed URLs total
 
 ## Contact
 

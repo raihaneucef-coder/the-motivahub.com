@@ -2,27 +2,32 @@ User-agent: *
 Allow: /
 Disallow: /i18n/
 
+# AI search & retrieval (GEO/AEO): allow so llms.txt and WebMCP work
 User-agent: GPTBot
-Disallow: /
+Allow: /
 
 User-agent: ChatGPT-User
-Disallow: /
+Allow: /
 
-User-agent: Claude-Web
-Disallow: /
-
-User-agent: anthropic-ai
-Disallow: /
+User-agent: OAI-SearchBot
+Allow: /
 
 User-agent: ClaudeBot
-Disallow: /
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
 
 User-agent: PerplexityBot
-Disallow: /
+Allow: /
 
 User-agent: Google-Extended
-Disallow: /
+Allow: /
 
+# Training-only crawlers remain blocked
 User-agent: CCBot
 Disallow: /
 
