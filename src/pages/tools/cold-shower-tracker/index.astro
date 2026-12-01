@@ -324,7 +324,7 @@ const description = "Log every cold shower with duration, optional temperature a
   }
   .cst-streak-num { text-align: center; padding-right: 24px; border-right: 1px solid var(--line); }
   .cst-big-num {
-    font-family: var(--serif, Georgia, serif);
+    font-family: var(--sans, system-ui, sans-serif);
     font-size: 72px;
     font-weight: 700;
     color: var(--gold, #111111);
@@ -344,7 +344,7 @@ const description = "Log every cold shower with duration, optional temperature a
   .cst-totals { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
   .cst-stat { text-align: center; }
   .cst-stat-num {
-    font-family: var(--serif, Georgia, serif);
+    font-family: var(--sans, system-ui, sans-serif);
     font-size: 28px;
     font-weight: 700;
     color: var(--ink, #1a1a1a);
@@ -361,7 +361,7 @@ const description = "Log every cold shower with duration, optional temperature a
   }
 
   .cst-h2 {
-    font-family: var(--serif, Georgia, serif);
+    font-family: var(--sans, system-ui, sans-serif);
     font-size: 22px;
     font-weight: 600;
     color: var(--ink, #1a1a1a);
@@ -464,7 +464,7 @@ const description = "Log every cold shower with duration, optional temperature a
 
   .cst-faq { padding: 64px 0; background: var(--cream, #ffffff); }
   .cst-faq + .cst-faq { background: var(--panel); }
-  .cst-faq h2 { font-family: var(--serif, Georgia, serif); font-size: 28px; text-align: center; margin: 0 0 24px; color: var(--ink, #1a1a1a); }
+  .cst-faq h2 { font-family: var(--sans, system-ui, sans-serif); font-size: 28px; text-align: center; margin: 0 0 24px; color: var(--ink, #1a1a1a); }
   .cst-steps { max-width: 720px; margin: 0 auto 32px; padding-left: 0; counter-reset: step; list-style: none; }
   .cst-steps li { padding: 12px 0 12px 40px; position: relative; font-family: var(--sans, system-ui, sans-serif); font-size: 16px; line-height: 1.6; color: var(--ink, #1a1a1a); border-bottom: 1px solid var(--line, #e5e5e5); }
   .cst-steps li::before { counter-increment: step; content: counter(step); position: absolute; left: 0; top: 14px; width: 28px; height: 28px; border-radius: 50%; background: var(--text-1); color: #ffffff; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 13px; }
