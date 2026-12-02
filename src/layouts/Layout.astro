@@ -93,7 +93,10 @@ const deferGa = GA_ID
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content={ogType} />
-    {canonical && <meta property="og:url" content={canonical} />}
+    {/* og:url must always exist (404 sets canonical=null on purpose — no
+        canonical target — but still needs an og:url for scrapers). Fall back
+        to the site root rather than the requested (missing) path. */}
+    <meta property="og:url" content={canonical ?? Astro.site?.href ?? Astro.url.origin + "/"} />
     <meta property="og:image" content={ogImage} />
     <meta property="og:image:alt" content={title} />
     <meta property="og:site_name" content="Motiva Hub" />

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T10:36:37.768Z",
+  "generatedAt": "2026-12-01T11:24:53.204Z",
   "site": "https://the-motivahub.com",
   "source": "dist",
   "sitemapUrls": 454,
@@ -13,13 +13,13 @@
       "url": "https://the-motivahub.com/",
       "route": "/",
       "file": "dist/index.html",
-      "title": "Motiva Hub: Discipline, Habits & Focus | Essays & Free Tools",
+      "title": "Motiva Hub: Discipline, Habits & Focus | Essays & Tools",
       "description": "Practical essays, free tools, and a 30-day program to build discipline that lasts. By Youssef Raihane, in English and French.",
       "robots": "index, follow",
       "canonical": "https://the-motivahub.com/",
       "lang": "en",
       "h1Count": 1,
-      "words": 2008,
+      "words": 2007,
       "alternates": [
         {
           "hreflang": "en",
