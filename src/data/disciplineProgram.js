@@ -63,8 +63,8 @@ export const DISCIPLINE_PROGRAM = {
   content: {
     en: {
       locale: 'en',
-      metaTitle: '30 Days of Discipline — A Practical Experiment | Motiva Hub',
-      metaDescription: 'A free, adaptable 30-day program to notice patterns, plan one repeatable action and review what helps. No rigid schedules or identity promises.',
+      metaTitle: 'How to Build Discipline: 30-Day Program | Motiva Hub',
+      metaDescription: 'Learn how to build discipline with a free, adaptable 30-day program. Spot patterns, plan one repeatable action, review what helps — no rigid schedules.',
       title: '30 Days of Discipline',
       pdfTitle: '30 Days of Discipline',
       heroEyebrow: 'A practical experiment, not a test of worth',
@@ -171,8 +171,8 @@ export const DISCIPLINE_PROGRAM = {
 
     fr: {
       locale: 'fr',
-      metaTitle: '30 Jours de Discipline : expérience pratique',
-      metaDescription: 'Un programme gratuit et adaptable pour repérer vos schémas, planifier une action répétable et évaluer ce qui aide. Sans horaire rigide ni promesse identitaire.',
+      metaTitle: 'Comment construire sa discipline : programme de 30 jours',
+      metaDescription: 'Apprenez à construire votre discipline avec un programme gratuit de 30 jours adaptable. Repérez vos schémas, planifiez une action, évaluez ce qui aide.',
       title: '30 Jours de Discipline',
       pdfTitle: '30 Jours de Discipline',
       heroEyebrow: 'Une expérience pratique, pas une épreuve de valeur',
