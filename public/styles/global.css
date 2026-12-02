@@ -2041,6 +2041,38 @@ h3 { font-size: clamp(1.2rem, 1vw + 0.6rem, 1.45rem); font-weight: 500; }
 @media (max-width: 768px) { .d30-benefits-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 480px) { .d30-benefits-grid { grid-template-columns: 1fr; } }
 
+/* 33b2. Principles */
+.d30-principles { padding: clamp(40px, 6vh, 64px) 0; border-bottom: 1px solid #1e1e1e; }
+.d30-principles-intro {
+  font-family: var(--sans); font-size: 0.9375rem; color: var(--text-3);
+  margin: -12px 0 28px; max-width: 62ch; line-height: 1.55;
+}
+.d30-principles-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.d30-principle {
+  display: grid; grid-template-columns: 40px 1fr; gap: 14px;
+  padding: 20px; background: #f7f7f7; border: 1px solid var(--line); border-radius: 10px;
+}
+.d30-principle-num {
+  width: 40px; height: 40px; border-radius: 50%; background: #1b1b1b;
+  border: 1px solid #2a2a2a; display: flex; align-items: center; justify-content: center;
+  color: var(--on-dark); font-family: var(--mono); font-size: 0.6875rem; flex-shrink: 0;
+}
+.d30-principle h3 {
+  font-family: var(--sans); font-size: 0.9375rem; font-weight: 500;
+  color: var(--text-1); margin: 0 0 6px;
+}
+.d30-principle p {
+  font-family: var(--sans); font-size: 0.8125rem; color: var(--text-3);
+  margin: 0; line-height: 1.5;
+}
+.d30-principle-src { margin-top: 8px !important; }
+.d30-principle-src a {
+  font-family: var(--mono); font-size: 0.6875rem; color: var(--text-4);
+  text-decoration: none; border-bottom: 1px solid var(--line);
+}
+.d30-principle-src a:hover { color: var(--text-1); border-color: var(--text-1); }
+@media (max-width: 768px) { .d30-principles-grid { grid-template-columns: 1fr; } }
+
 /* 33c. Day grid index */
 .d30-journey { padding: clamp(40px, 6vh, 64px) 0 clamp(24px, 3vh, 36px); }
 .d30-journey-label {
@@ -2140,6 +2172,31 @@ h3 { font-size: clamp(1.2rem, 1vw + 0.6rem, 1.45rem); font-weight: 500; }
 @media (max-width: 768px) {
   .d30-quote-inner { grid-template-columns: 1fr; }
   .d30-quote-img { aspect-ratio: 16/9; }
+}
+
+/* 33f2. Sources (program page) */
+.d30-sources { padding: clamp(40px, 6vh, 64px) 0; border-bottom: 1px solid #1e1e1e; }
+.d30-source-list { display: flex; flex-direction: column; gap: 16px; }
+.d30-source {
+  display: grid; grid-template-columns: 40px 1fr; gap: 14px;
+  padding: 18px 20px; background: #f7f7f7; border: 1px solid var(--line); border-radius: 10px;
+}
+.d30-source-num {
+  width: 40px; height: 40px; border-radius: 50%; background: #1b1b1b;
+  border: 1px solid #2a2a2a; display: flex; align-items: center; justify-content: center;
+  color: var(--on-dark); font-family: var(--mono); font-size: 0.6875rem; flex-shrink: 0;
+}
+.d30-source h3 {
+  font-family: var(--sans); font-size: 0.9375rem; font-weight: 500; margin: 0 0 4px;
+}
+.d30-source h3 a { color: var(--text-1); text-decoration: none; }
+.d30-source h3 a:hover { text-decoration: underline; }
+.d30-source-citation {
+  font-family: var(--mono); font-size: 0.6875rem; color: var(--text-4); margin: 0 0 8px;
+}
+.d30-source p:last-child {
+  font-family: var(--sans); font-size: 0.8125rem; color: var(--text-3);
+  margin: 0; line-height: 1.5;
 }
 
 /* 33f. FAQ */

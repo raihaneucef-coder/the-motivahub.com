@@ -73,6 +73,28 @@ const allDays = weeks.flatMap((week) => week.days);
     </div>
   </section>
 
+  <!-- Principles -->
+  <section class="d30-principles">
+    <div class="container">
+      <div class="journal-section-head">
+        <h2 class="journal-section-title">{program.principlesTitle}</h2>
+      </div>
+      <p class="d30-principles-intro">{program.principlesIntro}</p>
+      <div class="d30-principles-grid">
+        {program.principles.map((item, index) => (
+          <article class="d30-principle">
+            <span class="d30-principle-num" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
+            <div>
+              <h3>{item.title}</h3>
+              <p>{item.text}</p>
+              <p class="d30-principle-src"><a href={item.url}>{item.source}</a></p>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
   <!-- Day Index Grid -->
   <section class="d30-journey">
     <div class="container">
@@ -126,6 +148,27 @@ const allDays = weeks.flatMap((week) => week.days);
         <div class="d30-quote-img">
           <img src="/images/path.jpg" alt="Mountain path at sunrise" loading="lazy" width="600" height="400" />
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sources -->
+  <section class="d30-sources">
+    <div class="container">
+      <div class="journal-section-head">
+        <h2 class="journal-section-title">{program.pdf.sourcesTitle}</h2>
+      </div>
+      <div class="d30-source-list">
+        {program.sources.map((source, index) => (
+          <article class="d30-source">
+            <span class="d30-source-num" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
+            <div>
+              <h3><a href={source.url}>{source.title}</a></h3>
+              <p class="d30-source-citation">{source.citation}</p>
+              <p>{source.takeaway}</p>
+            </div>
+          </article>
+        ))}
       </div>
     </div>
   </section>
