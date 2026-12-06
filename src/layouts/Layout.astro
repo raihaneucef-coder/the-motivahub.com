@@ -65,7 +65,7 @@ const globalCssV = createHash("sha256")
 // Le wrapper gtag n'accepte que les commandes consent avant l'accord : les événements
 // déclenchés par le site ne sont donc pas mis en file puis rejoués après acceptation.
 const gaSnippet = GA_ID
-  ? `window.dataLayer=window.dataLayer||[];window.__mhAnalyticsGranted=false;window.gtag=function(){var a=Array.prototype.slice.call(arguments);if(a[0]==='consent'||window.__mhAnalyticsGranted===true){dataLayer.push(a);}};gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});`
+  ? `window.dataLayer=window.dataLayer||[];window.__mhAnalyticsGranted=false;window.gtag=function(){if(arguments[0]==='consent'||window.__mhAnalyticsGranted===true){dataLayer.push(arguments);}};gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});`
   : "";
 // Le script GA4 et le page_view restent absents tant que analytics_storage n'est
 // pas accordé. L'évènement est émis par ConsentBanner après chaque décision,
