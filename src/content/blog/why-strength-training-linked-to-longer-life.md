@@ -93,16 +93,6 @@ relatedArticles:
 
 <div data-i18n-html="article_why-strength-training-linked-to-longer-life_p15">The evidence does not promise extra years. It suggests that the strength you build is associated with a body that handles them better.</div>
 
-<div data-i18n-html="article_why-strength-training-linked-to-longer-life_h2g"><h2>FAQ</h2></div>
-
-<div data-i18n-html="article_why-strength-training-linked-to-longer-life_p16"><strong>How often should I strength train?</strong> At least two days a week, covering major muscle groups. Two to three sets per exercise may be better for strength, but one set is a valid start.</div>
-
-<div data-i18n-html="article_why-strength-training-linked-to-longer-life_p17"><strong>Do I need to lift heavy?</strong> Not necessarily. Moderate loads with 8–12 reps and 1–3 reps in reserve can build strength. Progress by adding reps or load over time.</div>
-
-<div data-i18n-html="article_why-strength-training-linked-to-longer-life_p18"><strong>Can cardio replace strength training?</strong> No. Aerobic exercise and strength training overlap in some benefits, but they are not interchangeable. The mortality data show additional associations when both are combined.</div>
-
-<div data-i18n-html="article_why-strength-training-linked-to-longer-life_p19"><strong>Will lifting make me bulky?</strong> Not automatically. Visible size depends on genetics, training volume, nutrition, and time. Beginners often get stronger before they look much different.</div>
-
 <div data-i18n-html="article_why-strength-training-linked-to-longer-life_p20"><em>This is general information, not medical advice.</em></div>
 
 <div data-i18n-html="article_why-strength-training-linked-to-longer-life_h2h"><h2>References</h2></div>

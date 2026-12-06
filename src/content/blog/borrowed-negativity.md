@@ -96,16 +96,6 @@ relatedArticles:
 
 <div data-i18n-html="article_borrowed-negativity_p15">Audit the thought. Name the source. Then decide what stays close. That is the whole practice.</div>
 
-<div data-i18n-html="article_borrowed-negativity_h2g"><h2>FAQ</h2></div>
-
-<div data-i18n-html="article_borrowed-negativity_p16"><strong>Is negativity contagious?</strong> Mood and emotional expression can spread through social contact, but the measured effects are usually small and context-dependent. Contagion is an influence, not a takeover.</div>
-
-<div data-i18n-html="article_borrowed-negativity_p17"><strong>What is the difference between collective consciousness and social contagion?</strong> Collective consciousness is a broad sociological concept about shared beliefs and sentiments. Social contagion describes the narrower spread of moods or behaviors through a network. Your everyday experience is closer to the second, plus perceived norms.</div>
-
-<div data-i18n-html="article_borrowed-negativity_p18"><strong>How do I know which thoughts are actually mine?</strong> Ask four questions: where did I first hear this, what evidence supports it, does it survive when I step away from the trigger, and does it point to a useful action?</div>
-
-<div data-i18n-html="article_borrowed-negativity_p19"><strong>How do I protect my mindset without blaming other people?</strong> Reduce repeated exposure, name borrowed thoughts when they appear, add counter-evidence, and choose proximity deliberately. You are responsible for your inputs, not for other people’s moods.</div>
-
 <div data-i18n-html="article_borrowed-negativity_p20"><em>This is general information, not psychological or medical advice.</em></div>
 
 <div data-i18n-html="article_borrowed-negativity_h2h"><h2>References</h2></div>
