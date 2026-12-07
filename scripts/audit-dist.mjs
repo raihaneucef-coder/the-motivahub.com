@@ -100,6 +100,63 @@ const pages = [];
 const issues = [];
 const addIssue = (type, path, message, value = "") => issues.push({ type, path, message, value });
 
+// ── lastmod coverage: static-type URLs must carry <lastmod> ──
+const lastmods = new Map(
+  [...sitemap.matchAll(/<url>([\s\S]*?)<\/url>/g)].map((m) => {
+    const loc = m[1].match(/<loc>([^<]+)<\/loc>/)?.[1];
+    const lm = m[1].match(/<lastmod>([^<]+)<\/lastmod>/)?.[1];
+    return [decodeEntities(loc || ""), lm || null];
+  }),
+);
+const isArticleUrl = (loc) =>
+  /\/(fr\/)?journal\/[^/]+\/$/.test(loc) && !/\/(fr\/)?journal\/$/.test(loc);
+let staticExpected = 0;
+let staticMissing = 0;
+for (const url of sitemapUrls) {
+  if (isArticleUrl(url)) continue;
+  staticExpected += 1;
+  if (!lastmods.get(url)) {
+    staticMissing += 1;
+    addIssue("lastmod_missing", routeFromUrl(url), "Static-type sitemap URL has no <lastmod>", url);
+  }
+}
+
+// ── manifest expiry: when git works (local), flag stale manifest entries ──
+const { execSync } = await import("node:child_process");
+const manifestPath = join(ROOT, "src", "data", "lastmod-manifest.json");
+let gitAvailable = false;
+try {
+  execSync("git rev-parse --is-inside-work-tree", { cwd: ROOT, stdio: ["ignore", "pipe", "ignore"] });
+  gitAvailable = true;
+} catch { /* CI: no git — skip staleness check */ }
+
+if (gitAvailable && existsSync(manifestPath)) {
+  const manifest = JSON.parse(await readFile(manifestPath, "utf8"));
+  const entries = manifest.entries || manifest;
+  for (const [pathname, entry] of Object.entries(entries)) {
+    const sources = entry.sources || [];
+    let newest = null;
+    for (const src of sources) {
+      try {
+        const d = execSync(`git log -1 --format=%cs -- "${src}"`, {
+          cwd: ROOT,
+          encoding: "utf8",
+          stdio: ["ignore", "pipe", "ignore"],
+        }).trim();
+        if (d && (!newest || d > newest)) newest = d;
+      } catch { /* skip */ }
+    }
+    if (newest && entry.lastmod && newest > entry.lastmod) {
+      addIssue(
+        "lastmod_manifest_stale",
+        pathname,
+        `Manifest lastmod ${entry.lastmod} older than git ${newest} — run npm run lastmod`,
+        entry.url || pathname,
+      );
+    }
+  }
+}
+
 for (const url of sitemapUrls) {
   const route = routeFromUrl(url);
   const file = routeToFile(route);

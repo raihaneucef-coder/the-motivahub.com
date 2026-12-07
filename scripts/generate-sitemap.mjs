@@ -199,6 +199,27 @@ async function staticLastmod(path, lang) {
   return { lastmod: gitLastmod(sources), sources };
 }
 
+// ── Manifest: committed JSON, read in CI where git is unavailable ──
+// Priority: manifest > git (local fallback) > null.
+const MANIFEST_PATH = join(ROOT, "src", "data", "lastmod-manifest.json");
+
+async function loadManifest() {
+  try {
+    const raw = await readFile(MANIFEST_PATH, "utf8");
+    const data = JSON.parse(raw);
+    return data.entries || data;
+  } catch {
+    return null;
+  }
+}
+
+function manifestLastmod(manifest, pathname) {
+  if (!manifest) return null;
+  const e = manifest[pathname];
+  if (!e) return null;
+  return typeof e === "string" ? e : e.lastmod || null;
+}
+
 // ── CI git diagnostic (V54): read-only probes, no effect on lastmod ──
 function logGitDiagnostic() {
   const probes = ["rev-parse --is-inside-work-tree", "rev-parse --is-shallow-repository"];
@@ -229,6 +250,12 @@ function logGitDiagnostic() {
 
 async function main() {
   logGitDiagnostic();
+  const manifest = await loadManifest();
+  if (manifest) {
+    console.log(`[lastmod] manifest loaded: ${Object.keys(manifest).length} entries`);
+  } else {
+    console.warn("[lastmod] manifest MISSING — falling back to git only (null in CI)");
+  }
   const blogFiles = (await readdir(BLOG_DIR, { withFileTypes: true }))
     .filter((e) => e.isFile() && e.name.endsWith(".md"))
     .map((e) => e.name.replace(/\.md$/, ""));
@@ -247,7 +274,8 @@ async function main() {
   // EN static pages
   const staticReport = [];
   for (const p of STATIC_PAGES) {
-    const { lastmod, sources } = await staticLastmod(p.path, "en");
+    const { lastmod: gitLm, sources } = await staticLastmod(p.path, "en");
+    const lastmod = manifestLastmod(manifest, p.path) ?? gitLm;
     staticReport.push({ url: `${SITE}${p.path}`, lastmod, sources });
     urls.push({
       loc: `${SITE}${p.path}`,
@@ -261,7 +289,8 @@ async function main() {
 
   // FR static pages
   for (const p of STATIC_PAGES) {
-    const { lastmod, sources } = await staticLastmod(p.path, "fr");
+    const { lastmod: gitLm, sources } = await staticLastmod(p.path, "fr");
+    const lastmod = manifestLastmod(manifest, `/fr${p.path}`) ?? gitLm;
     staticReport.push({ url: `${SITE}/fr${p.path}`, lastmod, sources });
     urls.push({
       loc: `${SITE}/fr${p.path}`,
@@ -315,20 +344,23 @@ async function main() {
   const topicDirs = (await readdir(join(DIST, "topics"), { withFileTypes: true }))
     .filter((e) => e.isDirectory())
     .map((e) => e.name);
-  const topicLastmodEn = gitLastmod([
+  const topicSourcesEn = [
     "src/pages/topics/[id].astro",
     "src/data/topics.ts",
     "src/data/pillars.ts",
-  ]);
-  const topicLastmodFr = gitLastmod([
+  ];
+  const topicSourcesFr = [
     "src/pages/fr/topics/[id].astro",
     "src/data/topics.ts",
     "src/data/pillars.ts",
-  ]);
+  ];
+  const topicGitEn = gitLastmod(topicSourcesEn);
+  const topicGitFr = gitLastmod(topicSourcesFr);
   for (const topic of topicDirs) {
+    const lastmod = manifestLastmod(manifest, `/topics/${topic}/`) ?? topicGitEn;
     urls.push({
       loc: `${SITE}/topics/${topic}/`,
-      lastmod: topicLastmodEn,
+      lastmod,
       changefreq: "weekly",
       priority: PRIORITY.topic,
       en: `${SITE}/topics/${topic}/`,
@@ -338,9 +370,10 @@ async function main() {
 
   // FR topic pages
   for (const topic of topicDirs) {
+    const lastmod = manifestLastmod(manifest, `/fr/topics/${topic}/`) ?? topicGitFr;
     urls.push({
       loc: `${SITE}/fr/topics/${topic}/`,
-      lastmod: topicLastmodFr,
+      lastmod,
       changefreq: "weekly",
       priority: PRIORITY.topic,
       en: `${SITE}/topics/${topic}/`,
@@ -377,9 +410,21 @@ async function main() {
       const ok = r.lastmod && r.lastmod >= "2026-12-02";
       console.log(`  ${r.url}: ${r.lastmod} ${ok ? ">= 2026-12-02 OK" : "FAIL"} sources=${r.sources.join(",")}`);
     }
-    console.log(`topics EN lastmod: ${topicLastmodEn} | FR: ${topicLastmodFr}`);
+    console.log(`topics EN lastmod: ${manifestLastmod(manifest, "/topics/") ?? topicGitEn} | FR: ${manifestLastmod(manifest, "/fr/topics/") ?? topicGitFr}`);
     console.log("DRY-RUN only — not writing sitemap-0.xml");
     return;
+  }
+
+  // Visible failure (V53): count static-type lastmod before write.
+  // Static-type = every URL that is not a /journal/{slug}/ article pair.
+  const isArticle = (loc) => /\/(fr\/)?journal\/[^/]+\/$/.test(loc) && !/\/(fr\/)?journal\/$/.test(loc);
+  const staticType = urls.filter((u) => !isArticle(u.loc));
+  const staticResolved = staticType.filter((u) => u.lastmod);
+  const staticNull = staticType.filter((u) => !u.lastmod);
+  console.log(`[lastmod] static-type resolved ${staticResolved.length}/${staticType.length}`);
+  if (staticNull.length) {
+    console.warn(`[lastmod] WARN: ${staticNull.length} static-type URL(s) missing lastmod:`);
+    for (const u of staticNull) console.warn(`  ${u.loc}`);
   }
 
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
@@ -396,4 +441,21 @@ ${urls.map((u) => `  <url>
   console.log(`✓ Wrote sitemap-0.xml with ${urls.length} URLs (lastmod, priority, changefreq)`);
 }
 
-main().catch((e) => { console.error(e); process.exit(1); });
+const isMainModule =
+  process.argv[1] && fileURLToPath(import.meta.url) === resolve(process.argv[1]);
+
+if (isMainModule) {
+  main().catch((e) => { console.error(e); process.exit(1); });
+}
+
+export {
+  ROOT,
+  DIST,
+  SITE,
+  STATIC_PAGES,
+  INFRA_EXCLUDE,
+  gitLastmod,
+  pageSourceRel,
+  collectDataImports,
+  staticLastmod,
+};

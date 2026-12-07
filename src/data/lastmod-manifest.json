@@ -1,0 +1,860 @@
+{
+  "generatedAt": "2026-12-07",
+  "note": "Regenerate with `npm run lastmod` in local git before committing content changes.",
+  "entries": {
+    "/": {
+      "lastmod": "2026-12-02",
+      "sources": [
+        "src/pages/index.astro",
+        "src/data/books.ts",
+        "src/data/podcasts.ts",
+        "src/data/quotes.ts"
+      ],
+      "url": "https://the-motivahub.com/"
+    },
+    "/fr/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/fr/index.astro",
+        "src/data/books.ts",
+        "src/data/podcasts.ts",
+        "src/data/quotes.ts"
+      ],
+      "url": "https://the-motivahub.com/fr/"
+    },
+    "/about/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/about/index.astro",
+        "src/data/books.ts",
+        "src/data/podcasts.ts"
+      ],
+      "url": "https://the-motivahub.com/about/"
+    },
+    "/fr/about/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/fr/about/index.astro",
+        "src/data/books.ts",
+        "src/data/podcasts.ts"
+      ],
+      "url": "https://the-motivahub.com/fr/about/"
+    },
+    "/books/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/books/index.astro",
+        "src/data/books.ts"
+      ],
+      "url": "https://the-motivahub.com/books/"
+    },
+    "/fr/books/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/fr/books/index.astro",
+        "src/data/books.ts"
+      ],
+      "url": "https://the-motivahub.com/fr/books/"
+    },
+    "/quotes/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/quotes/index.astro",
+        "src/data/quotes.ts"
+      ],
+      "url": "https://the-motivahub.com/quotes/"
+    },
+    "/fr/quotes/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/fr/quotes/index.astro",
+        "src/data/quotes.ts"
+      ],
+      "url": "https://the-motivahub.com/fr/quotes/"
+    },
+    "/podcast/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/podcast/index.astro",
+        "src/data/podcasts.ts"
+      ],
+      "url": "https://the-motivahub.com/podcast/"
+    },
+    "/fr/podcast/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/fr/podcast/index.astro",
+        "src/data/podcasts.ts"
+      ],
+      "url": "https://the-motivahub.com/fr/podcast/"
+    },
+    "/topics/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/topics/index.astro",
+        "src/data/topics.ts"
+      ],
+      "url": "https://the-motivahub.com/topics/"
+    },
+    "/fr/topics/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/fr/topics/index.astro",
+        "src/data/topics.ts"
+      ],
+      "url": "https://the-motivahub.com/fr/topics/"
+    },
+    "/journal/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/journal/index.astro",
+        "src/data/topics.ts"
+      ],
+      "url": "https://the-motivahub.com/journal/"
+    },
+    "/fr/journal/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/fr/journal/index.astro",
+        "src/data/topics.ts"
+      ],
+      "url": "https://the-motivahub.com/fr/journal/"
+    },
+    "/contact/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/contact/index.astro"
+      ],
+      "url": "https://the-motivahub.com/contact/"
+    },
+    "/fr/contact/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/fr/contact/index.astro"
+      ],
+      "url": "https://the-motivahub.com/fr/contact/"
+    },
+    "/privacy/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/privacy/index.astro"
+      ],
+      "url": "https://the-motivahub.com/privacy/"
+    },
+    "/fr/privacy/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/fr/privacy/index.astro"
+      ],
+      "url": "https://the-motivahub.com/fr/privacy/"
+    },
+    "/terms/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/terms/index.astro"
+      ],
+      "url": "https://the-motivahub.com/terms/"
+    },
+    "/fr/terms/": {
+      "lastmod": "2026-10-17",
+      "sources": [
+        "src/pages/fr/terms/index.astro"
+      ],
+      "url": "https://the-motivahub.com/fr/terms/"
+    },
+    "/affiliate-disclosure/": {
+      "lastmod": "2026-09-20",
+      "sources": [
+        "src/pages/affiliate-disclosure/index.astro"
+      ],
+      "url": "https://the-motivahub.com/affiliate-disclosure/"
+    },
+    "/fr/affiliate-disclosure/": {
+      "lastmod": "2026-10-17",
+      "sources": [
+        "src/pages/fr/affiliate-disclosure/index.astro"
+      ],
+      "url": "https://the-motivahub.com/fr/affiliate-disclosure/"
+    },
+    "/cookie-policy/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/cookie-policy/index.astro"
+      ],
+      "url": "https://the-motivahub.com/cookie-policy/"
+    },
+    "/fr/cookie-policy/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/fr/cookie-policy/index.astro"
+      ],
+      "url": "https://the-motivahub.com/fr/cookie-policy/"
+    },
+    "/editorial-policy/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/editorial-policy/index.astro"
+      ],
+      "url": "https://the-motivahub.com/editorial-policy/"
+    },
+    "/fr/editorial-policy/": {
+      "lastmod": "2026-11-28",
+      "sources": [
+        "src/pages/fr/editorial-policy/index.astro"
+      ],
+      "url": "https://the-motivahub.com/fr/editorial-policy/"
+    },
+    "/author/youssef-raihane/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/author/youssef-raihane.astro"
+      ],
+      "url": "https://the-motivahub.com/author/youssef-raihane/"
+    },
+    "/fr/author/youssef-raihane/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/fr/author/youssef-raihane/index.astro"
+      ],
+      "url": "https://the-motivahub.com/fr/author/youssef-raihane/"
+    },
+    "/best/books/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/best/books.astro",
+        "src/data/books.ts"
+      ],
+      "url": "https://the-motivahub.com/best/books/"
+    },
+    "/fr/best/books/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/fr/best/books/index.astro",
+        "src/data/books.ts"
+      ],
+      "url": "https://the-motivahub.com/fr/best/books/"
+    },
+    "/best/focus-books/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/best/focus-books.astro",
+        "src/data/books.ts"
+      ],
+      "url": "https://the-motivahub.com/best/focus-books/"
+    },
+    "/fr/best/focus-books/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/fr/best/focus-books/index.astro",
+        "src/data/books.ts"
+      ],
+      "url": "https://the-motivahub.com/fr/best/focus-books/"
+    },
+    "/best/habit-books/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/best/habit-books.astro",
+        "src/data/books.ts"
+      ],
+      "url": "https://the-motivahub.com/best/habit-books/"
+    },
+    "/fr/best/habit-books/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/fr/best/habit-books/index.astro",
+        "src/data/books.ts"
+      ],
+      "url": "https://the-motivahub.com/fr/best/habit-books/"
+    },
+    "/best/stoicism-books/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/best/stoicism-books.astro",
+        "src/data/books.ts"
+      ],
+      "url": "https://the-motivahub.com/best/stoicism-books/"
+    },
+    "/fr/best/stoicism-books/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/fr/best/stoicism-books/index.astro",
+        "src/data/books.ts"
+      ],
+      "url": "https://the-motivahub.com/fr/best/stoicism-books/"
+    },
+    "/tracker/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/tracker/index.astro"
+      ],
+      "url": "https://the-motivahub.com/tracker/"
+    },
+    "/fr/tracker/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/fr/tracker/index.astro"
+      ],
+      "url": "https://the-motivahub.com/fr/tracker/"
+    },
+    "/memento-mori/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/memento-mori/index.astro"
+      ],
+      "url": "https://the-motivahub.com/memento-mori/"
+    },
+    "/fr/memento-mori/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/fr/memento-mori/index.astro"
+      ],
+      "url": "https://the-motivahub.com/fr/memento-mori/"
+    },
+    "/psychology/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/psychology/index.astro"
+      ],
+      "url": "https://the-motivahub.com/psychology/"
+    },
+    "/fr/psychology/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/fr/psychology/index.astro"
+      ],
+      "url": "https://the-motivahub.com/fr/psychology/"
+    },
+    "/objectives/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/objectives/index.astro"
+      ],
+      "url": "https://the-motivahub.com/objectives/"
+    },
+    "/fr/objectives/": {
+      "lastmod": "2026-11-26",
+      "sources": [
+        "src/pages/fr/objectives/index.astro"
+      ],
+      "url": "https://the-motivahub.com/fr/objectives/"
+    },
+    "/30-days-discipline/": {
+      "lastmod": "2026-12-02",
+      "sources": [
+        "src/pages/30-days-discipline/index.astro",
+        "src/data/disciplineProgram.js"
+      ],
+      "url": "https://the-motivahub.com/30-days-discipline/"
+    },
+    "/fr/30-days-discipline/": {
+      "lastmod": "2026-12-02",
+      "sources": [
+        "src/pages/fr/30-days-discipline/index.astro",
+        "src/data/disciplineProgram.js"
+      ],
+      "url": "https://the-motivahub.com/fr/30-days-discipline/"
+    },
+    "/tools/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/tools/index.astro"
+      ],
+      "url": "https://the-motivahub.com/tools/"
+    },
+    "/fr/tools/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/fr/tools/index.astro"
+      ],
+      "url": "https://the-motivahub.com/fr/tools/"
+    },
+    "/tools/discipline-quiz/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/tools/discipline-quiz/index.astro"
+      ],
+      "url": "https://the-motivahub.com/tools/discipline-quiz/"
+    },
+    "/fr/tools/discipline-quiz/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/fr/tools/discipline-quiz/index.astro"
+      ],
+      "url": "https://the-motivahub.com/fr/tools/discipline-quiz/"
+    },
+    "/tools/habit-stacker/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/tools/habit-stacker/index.astro"
+      ],
+      "url": "https://the-motivahub.com/tools/habit-stacker/"
+    },
+    "/fr/tools/habit-stacker/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/fr/tools/habit-stacker/index.astro"
+      ],
+      "url": "https://the-motivahub.com/fr/tools/habit-stacker/"
+    },
+    "/tools/meditation-timer/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/tools/meditation-timer/index.astro"
+      ],
+      "url": "https://the-motivahub.com/tools/meditation-timer/"
+    },
+    "/fr/tools/meditation-timer/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/fr/tools/meditation-timer/index.astro"
+      ],
+      "url": "https://the-motivahub.com/fr/tools/meditation-timer/"
+    },
+    "/tools/cold-shower-tracker/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/tools/cold-shower-tracker/index.astro"
+      ],
+      "url": "https://the-motivahub.com/tools/cold-shower-tracker/"
+    },
+    "/fr/tools/cold-shower-tracker/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/fr/tools/cold-shower-tracker/index.astro"
+      ],
+      "url": "https://the-motivahub.com/fr/tools/cold-shower-tracker/"
+    },
+    "/tools/reading-calculator/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/tools/reading-calculator/index.astro"
+      ],
+      "url": "https://the-motivahub.com/tools/reading-calculator/"
+    },
+    "/fr/tools/reading-calculator/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/fr/tools/reading-calculator/index.astro"
+      ],
+      "url": "https://the-motivahub.com/fr/tools/reading-calculator/"
+    },
+    "/guides/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/guides/index.astro"
+      ],
+      "url": "https://the-motivahub.com/guides/"
+    },
+    "/fr/guides/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/fr/guides/index.astro"
+      ],
+      "url": "https://the-motivahub.com/fr/guides/"
+    },
+    "/guides/atomic-habits-ultimate-guide/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/guides/atomic-habits-ultimate-guide.astro",
+        "src/data/books.ts"
+      ],
+      "url": "https://the-motivahub.com/guides/atomic-habits-ultimate-guide/"
+    },
+    "/fr/guides/atomic-habits-ultimate-guide/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/fr/guides/atomic-habits-ultimate-guide/index.astro",
+        "src/data/books.ts"
+      ],
+      "url": "https://the-motivahub.com/fr/guides/atomic-habits-ultimate-guide/"
+    },
+    "/guides/habit-stack-kit/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/guides/habit-stack-kit/index.astro"
+      ],
+      "url": "https://the-motivahub.com/guides/habit-stack-kit/"
+    },
+    "/fr/guides/habit-stack-kit/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/fr/guides/habit-stack-kit/index.astro"
+      ],
+      "url": "https://the-motivahub.com/fr/guides/habit-stack-kit/"
+    },
+    "/guides/discipline-kitchen/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/guides/discipline-kitchen/index.astro"
+      ],
+      "url": "https://the-motivahub.com/guides/discipline-kitchen/"
+    },
+    "/fr/guides/discipline-kitchen/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/fr/guides/discipline-kitchen/index.astro"
+      ],
+      "url": "https://the-motivahub.com/fr/guides/discipline-kitchen/"
+    },
+    "/guides/home-athlete/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/guides/home-athlete/index.astro"
+      ],
+      "url": "https://the-motivahub.com/guides/home-athlete/"
+    },
+    "/fr/guides/home-athlete/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/fr/guides/home-athlete/index.astro"
+      ],
+      "url": "https://the-motivahub.com/fr/guides/home-athlete/"
+    },
+    "/bio/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/bio/index.astro"
+      ],
+      "url": "https://the-motivahub.com/bio/"
+    },
+    "/fr/bio/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/fr/bio/index.astro"
+      ],
+      "url": "https://the-motivahub.com/fr/bio/"
+    },
+    "/credits/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/credits.astro"
+      ],
+      "url": "https://the-motivahub.com/credits/"
+    },
+    "/fr/credits/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/fr/credits/index.astro"
+      ],
+      "url": "https://the-motivahub.com/fr/credits/"
+    },
+    "/pdf/30-days-discipline/": {
+      "lastmod": "2026-12-02",
+      "sources": [
+        "src/pages/pdf/30-days-discipline.astro",
+        "src/data/disciplineProgram.js"
+      ],
+      "url": "https://the-motivahub.com/pdf/30-days-discipline/"
+    },
+    "/fr/pdf/30-days-discipline/": {
+      "lastmod": "2026-12-02",
+      "sources": [
+        "src/pages/fr/pdf/30-days-discipline/index.astro",
+        "src/data/disciplineProgram.js"
+      ],
+      "url": "https://the-motivahub.com/fr/pdf/30-days-discipline/"
+    },
+    "/pdf/body-recomposition/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/pdf/body-recomposition.astro"
+      ],
+      "url": "https://the-motivahub.com/pdf/body-recomposition/"
+    },
+    "/fr/pdf/body-recomposition/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/fr/pdf/body-recomposition/index.astro"
+      ],
+      "url": "https://the-motivahub.com/fr/pdf/body-recomposition/"
+    },
+    "/topics/confidence/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/topics/[id].astro",
+        "src/data/topics.ts",
+        "src/data/pillars.ts"
+      ],
+      "url": "https://the-motivahub.com/topics/confidence/"
+    },
+    "/fr/topics/confidence/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/fr/topics/[id].astro",
+        "src/data/topics.ts",
+        "src/data/pillars.ts"
+      ],
+      "url": "https://the-motivahub.com/fr/topics/confidence/"
+    },
+    "/topics/discipline/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/topics/[id].astro",
+        "src/data/topics.ts",
+        "src/data/pillars.ts"
+      ],
+      "url": "https://the-motivahub.com/topics/discipline/"
+    },
+    "/fr/topics/discipline/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/fr/topics/[id].astro",
+        "src/data/topics.ts",
+        "src/data/pillars.ts"
+      ],
+      "url": "https://the-motivahub.com/fr/topics/discipline/"
+    },
+    "/topics/entertainment/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/topics/[id].astro",
+        "src/data/topics.ts",
+        "src/data/pillars.ts"
+      ],
+      "url": "https://the-motivahub.com/topics/entertainment/"
+    },
+    "/fr/topics/entertainment/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/fr/topics/[id].astro",
+        "src/data/topics.ts",
+        "src/data/pillars.ts"
+      ],
+      "url": "https://the-motivahub.com/fr/topics/entertainment/"
+    },
+    "/topics/finance/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/topics/[id].astro",
+        "src/data/topics.ts",
+        "src/data/pillars.ts"
+      ],
+      "url": "https://the-motivahub.com/topics/finance/"
+    },
+    "/fr/topics/finance/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/fr/topics/[id].astro",
+        "src/data/topics.ts",
+        "src/data/pillars.ts"
+      ],
+      "url": "https://the-motivahub.com/fr/topics/finance/"
+    },
+    "/topics/goals/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/topics/[id].astro",
+        "src/data/topics.ts",
+        "src/data/pillars.ts"
+      ],
+      "url": "https://the-motivahub.com/topics/goals/"
+    },
+    "/fr/topics/goals/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/fr/topics/[id].astro",
+        "src/data/topics.ts",
+        "src/data/pillars.ts"
+      ],
+      "url": "https://the-motivahub.com/fr/topics/goals/"
+    },
+    "/topics/habits/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/topics/[id].astro",
+        "src/data/topics.ts",
+        "src/data/pillars.ts"
+      ],
+      "url": "https://the-motivahub.com/topics/habits/"
+    },
+    "/fr/topics/habits/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/fr/topics/[id].astro",
+        "src/data/topics.ts",
+        "src/data/pillars.ts"
+      ],
+      "url": "https://the-motivahub.com/fr/topics/habits/"
+    },
+    "/topics/mindset/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/topics/[id].astro",
+        "src/data/topics.ts",
+        "src/data/pillars.ts"
+      ],
+      "url": "https://the-motivahub.com/topics/mindset/"
+    },
+    "/fr/topics/mindset/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/fr/topics/[id].astro",
+        "src/data/topics.ts",
+        "src/data/pillars.ts"
+      ],
+      "url": "https://the-motivahub.com/fr/topics/mindset/"
+    },
+    "/topics/nutrition/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/topics/[id].astro",
+        "src/data/topics.ts",
+        "src/data/pillars.ts"
+      ],
+      "url": "https://the-motivahub.com/topics/nutrition/"
+    },
+    "/fr/topics/nutrition/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/fr/topics/[id].astro",
+        "src/data/topics.ts",
+        "src/data/pillars.ts"
+      ],
+      "url": "https://the-motivahub.com/fr/topics/nutrition/"
+    },
+    "/topics/personal-growth/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/topics/[id].astro",
+        "src/data/topics.ts",
+        "src/data/pillars.ts"
+      ],
+      "url": "https://the-motivahub.com/topics/personal-growth/"
+    },
+    "/fr/topics/personal-growth/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/fr/topics/[id].astro",
+        "src/data/topics.ts",
+        "src/data/pillars.ts"
+      ],
+      "url": "https://the-motivahub.com/fr/topics/personal-growth/"
+    },
+    "/topics/productivity/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/topics/[id].astro",
+        "src/data/topics.ts",
+        "src/data/pillars.ts"
+      ],
+      "url": "https://the-motivahub.com/topics/productivity/"
+    },
+    "/fr/topics/productivity/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/fr/topics/[id].astro",
+        "src/data/topics.ts",
+        "src/data/pillars.ts"
+      ],
+      "url": "https://the-motivahub.com/fr/topics/productivity/"
+    },
+    "/topics/relationships/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/topics/[id].astro",
+        "src/data/topics.ts",
+        "src/data/pillars.ts"
+      ],
+      "url": "https://the-motivahub.com/topics/relationships/"
+    },
+    "/fr/topics/relationships/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/fr/topics/[id].astro",
+        "src/data/topics.ts",
+        "src/data/pillars.ts"
+      ],
+      "url": "https://the-motivahub.com/fr/topics/relationships/"
+    },
+    "/topics/sport/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/topics/[id].astro",
+        "src/data/topics.ts",
+        "src/data/pillars.ts"
+      ],
+      "url": "https://the-motivahub.com/topics/sport/"
+    },
+    "/fr/topics/sport/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/fr/topics/[id].astro",
+        "src/data/topics.ts",
+        "src/data/pillars.ts"
+      ],
+      "url": "https://the-motivahub.com/fr/topics/sport/"
+    },
+    "/topics/stories/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/topics/[id].astro",
+        "src/data/topics.ts",
+        "src/data/pillars.ts"
+      ],
+      "url": "https://the-motivahub.com/topics/stories/"
+    },
+    "/fr/topics/stories/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/fr/topics/[id].astro",
+        "src/data/topics.ts",
+        "src/data/pillars.ts"
+      ],
+      "url": "https://the-motivahub.com/fr/topics/stories/"
+    },
+    "/topics/success/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/topics/[id].astro",
+        "src/data/topics.ts",
+        "src/data/pillars.ts"
+      ],
+      "url": "https://the-motivahub.com/topics/success/"
+    },
+    "/fr/topics/success/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/fr/topics/[id].astro",
+        "src/data/topics.ts",
+        "src/data/pillars.ts"
+      ],
+      "url": "https://the-motivahub.com/fr/topics/success/"
+    },
+    "/topics/travel/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/topics/[id].astro",
+        "src/data/topics.ts",
+        "src/data/pillars.ts"
+      ],
+      "url": "https://the-motivahub.com/topics/travel/"
+    },
+    "/fr/topics/travel/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/fr/topics/[id].astro",
+        "src/data/topics.ts",
+        "src/data/pillars.ts"
+      ],
+      "url": "https://the-motivahub.com/fr/topics/travel/"
+    },
+    "/topics/wellness/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/topics/[id].astro",
+        "src/data/topics.ts",
+        "src/data/pillars.ts"
+      ],
+      "url": "https://the-motivahub.com/topics/wellness/"
+    },
+    "/fr/topics/wellness/": {
+      "lastmod": "2026-12-01",
+      "sources": [
+        "src/pages/fr/topics/[id].astro",
+        "src/data/topics.ts",
+        "src/data/pillars.ts"
+      ],
+      "url": "https://the-motivahub.com/fr/topics/wellness/"
+    }
+  }
+}
