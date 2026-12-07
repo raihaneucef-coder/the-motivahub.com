@@ -2,9 +2,10 @@
 // Replaces @astrojs/sitemap output with a richer XML.
 // Usage: node scripts/generate-sitemap.mjs
 
-import { readdir, readFile, writeFile } from "node:fs/promises";
-import { join, dirname } from "node:path";
+import { readdir, readFile, writeFile, access } from "node:fs/promises";
+import { join, dirname, relative, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { execSync } from "node:child_process";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, "..");
@@ -104,6 +105,99 @@ async function isDraft(slug) {
   }
 }
 
+// ── Static lastmod: git date of page file + rendered-content data it imports ──
+// Fallback is null (omit <lastmod>), never the build date — see L127-128.
+// Rule (V50): a lastmod dependency must produce visible page text.
+// Infrastructure (tracking/config/emails) is excluded so a GA4 ID tweak
+// cannot stamp every URL with the same date and empty the freshness signal.
+// FR article bodies live in articles-fr.json but only fr/journal/[slug]
+// reads that at build time; static FR pages carry copy in the .astro itself.
+
+const INFRA_EXCLUDE = new Set([
+  "src/data/analytics.ts", // tracking IDs + click wrappers — no rendered text
+  "src/data/welcomeEmails.js", // email templates sent by API routes, not pages
+]);
+
+function gitLastmod(relPaths) {
+  let best = null;
+  for (const rel of relPaths) {
+    try {
+      const d = execSync(`git log -1 --format=%cs -- "${rel}"`, {
+        cwd: ROOT,
+        encoding: "utf8",
+        stdio: ["ignore", "pipe", "ignore"],
+      }).trim();
+      if (d && (!best || d > best)) best = d;
+    } catch {}
+  }
+  return best;
+}
+
+async function pageSourceRel(path, lang) {
+  const prefix = lang === "fr" ? "src/pages/fr" : "src/pages";
+  const rel = path.replace(/^\//, "").replace(/\/$/, "");
+  const candidates =
+    rel === ""
+      ? [`${prefix}/index.astro`]
+      : [`${prefix}/${rel}/index.astro`, `${prefix}/${rel}.astro`];
+  for (const c of candidates) {
+    try {
+      await access(join(ROOT, c));
+      return c;
+    } catch {}
+  }
+  return null;
+}
+
+async function collectDataImports(entryRel) {
+  const seen = new Set();
+  const dataFiles = new Set();
+  const queue = [entryRel];
+  while (queue.length) {
+    const rel = queue.shift();
+    if (seen.has(rel)) continue;
+    seen.add(rel);
+    if (/^src\/data\//.test(rel) && !INFRA_EXCLUDE.has(rel)) dataFiles.add(rel);
+    let src;
+    try {
+      src = await readFile(join(ROOT, rel), "utf8");
+    } catch {
+      continue;
+    }
+    const re = /from\s+["'](\.[^"']+)["']/g;
+    let m;
+    while ((m = re.exec(src))) {
+      const abs = resolve(dirname(join(ROOT, rel)), m[1]);
+      const absRel = relative(ROOT, abs);
+      for (const cand of [
+        absRel,
+        `${absRel}.ts`,
+        `${absRel}.js`,
+        `${absRel}.tsx`,
+        `${absRel}.astro`,
+        `${absRel}.json`,
+        join(absRel, "index.ts"),
+        join(absRel, "index.js"),
+      ]) {
+        try {
+          await access(join(ROOT, cand));
+          queue.push(cand.split("\\").join("/"));
+          break;
+        } catch {}
+      }
+    }
+  }
+  return [...dataFiles];
+}
+
+async function staticLastmod(path, lang) {
+  const pageRel = await pageSourceRel(path, lang);
+  if (!pageRel) return { lastmod: null, sources: [] };
+  const dataRels = await collectDataImports(pageRel);
+  const sources = [pageRel, ...dataRels];
+  return { lastmod: gitLastmod(sources), sources };
+}
+
 async function main() {
   const blogFiles = (await readdir(BLOG_DIR, { withFileTypes: true }))
     .filter((e) => e.isFile() && e.name.endsWith(".md"))
@@ -121,11 +215,13 @@ async function main() {
   const urls = [];
 
   // EN static pages
+  const staticReport = [];
   for (const p of STATIC_PAGES) {
+    const { lastmod, sources } = await staticLastmod(p.path, "en");
+    staticReport.push({ url: `${SITE}${p.path}`, lastmod, sources });
     urls.push({
       loc: `${SITE}${p.path}`,
-      // Static routes have no real modification date, so omit <lastmod> instead of claiming the build date.
-      lastmod: null,
+      lastmod,
       changefreq: p.changefreq,
       priority: p.priority,
       en: `${SITE}${p.path}`,
@@ -135,9 +231,11 @@ async function main() {
 
   // FR static pages
   for (const p of STATIC_PAGES) {
+    const { lastmod, sources } = await staticLastmod(p.path, "fr");
+    staticReport.push({ url: `${SITE}/fr${p.path}`, lastmod, sources });
     urls.push({
       loc: `${SITE}/fr${p.path}`,
-      lastmod: null,
+      lastmod,
       changefreq: p.changefreq,
       priority: p.priority,
       en: `${SITE}${p.path}`,
@@ -183,14 +281,24 @@ async function main() {
     }
   }
 
-  // Topic pages
+  // Topic pages — sources are the [id] template + topics/pillars data.
   const topicDirs = (await readdir(join(DIST, "topics"), { withFileTypes: true }))
     .filter((e) => e.isDirectory())
     .map((e) => e.name);
+  const topicLastmodEn = gitLastmod([
+    "src/pages/topics/[id].astro",
+    "src/data/topics.ts",
+    "src/data/pillars.ts",
+  ]);
+  const topicLastmodFr = gitLastmod([
+    "src/pages/fr/topics/[id].astro",
+    "src/data/topics.ts",
+    "src/data/pillars.ts",
+  ]);
   for (const topic of topicDirs) {
     urls.push({
       loc: `${SITE}/topics/${topic}/`,
-      lastmod: null,
+      lastmod: topicLastmodEn,
       changefreq: "weekly",
       priority: PRIORITY.topic,
       en: `${SITE}/topics/${topic}/`,
@@ -202,7 +310,7 @@ async function main() {
   for (const topic of topicDirs) {
     urls.push({
       loc: `${SITE}/fr/topics/${topic}/`,
-      lastmod: null,
+      lastmod: topicLastmodFr,
       changefreq: "weekly",
       priority: PRIORITY.topic,
       en: `${SITE}/topics/${topic}/`,
@@ -218,6 +326,31 @@ async function main() {
     if (a.priority !== b.priority) return b.priority - a.priority;
     return a.loc.localeCompare(b.loc);
   });
+
+  // Dry-run report for GO 2: URL | lastmod | source files
+  const dry = process.env.SITEMAP_DRY === "1";
+  if (dry) {
+    const dated = staticReport.filter((r) => r.lastmod);
+    const nul = staticReport.filter((r) => !r.lastmod);
+    console.log(`\n=== SITEMAP DRY-RUN (${staticReport.length} statics) ===`);
+    console.log(`dated: ${dated.length} | null: ${nul.length}`);
+    for (const r of staticReport) {
+      console.log(`${r.lastmod ?? "null"} | ${r.url} | ${r.sources.join(" ; ")}`);
+    }
+    if (nul.length) {
+      console.log("\nNULL lastmod (no git date):");
+      for (const r of nul) console.log(`  ${r.url}`);
+    }
+    const money = staticReport.filter((r) => r.url.includes("30-days-discipline"));
+    console.log("\nMONEY PAGE CHECK:");
+    for (const r of money) {
+      const ok = r.lastmod && r.lastmod >= "2026-12-02";
+      console.log(`  ${r.url}: ${r.lastmod} ${ok ? ">= 2026-12-02 OK" : "FAIL"} sources=${r.sources.join(",")}`);
+    }
+    console.log(`topics EN lastmod: ${topicLastmodEn} | FR: ${topicLastmodFr}`);
+    console.log("DRY-RUN only — not writing sitemap-0.xml");
+    return;
+  }
 
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap/news/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
