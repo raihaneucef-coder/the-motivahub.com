@@ -3,6 +3,7 @@
 // Usage: node scripts/generate-sitemap.mjs
 
 import { readdir, readFile, writeFile, access } from "node:fs/promises";
+import { statSync } from "node:fs";
 import { join, dirname, relative, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { execSync } from "node:child_process";
@@ -198,7 +199,36 @@ async function staticLastmod(path, lang) {
   return { lastmod: gitLastmod(sources), sources };
 }
 
+// ── CI git diagnostic (V54): read-only probes, no effect on lastmod ──
+function logGitDiagnostic() {
+  const probes = ["rev-parse --is-inside-work-tree", "rev-parse --is-shallow-repository"];
+  console.log(`[git-diag] cwd=${process.cwd()}`);
+  console.log(`[git-diag] ROOT=${ROOT}`);
+  try {
+    const st = statSync(join(ROOT, ".git"));
+    console.log(`[git-diag] .git exists type=${st.isDirectory() ? "dir" : st.isFile() ? "file" : "other"}`);
+  } catch (e) {
+    console.log(`[git-diag] .git MISSING: ${e.code || e.message}`);
+  }
+  console.log(`[git-diag] PATH=${process.env.PATH}`);
+  for (const args of probes) {
+    try {
+      const r = execSync(`git ${args}`, {
+        cwd: ROOT,
+        encoding: "utf8",
+        stdio: ["ignore", "pipe", "pipe"],
+      });
+      console.log(`[git-diag] git ${args} => stdout=${JSON.stringify(r.trim())}`);
+    } catch (e) {
+      console.log(
+        `[git-diag] git ${args} FAILED status=${e.status} stdout=${JSON.stringify(String(e.stdout || "").trim())} stderr=${JSON.stringify(String(e.stderr || "").trim())}`
+      );
+    }
+  }
+}
+
 async function main() {
+  logGitDiagnostic();
   const blogFiles = (await readdir(BLOG_DIR, { withFileTypes: true }))
     .filter((e) => e.isFile() && e.name.endsWith(".md"))
     .map((e) => e.name.replace(/\.md$/, ""));
