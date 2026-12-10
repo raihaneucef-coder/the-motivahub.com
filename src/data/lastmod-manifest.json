@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-07",
+  "generatedAt": "2026-12-10",
   "note": "Regenerate with `npm run lastmod` in local git before committing content changes.",
   "entries": {
     "/": {
-      "lastmod": "2026-12-02",
+      "lastmod": "2026-12-10",
       "sources": [
         "src/pages/index.astro",
         "src/data/books.ts",
@@ -13,7 +13,7 @@
       "url": "https://the-motivahub.com/"
     },
     "/fr/": {
-      "lastmod": "2026-12-01",
+      "lastmod": "2026-12-10",
       "sources": [
         "src/pages/fr/index.astro",
         "src/data/books.ts",
@@ -23,7 +23,7 @@
       "url": "https://the-motivahub.com/fr/"
     },
     "/about/": {
-      "lastmod": "2026-12-01",
+      "lastmod": "2026-12-10",
       "sources": [
         "src/pages/about/index.astro",
         "src/data/books.ts",
@@ -32,7 +32,7 @@
       "url": "https://the-motivahub.com/about/"
     },
     "/fr/about/": {
-      "lastmod": "2026-12-01",
+      "lastmod": "2026-12-10",
       "sources": [
         "src/pages/fr/about/index.astro",
         "src/data/books.ts",
@@ -355,14 +355,14 @@
       "url": "https://the-motivahub.com/fr/30-days-discipline/"
     },
     "/tools/": {
-      "lastmod": "2026-12-01",
+      "lastmod": "2026-12-10",
       "sources": [
         "src/pages/tools/index.astro"
       ],
       "url": "https://the-motivahub.com/tools/"
     },
     "/fr/tools/": {
-      "lastmod": "2026-12-01",
+      "lastmod": "2026-12-10",
       "sources": [
         "src/pages/fr/tools/index.astro"
       ],

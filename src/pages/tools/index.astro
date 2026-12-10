@@ -39,6 +39,14 @@ const tools = [
     description: "Turn your reading goal into a daily page target. Pick the number of books, average page count, and your daily minutes. Get a custom plan.",
     image: "/images/books.jpg",
   },
+  {
+    slug: "tracker",
+    name: "Habit Tracker",
+    category: "Habits",
+    description: "Track your daily habits, build streaks and watch consistency grow. No account, no signup.",
+    image: "/images/sport.jpg",
+    href: "/tracker/",
+  },
 ];
 ---
 
@@ -60,7 +68,7 @@ const tools = [
       "itemListElement": tools.map((t, i) => ({
         "@type": "ListItem",
         "position": i + 1,
-        "url": `https://the-motivahub.com/tools/${t.slug}/`,
+        "url": t.href ?? `https://the-motivahub.com/tools/${t.slug}/`,
         "name": t.name
       }))
     }
@@ -102,7 +110,7 @@ const tools = [
       </div>
       <div class="tools-grid">
         {tools.map((t) => (
-          <Link href={`/tools/${t.slug}/`} class="tool-card">
+          <Link href={t.href ?? `/tools/${t.slug}/`} class="tool-card">
             <div class="tool-card-img">
               <img src={t.image} alt={t.name} loading="lazy" width="400" height="260" />
             </div>

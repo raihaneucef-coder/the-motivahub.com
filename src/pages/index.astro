@@ -24,7 +24,7 @@ const wordCount = posts.reduce(
 const wordLabel = `${Math.floor(wordCount / 1000)}k+`;
 const bookCount = books.length;
 const episodeCount = podcasts.length;
-const toolCount = 5;
+const toolCount = 6;
 
 const recentPosts = posts.slice(0, 20);
 const toolItems = [
@@ -33,6 +33,7 @@ const toolItems = [
   { name: "Meditation Timer", url: "https://the-motivahub.com/tools/meditation-timer/" },
   { name: "Cold Shower Tracker", url: "https://the-motivahub.com/tools/cold-shower-tracker/" },
   { name: "Reading Calculator", url: "https://the-motivahub.com/tools/reading-calculator/" },
+  { name: "Habit Tracker", url: "https://the-motivahub.com/tracker/" },
 ];
 
 const stats = [
@@ -243,7 +244,7 @@ const stats = [
         <span class="kicker" data-i18n="toolsKicker">Free Tools</span>
         <div>
           <h2 data-i18n-html="toolsTitle">Not just reading. <em>Doing.</em></h2>
-          <p data-i18n="toolsSubtitle">Five free tools + the 30-Day program — built for the people who would rather act than scroll. No accounts. No paywall. No noise.</p>
+          <p data-i18n="toolsSubtitle">Six free tools + the 30-Day program — built for the people who would rather act than scroll. No accounts. No paywall. No noise.</p>
         </div>
       </div>
       <div class="feed-grid reveal-stagger">
@@ -276,6 +277,12 @@ const stats = [
           <h3 class="tool-card-title" data-i18n="tool05">Reading Calculator</h3>
           <p class="tool-card-desc" data-i18n="tool05Desc">How many books can you actually read this year? Set the daily page target. Make the math honest.</p>
           <span class="tool-card-link" data-i18n="tool05Link">Run the numbers</span>
+        </a>
+        <a class="tool-card" href="/tracker/">
+          <p class="tool-card-num">06</p>
+          <h3 class="tool-card-title" data-i18n="tool06">Habit Tracker</h3>
+          <p class="tool-card-desc" data-i18n="tool06Desc">Track your daily habits, build streaks and watch consistency grow — no account, no signup.</p>
+          <span class="tool-card-link" data-i18n="tool06Link">Open the tracker</span>
         </a>
       </div>
 

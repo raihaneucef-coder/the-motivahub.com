@@ -39,6 +39,14 @@ const tools = [
     description: "Calculez combien de livres vous pouvez lire cette année en fonction de votre vitesse de lecture et du temps que vous y consacrez.",
     image: "/images/books.jpg",
   },
+  {
+    slug: "tracker",
+    name: "Suivi d'Habitudes",
+    category: "Habitudes",
+    description: "Suivez vos habitudes quotidiennes, construisez vos séries et restez constant. Aucun compte, aucune inscription.",
+    image: "/images/sport.jpg",
+    href: "/fr/tracker/",
+  },
 ];
 ---
 
@@ -60,7 +68,7 @@ const tools = [
       "itemListElement": tools.map((t, i) => ({
         "@type": "ListItem",
         "position": i + 1,
-        "url": `https://the-motivahub.com/fr/tools/${t.slug}/`,
+        "url": t.href ?? `https://the-motivahub.com/fr/tools/${t.slug}/`,
         "name": t.name
       }))
     }
@@ -102,7 +110,7 @@ const tools = [
       </div>
       <div class="tools-grid">
         {tools.map((t) => (
-          <Link href={`/fr/tools/${t.slug}/`} class="tool-card">
+          <Link href={t.href ?? `/fr/tools/${t.slug}/`} class="tool-card">
             <div class="tool-card-img">
               <img src={t.image} alt={t.name} loading="lazy" width="400" height="260" />
             </div>
