@@ -121,8 +121,18 @@ const INFRA_EXCLUDE = new Set([
 
 function gitLastmod(relPaths) {
   let best = null;
+  const todayISO = new Date().toISOString().slice(0, 10);
   for (const rel of relPaths) {
     try {
+      const dirty = execSync(`git status --porcelain -- "${rel}"`, {
+        cwd: ROOT,
+        encoding: "utf8",
+        stdio: ["ignore", "pipe", "ignore"],
+      }).trim();
+      if (dirty) {
+        if (!best || todayISO > best) best = todayISO;
+        continue;
+      }
       const d = execSync(`git log -1 --format=%cs -- "${rel}"`, {
         cwd: ROOT,
         encoding: "utf8",

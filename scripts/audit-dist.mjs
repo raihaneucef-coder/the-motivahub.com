@@ -133,11 +133,21 @@ try {
 if (gitAvailable && existsSync(manifestPath)) {
   const manifest = JSON.parse(await readFile(manifestPath, "utf8"));
   const entries = manifest.entries || manifest;
+  const todayISO = new Date().toISOString().slice(0, 10);
   for (const [pathname, entry] of Object.entries(entries)) {
     const sources = entry.sources || [];
     let newest = null;
     for (const src of sources) {
       try {
+        const dirty = execSync(`git status --porcelain -- "${src}"`, {
+          cwd: ROOT,
+          encoding: "utf8",
+          stdio: ["ignore", "pipe", "ignore"],
+        }).trim();
+        if (dirty) {
+          if (!newest || todayISO > newest) newest = todayISO;
+          continue;
+        }
         const d = execSync(`git log -1 --format=%cs -- "${src}"`, {
           cwd: ROOT,
           encoding: "utf8",
@@ -150,7 +160,7 @@ if (gitAvailable && existsSync(manifestPath)) {
       addIssue(
         "lastmod_manifest_stale",
         pathname,
-        `Manifest lastmod ${entry.lastmod} older than git ${newest} — run npm run lastmod`,
+        `Manifest lastmod ${entry.lastmod} older than ${newest} — run npm run lastmod`,
         entry.url || pathname,
       );
     }
